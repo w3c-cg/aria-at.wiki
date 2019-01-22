@@ -37,7 +37,11 @@ Note: this does not mean all A/T need to behave identically in order for support
 
 ## 2014 - Today
 
-* Revived interest in APG; built authoring practices task force.
+100% focused on step one of strategy: Eliminate confusion with clear authoring guidance.
+
+Approach:
+* Revived interest in W3C WAI-ARIA Authoring Practices
+* Built authoring practices task force.
 * Adopted W3C review and conflict resolution processes.
 * Establish guiding principles for ARIA pattern design.
 * Deprecated/rewrote all previous draft content using these principles and processes.
@@ -52,7 +56,7 @@ Note: this does not mean all A/T need to behave identically in order for support
 
 ## Workstreams
 
-Propose three:
+Propose three workstreams:
 1. Project and process design
 2. Infrastructure development
 3. Assessment methodology development
