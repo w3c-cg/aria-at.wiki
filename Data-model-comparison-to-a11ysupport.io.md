@@ -9,4 +9,5 @@ Some key differences between the a11ysupport data model and the one for ARIA-AT 
 * ARIA-AT might require a different grading method
 * ARIA-AT might bubble support differently
 * ARIA-AT might not have the concept of core and extended browser/AT combinations
+* ARIA-AT might also track the screen reader mode
 
