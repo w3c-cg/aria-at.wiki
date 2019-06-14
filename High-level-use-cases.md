@@ -1,4 +1,4 @@
-# High-level use cases
+## Introduction
 
 This document is the output of a series of workshops held on the ARIA-AT weekly calls.
 
@@ -8,7 +8,7 @@ We’ve tried to identify situations of struggles and desired outcomes of our ta
 
 Taking this user-centred approach helps us design and develop an effective user interface more efficiently.
 
-This document is a work in progress. We'd like to hear your thoughts or feedback.
+This document is a work in progress. [Tell us your thoughts or feedback via this issue](https://github.com/w3c/aria-at/issues/4).
 
 ## Table of content
 
