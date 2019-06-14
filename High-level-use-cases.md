@@ -6,7 +6,7 @@ We did this exercise as a preparation for designing a user interface to support 
 
 We’ve tried to identify situations of struggles and desired outcomes of our target users.
 
-Taking this user-centred approach will help us design and develop the right user interface more efficiently.
+Taking this user-centred approach will help us design and develop the user interface more efficiently.
 
 This document is a work in progress. [Tell us your thoughts or feedback via this issue](https://github.com/w3c/aria-at/issues/4).
 
