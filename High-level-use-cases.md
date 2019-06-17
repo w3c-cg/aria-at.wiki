@@ -26,7 +26,7 @@ I’m developing a web-based user interface. I want to make it accessible. But I
 
 #### Outcomes they're hoping for:
 
-* As many users as possible find the interface easy to use.
+* As many users as possible find the interface I'm developing easy to use.
 * I'm done with this user story as quickly as possible.
 * If someone reports an issue, I know whether the problem is with my code or with a browser / screen reader.
 * I feel more and more competent (rather than discouraged).
@@ -38,7 +38,7 @@ I’m developing a web-based user interface. The code I’ve written isn’t pro
 #### Outcomes they're hoping for:
 
 * I know whether there's a problem with my code.
-* As many users as possible find the interface easy to use.
+* As many users as possible find the interface I'm developing easy to use.
 * I'm done with this user story as quickly as possible.
 * I feel more and more competent (rather than discouraged).
 
