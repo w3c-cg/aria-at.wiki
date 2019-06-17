@@ -75,7 +75,7 @@ My team and I are working to improve a screen reader’s support for ARIA. We ne
 
 I’m concerned that the screen reader I’m working on is not going to be evaluated in the right way, and that results made public might not be fair. I don’t know/believe that the tests assertions are based on a correct understanding of how my screen reader should work.
 
-#### Outcome they're hoping for:
+#### Outcome they're hoping for:
 
 * The screen reader I work on has a good reputation, and doesn’t get unfair criticism.
 
