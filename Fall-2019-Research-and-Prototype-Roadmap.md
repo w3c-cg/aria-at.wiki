@@ -1,5 +1,7 @@
 # Research Roadmap
 
+Supply feedback on this roadmap and specific items in it in [Issue 9](https://github.com/w3c/aria-at/issues/9)
+
 ## Timeline: 
 
 *   Initial Research: August 19th - October 28th, 2019
