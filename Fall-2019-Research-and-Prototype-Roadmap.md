@@ -28,7 +28,7 @@ Supply feedback on this roadmap and specific items in it in [Issue 9](https://gi
 
 #### 3. Test author contributor guidelines
 
-1. Central repository for the contribution of test material
+1. Central repository for the contribution of test material with ability to discuss and comment on tests.
 2. Description of how to write and contribute test material. Criteria for acceptance of contributions, including coverage information.
 3. A list of features to be tested 
 4. Guidelines on how to write a testing plan.
