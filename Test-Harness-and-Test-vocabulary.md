@@ -1,5 +1,7 @@
 This page describes and defines "a test" from the perspective of the "test harness". The "test harness" is an application which the tester will use to displays and save results from "a test".
 
+[Feedback in Issue #10](https://github.com/w3c/aria-at/issues/10)
+
 # Life cycle of test
 
 ## 1. Set up
