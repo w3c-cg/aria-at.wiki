@@ -16,7 +16,7 @@ Supply feedback on this roadmap and specific items in it in [Issue 9](https://gi
 1. Decide on a generalized language for describing ARIA-AT test and provide a mapping between that generalized language and specific AT’s vocabulary.
     1. [In progress by the ARIA-AT CG](https://github.com/w3c/aria-at/issues/7)
 2. Design structure test format
-    2. In progress by the ARIA-AT CG
+    1. In progress by the ARIA-AT CG
 3. Author sample test material (a set of tests in the specified format)
 4. Design aria-coverage analysis workflow as part of the structured test format which will help ARIA-AT CG track coverage as tests are authored.
 
