@@ -60,7 +60,7 @@ Each test contains at least the following parts. For clarity they are compared t
 
 ## 1. Setup code
 
-The APG example code or otherwise provided html, aria, css and javascript. In the excel sheet above, the setup code is the [navigation menubar example](https://w3c.github.io/aria-practices/examples/menubar/menubar-1/menubar-1.html) code for the first page of tests and the [two-state checkbox example])https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html) code for the second page of tests.
+The APG example code or otherwise provided html, aria, css and javascript. In the excel sheet above, the setup code is the [navigation menubar example](https://w3c.github.io/aria-practices/examples/menubar/menubar-1/menubar-1.html) code for the first page of tests and the [two-state checkbox example](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html) code for the second page of tests. There might be many tests that use the same setup code.
 
 ## 2. Setup instructions
 
