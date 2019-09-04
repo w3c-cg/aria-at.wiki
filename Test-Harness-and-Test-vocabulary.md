@@ -28,15 +28,16 @@ This page describes and defines "a test" from the perspective of the "test harne
 
 1. Abstract Operating Instructions
    1. The "abstract operating instructions" are instructions that use abstracted language to describe how to operate any assistive technology, for example, "Navigate to the checkbox in reading mode".
+2. A mapping between abstract operation instructions to specific operation instructions for every assistive technology being tested.
+   1. Hopefully this mapping will be in separate database to decrease duplication. Some tests will re-use the same abstract instructions ("navigate in reading mode") where others might be unique to the test ("operate the checkbox")
 
 ### Role of test harness:
 
-1. Display specific operating instructions for the AT under test.
-   1. Test authors will have to have provided a database that is a mapping between the abstract operating instructions to specific operation instructions for each assitive technology. Some tests will re-use the same instructions ("navigate in reading mode") where others might be unique to the test ("operate the checkbox")
+1. Display specific operating instructions for the AT under test in a clear, human readable way.
 
 ### Role of tester:
 
-1. Perform the specific operations instructions using the assitive technology under test.
+1. Perform the specific operations instructions using the assistive technology under test.
 
 ## 3. Expectations
 
