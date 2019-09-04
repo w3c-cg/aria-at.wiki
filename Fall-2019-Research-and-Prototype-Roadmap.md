@@ -30,16 +30,15 @@ Supply feedback on this roadmap and specific items in it in [Issue 9](https://gi
 
 1. Central repository for the contribution of test material with ability to discuss and comment on tests.
 2. Description of how to write and contribute test material. Criteria for acceptance of contributions, including coverage information.
-3. A list of features to be tested 
-4. Guidelines on how to write a testing plan.
-5. An example test coverage plan: an outline for complete test coverage for an ARIA section
+3. A high level list of features that will need to be tested. 
+4. Guidelines on how to write a test plan for a feature (a test plan is an outline of all tests to write).
 
 #### 4. Tester Application
 
 1. Application requirements and prioritization
     1. User stories in progress by ARIA AT CG [https://github.com/w3c/aria-at/wiki/High-level-use-cases](https://github.com/w3c/aria-at/wiki/High-level-use-cases)
 2. Review of open source test management software and decide whether to move forward with one of these.
-    2. Research in progress by Valerie.  Tracking questions to answer in [https://github.com/w3c/aria-at/issues/8](https://github.com/w3c/aria-at/issues/8)
+    1. Research in progress by Valerie.  Tracking questions to answer in [https://github.com/w3c/aria-at/issues/8](https://github.com/w3c/aria-at/issues/8)
 3. Draft of tester guidelines and training material.
 
 #### 5. Report Mockup
