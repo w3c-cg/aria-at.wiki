@@ -1,0 +1,36 @@
+== Overview ==
+
+All screen readers perform similar functions and have similar features.
+However, each screen reader developer uses a different vocabulary to describe those functions.
+For example, all screen readers enable users to read through all elements of a web page, and they have a term they use to describe the cursor that tracks the current reading position.
+MacOS VoiceOver calls it the VoiceOver cursor, NVDA calls it the browse cursor, and JAWS calls it the virtual cursor.
+
+This page defines vocabulary that enables the ARIA-AT project to describe behavioral expectations for screen readers that do not depend on the language of any specific screen reader.
+
+== Desktop Screen Reader Terms ==
+
+Note:
+# ARIA-AT phase 1 scope includes only the three most popular screen readers.
+# In some cases, a definition doesn't perfectly match each screen reader but can still be understood as roughly equivalent. For instance, MacOS VoiceOver technically does not have a mode equivalent to JAWS virtual cursor mode. However, behavior of VoiceOver is sufficiently similar when quick nav keys are toggled on for the ARIA-AT project to treat the quick nav on state of VoiceOver as equivalent to JAWS virtual cursor mode.
+
+{|
+!Term
+!JAWS
+!NVDA
+!VoiceOver
+|-
+!Reading Mode
+|Virtual Cursor Mode
+|Browse Mode
+|Quick Nav On
+|-
+!Reading Cursor
+|Virtual Cursor
+|Browse Cursor
+|VoiceOver Cursor
+|-
+!Interaction Mode
+|Forms Mode
+|Focus Mode
+|Quick Nav Off
+|}
