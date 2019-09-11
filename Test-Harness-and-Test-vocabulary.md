@@ -23,6 +23,7 @@ This page describes and defines "a test" from the perspective of the "test harne
 
 1. Perform setup instructions
     1. The setup instructions could be performed using any method the tester prefers, for example, using the AT or a mouse.
+2. (Optional) Provide option to record the AT output.
 
 ## 2. Execution
 
