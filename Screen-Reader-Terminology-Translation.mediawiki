@@ -35,7 +35,7 @@ Note:
 |Quick Nav Off
 |}
 
-=== Reading Mode
+=== Reading Mode ===
 
 Reading mode enables users to efficiently explore all the content on a web page. For instance, it enables users to read through the headings on a page by pressing the 'h' key.
 
@@ -58,4 +58,3 @@ A cursor provided by the screen reader that tracks its current reading mode loca
 
 A mode where the screen reader lets keyboard input pass through to the web page. In interaction mode, screen reader users can type in an edit field or use arrow keys to navigate inside of a widget that supports arrow key navigation, such as a radio group, grid, or tree.
 
-=== 
