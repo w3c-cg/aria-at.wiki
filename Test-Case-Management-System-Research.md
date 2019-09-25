@@ -24,12 +24,12 @@ The CSSWG Test Harness is a test harness written for testing CSS during the deve
 
 The CSSWG's test harness is [open source](http://hg.csswg.org/dev/harness/) but maintained mostly by one person (Peter Linss) who currently plans to actively work on features this fall in order to better integrate the software with WPT. It is a web application that renders webpages on the server side with little to no javascript, written in object-oriented PHP. We would have support mirroring the mercurial repository and GitHub and doing further development there.
 
-# What is the expected format of a test and how to upload tests into the system?
+# Test structure
+What is the expected format of a test and how to upload tests into the system?
 
 ## Kiwi TCMS
 
 Kiwi TCMS has a concept of a "Test Plan" and "Test Case". Kiwi TCMS has an API to upload and edit these test plans and test cases. We can write a python script to import tests from whatever structure format we design.
-
 
 Test Plans have little structure. By default there are required fields "Name", "Product" and "Version". Otherwise there is a "Reference Link" and an editable "Test Plan Document" that can be written in Markdown.
 
@@ -45,7 +45,8 @@ CSSWG tests can have hidden fields such author, links to specifications, title. 
 
 CSSWG tests are grouped by specifications, and can be extended to group by other groupings with little work.
 
-# Data collection customizability: can we record structure results (more than yes/no)? Can we customize all the fields and the order in which they are asked? Can we do branching based on answers?
+# Data collection customization
+Can we record structure results (more than yes/no)? Can we customize all the fields and the order in which they are asked? Can we do branching based on answers?
 
 ## Kiwi TCMS
 
@@ -62,7 +63,8 @@ When selecting a group of test to run (based on section of the CSS Specifcation)
 2. The tester can record the result of the test.
 3. The harness will open the next test.
 
-# Ability to assign tests to specific testers.
+# Users
+Can we assign tests to specific testers.
 
 ## Kiwi TCMS
 
@@ -72,7 +74,7 @@ Yes.
 
 No. Individuals in the CSSWG can log in with the W3C credentials but the only extra option is the ability to delete test results.
 
-# How accessibile is the UI out of the box?
+# How accessible is the UI out of the box?
 
 ## Kiwi TCMS
 
