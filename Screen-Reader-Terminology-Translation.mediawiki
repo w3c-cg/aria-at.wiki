@@ -19,7 +19,7 @@ Note:
 !NVDA
 !VoiceOver
 |-
-![[#Reading Mode|Reading Mode]]
+![[#reading_mode|Reading Mode]]
 |Virtual Cursor Mode
 |Browse Mode
 |Quick Nav On
@@ -35,7 +35,7 @@ Note:
 |Quick Nav Off
 |}
 
-=== Reading Mode ===
+=== <span id="reading_mode">Reading Mode</span> ===
 
 Reading mode enables users to efficiently explore all the content on a web page. For instance, it enables users to read through the headings on a page by pressing the 'h' key.
 
