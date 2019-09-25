@@ -35,7 +35,8 @@ Note:
 |Quick Nav Off
 |}
 
-=== <span id="reading_mode">Reading Mode</span> ===
+<a id="reading_mode"></a>
+=== Reading Mode ===
 
 Reading mode enables users to efficiently explore all the content on a web page. For instance, it enables users to read through the headings on a page by pressing the 'h' key.
 
