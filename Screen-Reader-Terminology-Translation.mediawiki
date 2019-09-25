@@ -19,7 +19,7 @@ Note:
 !NVDA
 !VoiceOver
 |-
-![[#reading_mode|Reading Mode]]
+![[Reading Mode|#reading_mode]]
 |Virtual Cursor Mode
 |Browse Mode
 |Quick Nav On
