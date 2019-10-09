@@ -1,7 +1,7 @@
 # Requirements For Test Harness
 
 ## Data collection
-* For every test, the harness must be present "pass", "fail" and a form with details for partial failure cases that is only required (or shown) to the user when "fail" is selected. 
+* For every test, the harness must be present "pass", "fail" and a form with details for partial failure cases that is only required (or shown) to the user when "fail" is selected. The structure of this form is provided by the test.
 * For every test, a text field must be available for copying in the last utterance of the AT after the the operating instructions for the test are preformed.
 
 ## Testers
