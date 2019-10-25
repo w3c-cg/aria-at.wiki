@@ -13,7 +13,7 @@
 * The test harness must be able to prioritize tests based on which tests need still need to be performed for an AT (with version) and Browser (latest) pair.
 * Test results must retain AT version and Browser version numbers.
 
-# Out of scope for prototype
+# Definitely out of scope for prototype
 
 ## Data collection
 * Automatic collection of output of AT.
