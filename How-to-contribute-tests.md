@@ -1,4 +1,4 @@
-Please provide questions/feedback for these instructions in this issue: https://github.com/w3c/aria-at/issues/18
+Please provide questions/feedback for these instructions in [issue 18](https://github.com/w3c/aria-at/issues/18).
 
 # What kinds of tests are we writing?
 
