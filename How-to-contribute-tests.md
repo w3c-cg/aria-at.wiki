@@ -1,3 +1,5 @@
+Please provide questions/feedback for these instructions in this issue: https://github.com/w3c/aria-at/issues/18
+
 # What kinds of tests are we writing?
 
 The ARIA-AT test suite aims to give web authors the ability to confidently create fully accessible websites by summarizing which ARIA attributes and roles are supported across all assistive technologies. To meet this goal, test authors must keep in mind both assistive technology users, as it is their experience we are aiming to summarize, and web authors, as web authors will be consuming the results of these tests and adjusting their code accordingly. The tests will also be written against the ARIA Practices Guideline's [example widgets](https://w3c.github.io/aria-practices/examples/index.html) in order to be able to display relevant support information side-by-side with best-practice examples of interactive web widgets.
