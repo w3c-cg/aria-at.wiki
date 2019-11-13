@@ -52,7 +52,7 @@ Each interaction should be thought of as a single key command performed by a use
 
 For this step, test writing requires deep familiarity with all the screen readers this test applies to. If you are writing a test but are only familiar with one screen reader, you should seek out users of other screen readers to help write the list of commands for this interaction for other screen readers.
 
-#### 4. Which roles and attributes help supply information conveyed by the AT during this interaction?
+### 4. Which roles and attributes help supply information conveyed by the AT during this interaction?
 
 After writing your list of tests, list every role and attribute (either implicit or explicit) that is used by the AT to describe the widget to the user. By the end of your test writing for a widget, there should be at least one test for each attribute used within the widget.
 
