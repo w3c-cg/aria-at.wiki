@@ -1,6 +1,6 @@
 # Runner
 
-The runner is a [react-static](https://github.com/react-static/react-static) application. For local development, the files you will edit to modify the runner will be `static.config.js` in the root directory and the files under the `src` directory. The `static.config.js` gets all the information the website needs from the `tests` and `results` directories of this repository. If you need to change or add data the website consumes, that is where you look. Otherwise the pages are build from the `/src` directory.
+The runner is a [react-static](https://github.com/react-static/react-static) application. For local development, the files you will edit to modify the runner will be `static.config.js` in the root directory and the files under the `src` directory. The `static.config.js` gets all the information the website needs from the `tests` and `results` directories of this repository. If you need to change or add data the website consumes, that is where you look. Otherwise the pages are build from the javascript sources files in the `/src` directory.
 
 For local development, do the following:
 1. Clone the repository
