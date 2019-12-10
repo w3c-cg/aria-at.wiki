@@ -12,7 +12,7 @@ To debug the website published to gh-pages, you can run "npm run build" and look
 
 # Test files
 
-If you would like to link to the tests available in the repository outside of the runner, you can do so for any test:
+If you would like to link to the tests available in the repository outside of the runner, you can do so for any test by adding the full path of the test from the root aria-at git directory to the gh-pages base url, for example:
 [https://w3c.github.io/aria-at/tests/checkbox/operate-checkbox-interaction.html](https://w3c.github.io/aria-at/tests/checkbox/operate-checkbox-interaction.html)
 
 The test files are designed to be able written, tested and editable separately from the react-static application. If you want to work on the files without the rest of the runner, you will need to run a server from the `/tests` directory in order to avoid cross-origin policies.
