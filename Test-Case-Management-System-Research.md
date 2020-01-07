@@ -14,6 +14,8 @@ The CSSWG Test Harness is a test harness written for testing CSS during the deve
 
 ## TestLink
 
+TestLink is a PHP web application. 
+
 # Status of project/technology stack
 
 ## Kiwi TCMS
