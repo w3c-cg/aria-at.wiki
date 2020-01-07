@@ -8,10 +8,10 @@ This page describes and defines "a test" from the perspective of the "test harne
 
 ### Test author provides:
 
-1. Setup Code
-   1. The "setup code" is the html, aria, css and javascript that the AT will interact with during the test. The "setup code" might be exactly the APG examples, or it might be custom configurations of html, aria, css and javascript.
+1. Example Code
+   1. The "example code" is the html, aria, css and javascript that the AT will interact with during the test. The "example code" might be exactly the APG examples, or it might be custom configurations of html, aria, css and javascript.
 2. Setup Instructions
-   1. The "setup instructions" are instructions that a tester might need to perform in order to get the "setup code" into the correct configuration in order to test a specific behavior of the assistive technology. For example, the instructions may be "Click the button to open the modal".
+   1. The "setup instructions" are instructions that a tester might need to perform in order to get the "example code" into the correct configuration in order to test a specific behavior of the assistive technology. For example, the instructions may be "Click the button to open the modal".
 
 ### Role of test harness:
 
@@ -61,9 +61,9 @@ This page describes and defines "a test" from the perspective of the "test harne
 
 Each test contains at least the following parts. For clarity they are compared to the excel sheet of proposed tests in [this comment on issue 5](https://github.com/w3c/aria-at/issues/5#issuecomment-514649962). In this excel sheet, each of these rows is considered a unique "test".
 
-## 1. Setup code
+## 1. Example code
 
-The APG example code or otherwise provided html, aria, css and javascript. In the excel sheet above, the setup code is the [navigation menubar example](https://w3c.github.io/aria-practices/examples/menubar/menubar-1/menubar-1.html) code for the first page of tests and the [two-state checkbox example](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html) code for the second page of tests. There might be many tests that use the same setup code.
+The APG example code or otherwise provided html, aria, css and javascript. In the excel sheet above, the example code is the [navigation menubar example](https://w3c.github.io/aria-practices/examples/menubar/menubar-1/menubar-1.html) code for the first page of tests and the [two-state checkbox example](https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html) code for the second page of tests. There might be many tests that use the same example code.
 
 ## 2. Setup instructions
 
