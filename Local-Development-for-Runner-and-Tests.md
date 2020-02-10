@@ -10,6 +10,18 @@ For local development, do the following:
 
 To debug the website published to gh-pages, you can run "npm run build" and look at the static website built under the folder `dist/`. The website is build assuming a base URL of `https://w3c.github.io` which you will have to update before you build if you want to serve the locally or at a different location.
 
+# Test Review
+
+We have a script to summarize all tests (the "test plan") for a APG design pattern in a single html document. These review pages are hosted on GitHub pages [here](https://w3c.github.io/aria-at/review-test-plans/).
+
+If you want to review tests files you have added locally, then you can run the following script:
+
+```
+npm run review-tests
+```
+
+This script will produce HTML files in the directory `public/review`. Do not check these files in, as they are generated when the GitHub pages website builds after every new PR.
+
 # Test files
 
 If you would like to link to the tests available in the repository outside of the runner, you can do so for any test by adding the full path of the test from the root aria-at git directory to the gh-pages base url, for example:
