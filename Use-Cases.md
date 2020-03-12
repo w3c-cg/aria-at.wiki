@@ -68,7 +68,7 @@ This document is the result of a series of conversations conducted with ARIA-AT 
 | Description | This scenario describes the situation where the tester, for whatever reason, doesn’t have enough time to finish executing a test run. |
 | 6A1 | Tester follows the steps to execute the test |
 | 6A2 | Tester needs to make a pause for whatever reason |
-| 6A3 | Tester saves their work in progress and closes the applicartion |
+| 6A3 | Tester saves their work in progress and closes the application |
 
 | Alternative Flow 6B  | Tester returns to the application to finish the execution of a test |
 | :--- | :--- |
