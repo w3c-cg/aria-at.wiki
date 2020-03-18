@@ -30,7 +30,7 @@ This document is the result of a series of conversations conducted with ARIA-AT 
 | 3A2 | Test admin clicks the "Add AT/Browser combination" button, below the first AT/browser combination selected, which displays two more dropdown menus to make another selection. |
 | 3A3 | Test admin submits test run to the testers queue by clicking "Submit test run" button.  |
 
-| Alternative Flow 3B  | Test admin assigns a test run to testers (stretch goal) |
+| Alternative Flow 3B  | Test admin assigns a test run to testers |
 | :--- | :--- |
 | Description | This scenario describes the situation where the test admin assigns a test run to two testers |
 | 3B1 | Test admin selects an assistive technology and browser combination from two dropdown menus. |
