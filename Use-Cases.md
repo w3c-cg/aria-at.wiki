@@ -70,9 +70,9 @@ Depending on its state, a test design pattern could contain the following detail
 | 4 | Tester is presented with the first incomplete test in the sequence of tests in the test run. |
 | 5 | Tester reads the instructions. |
 | 6 | Tester follows the steps to execute the test. |
-| 7 | Tester reviews the results of the test. |
-| 8 | Tester goes to the next test in the test run. |
-| 9 | Tester submits test run results. |
+| 7 | Tester reviews the results of the test by clicking the "review results" button. |
+| 8 | Tester goes to the next test in the test run by clicking the "next test" button. |
+| 9 | Tester submits test run results once they have reviewed the last test in the queue by clicking the "submit results" button. |
 
 | Alternative Flow 6A  | Skipping a test |
 | :--- | :--- |
