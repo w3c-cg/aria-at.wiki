@@ -72,7 +72,7 @@ Depending on its state, a test design pattern could contain the following detail
 | 6 | Tester follows the steps to execute the test. |
 | 7 | Tester reviews the results of the test by clicking the "review results" button. |
 | 8 | Tester goes to the next test in the test run by clicking the "next test" button. |
-| 9 | Tester submits test run results once they have reviewed the last test in the queue by clicking the "submit results" button. |
+| 9 | Tester submits test run results once they have reviewed the last test in the run by clicking the "submit results" button. |
 
 | Alternative Flow 6A  | Skipping a test |
 | :--- | :--- |
@@ -83,16 +83,15 @@ Depending on its state, a test design pattern could contain the following detail
 | 6A4 | Tester is taken to Github so they can create an issue. |
 | 6A6 | Tester goes back to the application |
 | 6A7 | Tester clicks "continue" button from the modal |
-| 6A8 | Tester clicks "continue" button from the modal |
-| 6A9 | Tester goes to the next test in the test run. |
-| 6A10 | Tester submits test run results once the last test in the run is executed. |
+| 6A8 | Tester goes to the next test in the test run. |
+| 6A9 | Tester submits test run results once they have reviewed the last test in the run by clicking the "submit results" button. |
 
 | Alternative Flow 6B  | Tester doesn’t have enough time to finish  |
 | :--- | :--- |
 | Description | This scenario describes the situation where the tester, for whatever reason, doesn’t have enough time to finish executing a test run and pauses. |
 | 6B1 | Tester follows the steps to execute the test |
 | 6B2 | Tester needs to make a pause for whatever reason |
-| 6B3 | Tester clicks the "save" button s and closes the application |
+| 6B3 | Tester clicks the "save" button |
 | 6B4 | Tester leaves the application |
 
 | Alternative Flow 6C  | Tester returns to the application to finish the execution of a test run |
@@ -100,7 +99,7 @@ Depending on its state, a test design pattern could contain the following detail
 | Description | This scenario describes the situation where the tester has returned to the application to finish the execution of a test run that is in progress. |
 | 6C1 | Tester opens a test run that has been partially executed. |
 | 6C2 | Tester is presented with the first incomplete test in the sequence of tests in the test run. |
-| 6C3 | Tester submits the test run results once all tests are complete. |
+| 6C3 | Tester submits test run results once they have reviewed the last test in the run by clicking the "submit results" button. |
 
 ### Executing a Test Run: Test Run list 
 The "Execute a Test Run" page contains a list of test runs available for the tester to execute. These test runs contain different details depending on the state they are in.
@@ -109,7 +108,7 @@ The "Execute a Test Run" page contains a list of test runs available for the tes
 1. New. When a new test run has been added to the tester's queue and is ready to be executed. The label "new" is displayed next to its name. 
 2. In Progress. When a test run has been paused. The label "In Progress x of z" is displayed next to its name.
 3. Submitted. When a complete or a partial test run has been successfully executed and submitted and the run is ready for review by the test admin.  The label "Submitted" is displayed next to its name.
-4. Conflicting Results. When a test run was executed and discrepancies have been found, the tests that have said discrepancies are sent back to the testers queue. The now partial test run displays only the tests that need to be executed again. The label "Conflicting Results" is displayed next to its name.
+4. Conflicting Results. When a test run was executed and discrepancies have been found, the tests with discrepancies are sent back to the testers queue. The now partial test run displays only the tests that need to be executed again. The label "Conflicting Results" is displayed next to its name.
 
 #### Details
 Depending on its state, a test run could contain the following details:
@@ -129,7 +128,7 @@ Depending on its state, a test run could contain the following details:
 | :--- | :--- |
 | Description | This is the main success scenario. It describes the situation where only minimal review and publishing the results of a test run is required. |
 | 1 | Test admin navigates to the "Draft Test Run Results" page from the main menu |
-| 2 | Test admin selects a draft test run from a list |
+| 2 | Test admin selects a draft test run from a list. |
 | 3 | Test admin goes over the details and reviews the results. |
 | 4 | Test admin publishes the results by clicking the "Publish Test Run" button. |
 
@@ -137,7 +136,7 @@ Depending on its state, a test run could contain the following details:
 | :--- | :--- |
 | Description | This scenario describes the situation a test admin wants to know more details about an executed test. |
 | 3A1 | Test admin goes over the details and reviews the results. |
-| 3A2 | Test admin clicks one of the tests to display more details about the executed test |
+| 3A2 | Test admin clicks a test to display more details about its execution. A table is displayed right below the test |
 | 3A3 | Test admin publishes the results by clicking the "Publish Test Run" button. |
 
 ### Draft Test Run Results: Test Run list
