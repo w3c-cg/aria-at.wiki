@@ -23,7 +23,7 @@ This document is the result of a series of conversations conducted with ARIA-AT 
 | 3 | Test admin selects one assistive technology and a browser combination from two dropdown menus. |
 | 5 | Test admin submits test run to the testers queue by clicking "Submit test run" button. |
 
-| Alternative Flow 3A  | Test admin selects more than one assistive tehcnology and browser combinations |
+| Alternative Flow 3A  | Test admin selects more than one assistive technology and browser combinations |
 | :--- | :--- |
 | Description | This scenario describes the situation where test admin needs to add more than one assistive and browser combination |
 | 3A1 | Test admin selects first assistive technology and browser combination from two dropdown menus. |
@@ -32,18 +32,18 @@ This document is the result of a series of conversations conducted with ARIA-AT 
 
 | Alternative Flow 3B  | Test admin assigns a test run to testers (stretch goal) |
 | :--- | :--- |
-| Description | This scenario describes the situation where the test admin assisns a test run to two testers |
+| Description | This scenario describes the situation where the test admin assigns a test run to two testers |
 | 3B1 | Test admin selects an assistive technology and browser combination from two dropdown menus. |
-| 3B2 | Test admin selectes two testeres from a list of people that meet the requirements for the assistive technology and browser combination previosly selected |
+| 3B2 | Test admin selects two testers from a list of people that meet the requirements for the assistive technology and browser combination previously selected |
 | 3B3 | Test admin submits test run to the testers queue by clicking "Submit test run" button.  |
 
 ### Initiating a Test Run: Test Design Pattern list
-The "Initiate a Test Run" page containes a list of design patterns available for the test admin to initiate test runs. These design patterns contain different details depending on the state they are in.
+The "Initiate a Test Run" page contains a list of design patterns available for the test admin to initiate test runs. These design patterns contain different details depending on the state they are in.
 
 #### States
 1. New. When a new Test Design pattern has been added to the system. The label "New" is displayed next to its name. 
 2. Initiated. After a test admin has initiated a test run and submitted it to testers. The label "initiated" is displayed next to its name.
-3. Draft Ready. When a complete or a partial test run has been succesfully executed by the testers, the run is ready for review. The label "Draft Ready" is displayed next to its name.
+3. Draft Ready. When a complete or a partial test run has been successfully executed by the testers, the run is ready for review. The label "Draft Ready" is displayed next to its name.
 4. Conflicting Results. Once a test run has been executed, all results with discrepancies are sent back to the test admin and the test design pattern displays only the tests that need to be executed again. The label "Conflicting Results" is displayed next to its name. 
 
 #### Details
@@ -71,12 +71,12 @@ Depending on its state, a test design pattern could contain the following detail
 | 5 | Tester reads the instructions. |
 | 6 | Tester follows the steps to execute the test. |
 | 7 | Tester reviews the results of the test. |
-| 8 | Tester goes to the next test in the tes run. |
+| 8 | Tester goes to the next test in the test run. |
 | 9 | Tester submits test run results. |
 
 | Alternative Flow 6A  | Skipping a test |
 | :--- | :--- |
-| Description | This scenario describes the situation where, for whatever reason, a tester desides to skip a test in while executing a test run. |
+| Description | This scenario describes the situation where, for whatever reason, a tester decides to skip a test in while executing a test run. |
 | 6A1 | Tester follows the steps to execute the test. |
 | 6A2 | Tester clicks the "Skip test" button and a modal is displayed. The modal contains information about the test being skipped. |
 | 6A3 | Tester clicks the "Open Github Issue" button |
@@ -84,7 +84,7 @@ Depending on its state, a test design pattern could contain the following detail
 | 6A6 | Tester goes back to the application |
 | 6A7 | Tester clicks "continue" button from the modal |
 | 6A8 | Tester clicks "continue" button from the modal |
-| 6A9 | Tester goes to the next test in the tes run. |
+| 6A9 | Tester goes to the next test in the test run. |
 | 6A10 | Tester submits test run results once the last test in the run is executed. |
 
 | Alternative Flow 6B  | Tester doesn’t have enough time to finish  |
@@ -92,7 +92,7 @@ Depending on its state, a test design pattern could contain the following detail
 | Description | This scenario describes the situation where the tester, for whatever reason, doesn’t have enough time to finish executing a test run and pauses. |
 | 6B1 | Tester follows the steps to execute the test |
 | 6B2 | Tester needs to make a pause for whatever reason |
-| 6B3 | Tester clikcks the "save" button s and closes the application |
+| 6B3 | Tester clicks the "save" button s and closes the application |
 | 6B4 | Tester leaves the application |
 
 | Alternative Flow 6C  | Tester returns to the application to finish the execution of a test run |
@@ -103,13 +103,13 @@ Depending on its state, a test design pattern could contain the following detail
 | 6C3 | Tester submits the test run results once all tests are complete. |
 
 ### Executing a Test Run: Test Run list 
-The "Execute a Test Run" page containes a list of test runs available for the tester to execute. These test runs contain different details depending on the state they are in.
+The "Execute a Test Run" page contains a list of test runs available for the tester to execute. These test runs contain different details depending on the state they are in.
 
 #### States
 1. New. When a new test run has been added to the tester's queue and is ready to be executed. The label "new" is displayed next to its name. 
 2. In Progress. When a test run has been paused. The label "In Progress x of z" is displayed next to its name.
-3. Submitted. When a complete or a partial test run has been succesfully executed and submitted and the run is ready for review by the test admin.  The label "Submitted" is displayed next to its name.
-4. Conflicting Results. When a test run was executed and discrepancies have been found, the tests that have said discepancies are sent back to the testers queue. The now partial test run displays only the tests that need to be executed again. The label "Conflicting Results" is displayed next to its name.
+3. Submitted. When a complete or a partial test run has been successfully executed and submitted and the run is ready for review by the test admin.  The label "Submitted" is displayed next to its name.
+4. Conflicting Results. When a test run was executed and discrepancies have been found, the tests that have said discrepancies are sent back to the testers queue. The now partial test run displays only the tests that need to be executed again. The label "Conflicting Results" is displayed next to its name.
 
 #### Details
 Depending on its state, a test run could contain the following details:
@@ -117,7 +117,7 @@ Depending on its state, a test run could contain the following details:
 2. Name of testers expected to execute the test run
 3. Assistive Technology and Browser Combination required
 
-### Reviewing and Publishing Test Run results
+## Reviewing and Publishing Test Run results
 | Actor | Test admin |
 | :--- | :--- |
 | Use Case Overview | Once at least two testers have executed a test run, the results of this one goes to a draft mode where the test admin reviews them and later publishes them. |
@@ -144,7 +144,7 @@ Depending on its state, a test run could contain the following details:
 The "Draft Test Run Results" page contains a list of test runs grouped by test design patterns. These test runs could either be complete or partial runs. A label depending on the case is displayed for each test run.
 
 #### States
-1. Complete Run. When two testers have executed suffesully all the tests within a test run. The label "Complete Run" is displayed next to its name. 
+1. Complete Run. When two testers have executed successfully all the tests within a test run. The label "Complete Run" is displayed next to its name. 
 2. Partial Run. When two testers have executed a test run and discrepancies have been found. This means one or more tests were sent back into the testers queue to be executed again and the test run then becomes partial. The label "Partial Run" is displayed next to its name. 
 
 #### Details
@@ -157,9 +157,10 @@ A test run contain the following details:
 Once a test run has been selected, the user is taken to the detail page of said test run where in addition to the details about the test run, they can see the results of the executed run
 
 #### Details
-The draft test run page containes the following details:
+The draft test run page contains the following details:
 1. A link to the taste case
-2. Name of the testeres that executed the test run
+2. Name of the testers that executed the test run
 3. Assistive technology and browser combination used for the execution
 4. A Link to download the results in JSON
 5. A table with the results for each test in the run
+
