@@ -104,5 +104,6 @@ These labels exist for issues and PRs:
 *   `revisit later`
 *   `Agenda+` for adding something to the teleconference agenda
 *   `Agenda+` F2F for adding something to the next face-to-face meeting agenda
+*   `AT: <product>` for different AT products
 
 The workflow for test plans is managed in [this project board](https://github.com/w3c/aria-at/projects/1), where the “steps” in the columns refer to the process defined in this document for tests.
