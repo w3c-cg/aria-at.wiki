@@ -20,9 +20,9 @@ When writing the test plan, answer the following questions:
 
 A widget can be comprised of one or more interactive parts (such as a menubar full of menuitems that control submenus with more menuitems). For each part of the widget, list all possible interactions. There are categories of interactions that apply to all widgets, such as:
 
-a. User navigates to the widget (or a part of the widget)
-b. User changes the state of the widget (or a part of the widget)
-c. User navigates through a set of items or past the boundary of a group of items.
+1. User navigates to the widget (or a part of the widget)
+2. User changes the state of the widget (or a part of the widget)
+3. User navigates through a set of items or past the boundary of a group of items.
 
 ### 2. What information should be communicated to the users by the assistive technology as a result of each interaction?
 
@@ -60,7 +60,9 @@ After writing your list of tests, list every role and attribute (either implicit
 
 ## Step two: Encode each interaction into a test.
 
-Tests are mostly declarative. They describe the actions a user should take and the ideal behavior of the screen reader in response to the action. Accordingly, the test is broken down into separate observable "behaviors". A test can verify one or more behavior.
+Tests are mostly declarative. They describe the actions a user should take and the ideal behavior of the screen reader in response to the action.
+
+**Disclaimer: instead of writing raw HTML as the following section describes, tests will be mostly written in EXCEL sheets and export to csv. However, the following section contains most of the relevant pieces of the test.**
 
 For each interaction you listed in the previous step, you should create a test file. You can copy the template file under `tests/resources/TEMPLATE_TEST_FILE.html`. The test file you create should be placed in a directory that is named after the APG design pattern that includes the example you are testing.
 
@@ -72,10 +74,10 @@ The title of the test is the name of the test. It should describe the interactio
 
 ### A link tag that references an APG design pattern
 
-There should be one link tag with href set to the design pattern in the APG that contains the example under test. For example, if you are writing tests of the two-state checkbox example, you should include the following link:
+There should be one link tag with href set to the APG example under test. For example, if you are writing tests of the two-state checkbox example, you should include the following link:
 
 ```
-<link rel="help" href="https://www.w3.org/TR/wai-aria-practices-1.1/#checkbox">
+<link rel="help" href="https://w3c.github.io/aria-practices/examples/checkbox/checkbox-1/checkbox-1.html">
 ```
 
 ### Multiple link tags that reference the ARIA specification
@@ -90,21 +92,15 @@ If you are writing a test for reading a checkbox, you should see the following t
 
 ### A script element
 
-The script will contain one or more behavior tests written according to the `aria-at-harness` test API
-
-The `aria-at-harness` test API has two mandatory functions:
-- `verifyATBehavior` should be used to write declarative tests of a user actions and AT responses to that interaction.
-- `displayTestPageAndInstructions` opens the test page (specifically, an APG example widget in it's own window) and display the declarative tests iteratively.
-
-`verifyATBehavior` accepts an object with the following keys. These fully describe how to verify a behavior.
+The script will contain one test written according to the `aria-at-harness` test API. `verifyATBehavior` accepts an object with the following keys. These fully describe how to verify a behavior.
 
 #### `setupTestPage`
 
 This key is not mandatory. It is only necessary if the widget must be programmatically put into a state before the user should perform the single AT command. The "setupTestPage" value is a function that takes a document object after page load that represents the test page. The function should put the widget into the appropriate state to perform the test. For example, it might open a submenu or check a checkbox.
 
-#### `modes`
+#### `mode`
 
-The `modes` value is a list of one or more [screen reader modes](https://github.com/w3c/aria-at/wiki/Screen-Reader-Terminology-Translation#desktop-screen-reader-terms). If an interaction can be performed while the screen reader is in a given mode, you should include that mode in this list.
+The `mode` value is a list of one of [screen reader modes](https://github.com/w3c/aria-at/wiki/Screen-Reader-Terminology-Translation#desktop-screen-reader-terms).
 
 #### `task`
 
@@ -120,8 +116,5 @@ The `specific_user_instructions` value is also a human-readable string. This val
 
 The `assertions` value is a list of human-readable strings. The assertions fully describe the expected behavior of the assistive technology. The list contains the answer to the question "What information should be communicated to the users by the assistive technology as a result of this interaction?" in step one of test writing above.
 
-Break the assertions down into a list of atomic observables. This is the list of required information a screen reader should communicate in order for the test to pass, and each assertion should be able to fail or pass independently of the others. The assertions should be written in terms of the example widget in order to leave no room for ambiguity as to what the tester should observe after performing the relevant key command. If a user should hear the accessible name when navigating to a checkbox, and the accessible name of the checkbox is "Lettuce", then the test author should write the assertion: "The name 'Lettuce' is announced".
+Break the assertions down into a list of atomic observable. This is the list of required information a screen reader should communicate in order for the test to pass, and each assertion should be able to fail or pass independently of the others. The assertions should be written in terms of the example widget in order to leave no room for ambiguity as to what the tester should observe after performing the relevant key command. If a user should hear the accessible name when navigating to a checkbox, and the accessible name of the checkbox is "Lettuce", then the test author should write the assertion: "The name 'Lettuce' is announced".
 
-### When should you verify multiple behaviors in a single test file?
-
-In some scenarios, there will be multiple behavior tests in a single file. This might happen when you want to perform the same interaction but under slightly different states for the widget. The goal is for there to be a single test of an interaction, and for a tester to be able to test that interaction under slightly different circumstances. For example, you should verify the behavior of an AT after a user navigates to an unchecked checkbox and  after a user navigates to an checked checkbox in the same test.
