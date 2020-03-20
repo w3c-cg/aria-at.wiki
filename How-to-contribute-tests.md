@@ -1,5 +1,7 @@
 **Note:** These instructions are incomplete and may change a bit in the near future.
 
+**Note:** Also see [Test Contribution Process](Test-Contribution-Process).
+
 Please provide questions/feedback for these instructions in [issue 18](https://github.com/w3c/aria-at/issues/18).
 
 # What kinds of tests are we writing?
