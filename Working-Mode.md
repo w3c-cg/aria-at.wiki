@@ -9,9 +9,11 @@ Please provide feedback/questions in [issue 41](https://github.com/w3c/aria-at/i
 *   _Expected user setting_: Specifies a non-default user setting in an AT for a test.
 *   _Test_: Specifies assertions to test in a specific scenario, where each assertion has a priority and optionally an expected user setting. That is, given an implementation of an ARIA design pattern, specifies a task for a tester to complete and the assertions that need to be tested after completing the task. For example, given a checkbox, read the checkbox and then test that it's role, name, and state are correctly conveyed. Note that a screen reader may provide multiple commands that read a checkbox. So, a test includes a list of commands for the tester to test.
 *   _Test plan_: Specifies all tests for a particular implementation of an ARIA design pattern. A plan covers all AT currently supported by the project, e.g., all tests for all AT for the grouped checkbox example.
-*   _Test run_: A run of a test plan for a specific browser/AT combination, e.g., run the checkbox test with JAWS and Chrome.
-*   _Test run suite_: The set of test runs that covers all applicable, in-scope AT/Browser combinations for a test plan. In the present scope, we have 6 AT/Browser combinations, so a test run suite would have 6 test runs and cover a given test plan.
-*   _Testing round_: A collection of test run suites completed using a defined set of specific assistive technology versions. Thus, the testers would not choose which version of JAWS to use for the JAWS runs. The runs would specifically require a version, such as JAWS 2020.1912.11. A testing round would be a round of testing that completes all test plans using all in-scope assistive technologies at specific versions.
+*   _Test plan run_: A run of a test plan for a specific browser/AT combination, e.g., run the checkbox test with JAWS and Chrome.
+*   _Test plan run suite_: The set of test plan runs that covers all applicable, in-scope AT/Browser combinations for a test plan. In the present scope, we have 6 AT/Browser combinations, so a test plan run suite would have 6 test plan runs and cover a given test plan.
+*   _Test cycle_: A collection of test plan run suites completed using a defined set of specific assistive technology versions. Thus, the testers would not choose which version of JAWS to use for the JAWS runs. The runs would specifically require a version, such as JAWS 2020.1912.11. A full test cycle would be a round of testing that completes all test plans using all in-scope assistive technologies at specific versions.
+*   _Full test cycle_: A test cycle including all available test plan run suites.
+*   _Partial test cycle_: An arbitrary subset of full test cycle. This could be used for re-running a specific test plan or a specific browser/AT combination.
 *   _Raw test results_: Results from a tester running a test.
 *   _Draft test results_: Consolidated test results based on the raw test results.
 *   _Reviewed test results_: Draft test results that have been marked as reviewed by one or more AT developers.
@@ -40,10 +42,10 @@ APG Task Force | Follow up on issues with the WAI-ARIA Authoring Practices docum
     *   Are aligned with the intent of the ARIA specification and APG documentation.
     *   Are aligned with what ATs already do or what the test developer believes the AT developers are willing to implement.
 6. (Community Group) Internal review of the proposed assertions, assertion priorities, and expected user settings.
-7. (AT developer, optionally Web developer) Review the proposed assertions, assertion priorities, and expected user settings (within 3 weeks prior to next testing round)
+7. (AT developer, optionally Web developer) Review the proposed assertions, assertion priorities, and expected user settings (within 3 weeks prior to next full test cycle)
 8. (Test developer) Address any review feedback.
-9. (Test admin) Initiate a testing round. Assign testers to different test runs.
-10. (Tester) Run the test as part of a testing round. Each test is run by at least two testers.
+9. (Test admin) Initiate a full test cycle or a partial test cycle. Assign testers to different test plan runs.
+10. (Tester) Run the test as part of a test cycle. Each test is run by two testers.
 11. (Tester) Report raw test results.
 12. (Test admin) Resolve any differences between raw results from different testers.
 13. (Test admin) Report draft test results.
