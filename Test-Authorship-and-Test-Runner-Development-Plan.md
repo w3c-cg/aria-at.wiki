@@ -57,8 +57,8 @@ The versions of the build will be the same from release to release. For example 
 
 #### Work stream 1.1: Collect screen reader developer input with demo testing for checkbox, combobox, menubar, and grid
 
-Timeline | Task | Owner | Collaborators
----------|------|-------|--------------
+Timeline | Week | Task | Owner | Collaborators
+---------|------|------|-------|--------------
 Feb 3-7 | Week 1 | Build tool for reviewing existing tests of a design pattern | Bocoup | 
 Feb 10-14 | Week 1-2 | Complete test files for checkbox, combobox, menubar and grid | ARIA-AT CG | Bocoup
 Feb 17-21 | Week 3 | Test these patterns with JAWS, NVDA, and VoiceOver in Chrome and Firefox on Windows and Chrome on Mac in the ARIA-AT prototype runner. Upload test results into ARIA-AT repository. | ARIA-AT CG | Bocoup
@@ -73,8 +73,8 @@ March 23-27 | Week 7 | Share project vision, viability, plan and stakeholder con
 #### Work stream 1.2: Create design mock-ups for runner website base on experience with prototype
 
 
-Timeline | Task | Owner | Collaborators
----------|------|-------|--------------
+Timeline | Week | Task | Owner | Collaborators
+---------|------|------|-------|--------------
 Feb 3-24 | Week 1-4 | Collaborate and document requirements for the test runner. Analyze gaps between prototype and use cases | Bocoup | ARIA-AT CG
 Mar 2-13 | Week 5-6 | Create wireframes for test runner and results websites | Bocoup | 
 
@@ -88,8 +88,8 @@ Overview: Create the test runner and the results website. Collect feedback and a
 #### Work stream 2.1: Build production system
 
 
-Timeline | Task | Owner | Collaborators
----------|------|-------|--------------
+Timeline | Week | Task | Owner | Collaborators
+---------|------|------|-------|--------------
 Mar 9-13 | Week 6 | Research and plan: Break work into milestones based on use case prioritization; Develop high-level system requirements for each milestone; Break work into sprints for each milestone | ARIA-AT CG | Bocoup
 Mar 9 - May 8 | Week 6-14 | Develop production system: Lay down foundations for the website; Build website based on feature prioritization; Document use of Test Runner for testers; Address feedback | Bocoup
 Apr 27 - May 1 | Week 13 | Provide feedback on testing system | AT developers | Bocoup
@@ -101,8 +101,8 @@ May 11-29 | Week 15-17 | Fix critical issues identified by pilot; Final producti
 
 
 
-Timeline | Task | Owner | Collaborators
----------|------|-------|--------------
+Timeline | Week | Task | Owner | Collaborators
+---------|------|------|-------|--------------
 April 6-10 | Week 10 | Complete development of test plans 1-2 | ARIA-AT CG |
 April 13-17 | Week 11 | Review test plans 1-2 | AT developers |
 April 20-24 | Week 12 | Complete development of test plans 3-4 | ARIA-AT CG |
