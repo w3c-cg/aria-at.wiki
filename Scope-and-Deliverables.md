@@ -19,3 +19,13 @@ Publish assessments of quality of support provided to users of assistive technol
 * Analyze and categorize types of issues found.
 * Determine how well they map to documentation of ARIA roles, states, and properties in the examples.
 * Determine fields needed in a data model to capture results.
+
+
+### Current AT / Browser combinations
+
+* JAWS/Chrome
+* JAWS/Firefox
+* NVDA/Chrome
+* NVDA/Firefox
+* Mac VoiceOver/Chrome
+* Mac VoiceOver/Safari
