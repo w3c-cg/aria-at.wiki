@@ -47,7 +47,7 @@ APG Task Force | Follow up on issues with the WAI-ARIA Authoring Practices docum
 9. (Test admin) Initiate a full test cycle or a partial test cycle. Assign testers to different test plan runs.
 10. (Tester) Run the test as part of a test cycle. Each test is run by two testers.
 11. (Tester) Report raw test results.
-12. (Test admin) Resolve any differences between raw results from different testers.
+12. (Tester, Test admin) Resolve any differences between raw results from different testers.
 13. (Test admin) Report draft test results.
 14. (AT developer, optionally Web developer) Review the draft test results. (Timebox: TODO)
     *   Provide feedback if any in the relevant GitHub issue.
