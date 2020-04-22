@@ -103,8 +103,8 @@ May 11-29 | Week 15-17 | Fix critical issues identified by pilot; Final producti
 
 Timeline | Week | Task | Owner | Collaborators
 ---------|------|------|-------|--------------
-April 13-17 | Week 11 | Complete development of test plans 1-2 | ARIA-AT CG |
-April 20-24 | Week 12 | Review test plans 1-2 | AT developers |
+April 20-24 | Week 12 | Complete development of test plans 1-2 | ARIA-AT CG |
+April 27 - May 1 | Week 13 | Review test plans 1-2 | AT developers |
 April 27 - May 1 | Week 13 | Complete development of test plans 3-4 | ARIA-AT CG |
 May 4-8 | Week 14 | Review test plans 3-4 | AT developers |
 May 4-8 | Week 14 | Run pilot tests of baseline set: each baseline test run by a TF member and a trained tester; compare TF member results with tester results, look for system problems, usability problems, training problems. | Testers | Bocoup
