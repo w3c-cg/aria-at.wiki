@@ -94,6 +94,10 @@ If there are disagreements that can’t be resolved among the involved parties, 
 
 ## GitHub management
 
+Anyone in the community group can and is encouraged to review PRs.
+
+@mfairchild365 and @zcorpan are able to merge reviewed PRs to protected branches.
+
 These labels exist for issues and PRs:
 
 *   `test`
