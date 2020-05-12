@@ -1,7 +1,5 @@
 **Note:** These instructions are incomplete and may change a bit in the near future.
 
-**Note:** Also see [Test Contribution Process](Test-Contribution-Process).
-
 Please provide questions/feedback for these instructions in [issue 18](https://github.com/w3c/aria-at/issues/18).
 
 # What kinds of tests are we writing?
@@ -16,7 +14,15 @@ ARIA-AT tests must be generic. Tests are written in terms that can be used to de
 
 If you are writing tests for a new or untested example widget, you should first write a "test plan". A test plan is a comprehensive list of tests that should be written. For this test suite, a test plan is a list of all realistic interactions a user might have with the example widget. After you have this list, you can write tests for each interaction in the appropriate format.
 
-## Step one: outline all interactions to test in a test plan
+## Select a test plan to work on
+
+See the [Test Plan Workflow](https://github.com/w3c/aria-at/projects/1) project board for which test plans are in progress and which are in the backlog.
+
+If you want to pick up something in the backlog, [file a new issue for it](https://github.com/w3c/aria-at/issues/new?labels=tests&template=test-plan.md&title=Create+tests+for+APG+design+pattern%3A+%5BTEST+PLAN%5D) and edit the card in the project board to link to the new issue.
+
+Review the [process in the working mode document](https://github.com/w3c/aria-at/wiki/Working-Mode#process) -- the columns in the project board correspond to steps in the process.
+
+## Outline all interactions to test in a test plan
 
 When writing the test plan, answer the following questions:
 
@@ -62,19 +68,98 @@ For this step, test writing requires deep familiarity with all the screen reader
 
 After writing your list of tests, list every role and attribute (either implicit or explicit) that is used by the AT to describe the widget to the user. By the end of your test writing for a widget, there should be at least one test for each attribute used within the widget.
 
-## Step two: Encode each interaction into a test.
+## Encode each interaction into a test
 
-Tests are mostly declarative. They describe the actions a user should take and the ideal behavior of the screen reader in response to the action.
+Contribute tests for new design pattern:
 
-**Disclaimer: instead of writing raw HTML as the following section describes, tests will be mostly written in EXCEL sheets and export to csv. However, the following section contains most of the relevant pieces of the test.**
+1. Create a new folder for the test plan (replace "design-pattern" with something else): `tests/design-pattern/`
+2. Copy `tests/checkbox/data` to `tests/design-pattern/data`
+3. Change the csv files. The information in these files is documented below.
+4. Write `setupScript` javascript function in javascript files, located at: `tests/design-pattern/data/js`
+5. Run `node scripts/create-tests.js tests/design-pattern`
 
-For each interaction you listed in the previous step, you should create a test file. You can copy the template file under `tests/resources/TEMPLATE_TEST_FILE.html`. The test file you create should be placed in a directory that is named after the APG design pattern that includes the example you are testing.
+Contribute tests to existing design pattern, or edit tests:
 
-The test file is an HTML file with some metadata and a single script tag. All test files should include the following parts:
+1. Clone repo, open excel sheet of tests, edits or add tests.
+2. Edit or add `setupScript` javascript files.
+3. Re-run script.
+4. Check in files.
 
-### Test name in the title tag
+### `commands.csv`
+
+#### `testId`
+
+The test id. Multiple rows can have the same `testId`, e.g. if they vary on `mode`
+
+### `task`
+
+The `task` value is a human-readable string. The content of the string is a generic description of an action a user takes in the form of `<action> <noun>`, such as "operate checkbox" or "navigate to menuitem" or "navigate through checkbox group".
+
+The `task` string is used as a key to find the set of specific AT commands a user should perform during the execution of the test. These are the sets of the commands that constitute the answer to the question "When will this information be communicated" described in step one of test writing above. It is possible that the same `task` string will used for more than one tests you write for a single widget (for example, if you are testing navigating to a menuitem in a menubar and navigating to a menuitem in a submenu, the task in both cases will be "navigate to menuitem"). In general, all tests that should be performed using the same set of commands should have the same `task` string.
+
+### `mode`
+
+The `mode` value is a list of one of [screen reader modes](https://github.com/w3c/aria-at/wiki/Screen-Reader-Terminology-Translation#desktop-screen-reader-terms).
+
+### `at`
+
+A key for an assistive technology that is listed in `tests/support.json`, e.g. `voiceover-macos`.
+
+### `commandA` through `commandF`
+
+TODO document this.
+
+## `references.csv`
+
+TODO document this.
+
+## `tests.csv`
+
+### `testId`
+
+The test id.
+
+### `title`
 
 The title of the test is the name of the test. It should describe the interaction and the AT behavior in straightforward and brief terms. When reviewing support for the widget, a web author should be able to see whether a test with this name passes or fails and be able to get a reasonable idea of the experience of an AT user of this widget.
+
+### `appliesTo`
+
+The name of one or more assistive technologies, that is listed in `tests/support.json`, e.g. "NVDA,JAWS", or a group, e.g. "Desktop Screen Readers".
+
+### `mode`
+
+Same as in `commands.csv` documented above.
+
+### `task`
+
+Same as in `commands.csv` documented above.
+
+### `setupScript`
+
+TODO document this.
+
+### `setupScriptDescription`
+
+TODO document this.
+
+### `refs`
+
+TODO document this.
+
+### `instructions`
+
+TODO document this.
+
+### `assertion1` through `assertion6`
+
+TODO document this.
+
+The assertions are human-readable strings. The assertions fully describe the expected behavior of the assistive technology. The list contains the answer to the question "What information should be communicated to the users by the assistive technology as a result of this interaction?" in the preceding section.
+
+Break the assertions down into a list of atomic observable. This is the list of required information a screen reader should communicate in order for the test to pass, and each assertion should be able to fail or pass independently of the others. The assertions should be written in terms of the example widget in order to leave no room for ambiguity as to what the tester should observe after performing the relevant key command. If a user should hear the accessible name when navigating to a checkbox, and the accessible name of the checkbox is "Lettuce", then the test author should write the assertion: "Name 'Lettuce' is conveyed".
+
+## Outdated documentation (TODO)
 
 ### A link tag that references an APG design pattern
 
@@ -102,23 +187,6 @@ The script will contain one test written according to the `aria-at-harness` test
 
 This key is not mandatory. It is only necessary if the widget must be programmatically put into a state before the user should perform the single AT command. The "setupTestPage" value is a function that takes a document object after page load that represents the test page. The function should put the widget into the appropriate state to perform the test. For example, it might open a submenu or check a checkbox.
 
-#### `mode`
-
-The `mode` value is a list of one of [screen reader modes](https://github.com/w3c/aria-at/wiki/Screen-Reader-Terminology-Translation#desktop-screen-reader-terms).
-
-#### `task`
-
-The `task` value is a human-readable string. The content of the string is a generic description of an action a user takes in the form of `<action> <noun>`, such as "operate checkbox" or "navigate to menuitem" or "navigate through checkbox group".
-
-The `task` string is used as a key to find the set of specific AT commands a user should perform during the execution of the test. These are the sets of the commands that constitute the answer to the question "When will this information be communicated" described in step one of test writing above. It is possible that the same `task` string will used for more than one tests you write for a single widget (for example, if you are testing navigating to a menuitem in a menubar and navigating to a menuitem in a submenu, the task in both cases will be "navigate to menuitem"). In general, all tests that should be performed using the same set of commands should have the same `task` string.
-
 #### `specific_user_instructions`
 
 The `specific_user_instructions` value is also a human-readable string. This value should be different for every test file. This string describes the action such that a tester can perform it without ambiguity, and to do so it is specific to the example widget (unlike the `task` above). For example, "navigate to the first checkbox" or "navigate through the first group in the second submenu".
-
-#### `assertions`
-
-The `assertions` value is a list of human-readable strings. The assertions fully describe the expected behavior of the assistive technology. The list contains the answer to the question "What information should be communicated to the users by the assistive technology as a result of this interaction?" in step one of test writing above.
-
-Break the assertions down into a list of atomic observable. This is the list of required information a screen reader should communicate in order for the test to pass, and each assertion should be able to fail or pass independently of the others. The assertions should be written in terms of the example widget in order to leave no room for ambiguity as to what the tester should observe after performing the relevant key command. If a user should hear the accessible name when navigating to a checkbox, and the accessible name of the checkbox is "Lettuce", then the test author should write the assertion: "The name 'Lettuce' is announced".
-
