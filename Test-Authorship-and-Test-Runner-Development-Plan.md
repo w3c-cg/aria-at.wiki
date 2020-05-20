@@ -84,7 +84,6 @@ Mar 2-13 | Week 5-6 | Create wireframes for test runner and results websites | B
 
 Overview: Create the test runner and the results website. Collect feedback and address concerns. Create a test contribution workflow. Run all tests and report any bugs found in browsers, accessibility APIs and assistive technologies.
 
-
 #### Work stream 2.1: Build production system
 
 
@@ -93,8 +92,8 @@ Timeline | Week | Task | Owner | Collaborators
 Mar 9-13 | Week 6 | Research and plan: Break work into milestones based on use case prioritization; Develop high-level system requirements for each milestone; Break work into sprints for each milestone | ARIA-AT CG | Bocoup
 Mar 9 - May 8 | Week 6-14 | Develop production system: Lay down foundations for the website; Build website based on feature prioritization; Document use of Test Runner for testers; Address feedback | Bocoup
 Apr 27 - May 1 | Week 13 | Provide feedback on testing system | AT developers | Bocoup
-May 11-15 | Week 15 | Prioritize feedback from pilot test run of production system: | ARIA-AT CG | Bocoup
-May 11-29 | Week 15-17 | Fix critical issues identified by pilot; Final production system prep | Bocoup | ARIA-AT CG
+May 11 - May 15 | Week 15 | Run usability testing on test runner | Bocoup | ARIA-AT CG
+May 25 - June 5 | Week 17-18 | Fix critical issues identified by pilot; Final production system prep | Bocoup | ARIA-AT CG
 
 
 #### Work stream 2.2: Write tests and run pilot before end of development phase
@@ -107,14 +106,13 @@ April 20-24 | Week 12 | Complete development of test plans 1-2 | ARIA-AT CG |
 April 27 - May 1 | Week 13 | Review test plans 1-2 | AT developers |
 April 27 - May 1 | Week 13 | Complete development of test plans 3-4 | ARIA-AT CG |
 May 4-8 | Week 14 | Review test plans 3-4 | AT developers |
-May 11-15 | Week 15 | Run pilot tests of baseline set: each baseline test run by a CG member | ARIA-AT CG |
 May 11-15 | Week 15 | Run usability test: look for system problems, usability problems, training problems. | Testers | Bocoup
 May 11-15 | Week 15 | Complete development of test plans 5-n | ARIA-AT CG |
 May 18-22 | Week 16 | Review test plans 5-n | AT developers | 
 May 18-22 | Week 16 | Train testers | ARIA-AT CG | Bocoup, testers
-May 25-29 | Week 17 | Run first full test cycle with 6 browser/screen reader combinations | ARIA-AT CG | 
-June 1-5 | Week 18 | Make draft test results ready for review for stakeholders | ARIA-AT CG | 
-June 1-12 | Week 19 | Review and provide feedback on draft test results (test plans 1-2) | AT developers | 
-June 15-19 | Week 20 | Review and provide feedback on draft test results (test plans 3-4) | AT developers | 
-June 22-26 | Week 21 | Review and provide feedback on draft test results (test plans 5-n) | AT developers | 
-
+May 27-June 2 | Week 17 | Run pilot test of first 3 tests | ARIA-AT CG | 
+June 8-12 | Week 19 | Run first full test cycle with 6 browser/screen reader combinations | ARIA-AT CG | 
+June 15-19 | Week 20 | Make draft test results ready for review for stakeholders | ARIA-AT CG | 
+June 22-26 | Week 21 | Review and provide feedback on draft test results (test plans 1-2) | AT developers | 
+June 29 - July 3 | Week 22 | Review and provide feedback on draft test results (test plans 3-4) | AT developers | 
+July 6-10 | Week 23 | Review and provide feedback on draft test results (test plans 5-n) | AT developers | 
