@@ -105,14 +105,14 @@ Timeline | Week | Task | Owner | Collaborators
 April 20 - May 27 | Week 12-17 | Complete development of test plans 1-2 | ARIA-AT CG |
 May 11-15 | Week 15 | Run usability test: look for system problems, usability problems, training problems. | Testers | Bocoup
 May 27-June 7 | Week 17 | Run pilot test of first 2 tests | ARIA-AT CG | 
-? | ? | Review test plans 1-2 | AT developers |
-? | ? | Complete development of test plans 3-4 | ARIA-AT CG |
-? | ? | Review test plans 3-4 | AT developers |
-? | ? | Complete development of test plans 5-n | ARIA-AT CG |
-? | ? | Review test plans 5-n | AT developers | 
-? | ? | Train testers | ARIA-AT CG | Bocoup, testers
-? | ? | Run first full test cycle with 6 browser/screen reader combinations | ARIA-AT CG | 
-? | ? | Make draft test results ready for review for stakeholders | ARIA-AT CG | 
-? | ? | Review and provide feedback on draft test results (test plans 1-2) | AT developers | 
-? | ? | Review and provide feedback on draft test results (test plans 3-4) | AT developers | 
-? | ? | Review and provide feedback on draft test results (test plans 5-n) | AT developers | 
+TBD H2 2020 | | Review test plans 1-2 | AT developers |
+TBD H2 2020 | | Complete development of test plans 3-4 | ARIA-AT CG |
+TBD H2 2020 | | Review test plans 3-4 | AT developers |
+TBD H2 2020 | | Complete development of test plans 5-n | ARIA-AT CG |
+TBD H2 2020 | | Review test plans 5-n | AT developers | 
+TBD H2 2020 | | Train testers | ARIA-AT CG | Bocoup, testers
+TBD H2 2020 | | Run first full test cycle with 6 browser/screen reader combinations | ARIA-AT CG | 
+TBD H2 2020 | | Make draft test results ready for review for stakeholders | ARIA-AT CG | 
+TBD H2 2020 | | Review and provide feedback on draft test results (test plans 1-2) | AT developers | 
+TBD H2 2020 | | Review and provide feedback on draft test results (test plans 3-4) | AT developers | 
+TBD H2 2020 | | Review and provide feedback on draft test results (test plans 5-n) | AT developers | 
