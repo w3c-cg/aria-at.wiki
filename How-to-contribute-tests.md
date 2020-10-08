@@ -153,6 +153,11 @@ For example, the file name "focusonfirstlink" corresponds to `js\focusonfirstlin
 
 A short description on what the setup script does.
 
+Examples:
+* "sets focus on the 'Font' menu item"
+* "sets focus on a link just before the menubar"
+
+
 ### `refs`
 
 Space separated list of ARIA roles, properties and states associated with the test associated with the row.
