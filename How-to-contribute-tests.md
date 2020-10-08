@@ -112,7 +112,7 @@ Keyboard command sequence related to executing the task using key codes in [reso
 ## `references.csv`
 
 This document provides references for the `refs` column of the `tests.csv`.
-The `refs` column contains ARIA roles, properties and states values associated with the test row in `test.csv`.  
+The `refs` column contains ARIA roles, properties and states values associated with the test associated with the row in `test.csv`.  
 
 ### refId
 
@@ -146,19 +146,26 @@ Same as in `commands.csv` documented above.
 
 ### `setupScript`
 
-TODO document this.
+Is a file name to a file in the `js` directory.  
+For example, the file name "focusonfirstlink" corresponds to `js\focusonfirstlink.js`.
 
 ### `setupScriptDescription`
 
-TODO document this.
+A short description on what the setup script does.
 
 ### `refs`
 
-TODO document this.
+Space separated list of ARIA roles, properties and states associated with the test associated with the row.
 
 ### `instructions`
 
-TODO document this.
+A short description of the task, starting with a verb.
+If the description requires more than one statement, the `|` can be used to separate statements. 
+
+Examples:
+* Navigate to the 'Text Formatting' menubar
+* Open "Font" menu with down arrow. | Navigate to 'Sans-serif' menu item radio.
+
 
 ### `assertion1` through `assertion6`
 
