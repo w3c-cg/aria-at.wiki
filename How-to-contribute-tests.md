@@ -107,7 +107,7 @@ A key for an assistive technology that is listed in `tests/support.json`, e.g. `
 
 ### `commandA` through `commandF`
 
-Keyboard command sequence related to executing the task using key codes in `[resources/keys.mjs](https://github.com/w3c/aria-at/blob/master/tests/resources/keys.mjs)` 
+Keyboard command sequence related to executing the task using key codes in [resources/keys.mjs](https://github.com/w3c/aria-at/blob/master/tests/resources/keys.mjs)
 
 ## `references.csv`
 
