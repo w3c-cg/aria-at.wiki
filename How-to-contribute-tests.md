@@ -111,7 +111,7 @@ Keyboard command sequence related to executing the task using key codes in [reso
 
 ## `references.csv`
 
-This document provides references for the `refs` column of the `tests.csv'.
+This document provides references for the `refs` column of the `tests.csv`.
 The `refs` column contains ARIA roles, properties and states values associated with the test row in `test.csv`.  
 
 ### refId
