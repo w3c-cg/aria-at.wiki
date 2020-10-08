@@ -111,7 +111,14 @@ Keyboard command sequence related to executing the task using key codes in [reso
 
 ## `references.csv`
 
-TODO document this.
+This document provides references for the `refs` column of the `tests.csv'.
+
+### refId
+
+
+
+### value
+
 
 ## `tests.csv`
 
