@@ -168,17 +168,24 @@ A short description of the task, starting with a verb.
 If the description requires more than one statement, the `|` can be used to separate statements. 
 
 Examples:
-* Navigate to the 'Text Formatting' menubar
-* Open "Font" menu with down arrow. | Navigate to 'Sans-serif' menu item radio.
-
+* "Navigate to the 'Text Formatting' menubar"
+* "Open "Font" menu with down arrow. | Navigate to 'Sans-serif' menu item radio."
 
 ### `assertion1` through `assertion6`
-
-TODO document this.
 
 The assertions are human-readable strings. The assertions fully describe the expected behavior of the assistive technology. The list contains the answer to the question "What information should be communicated to the users by the assistive technology as a result of this interaction?" in the preceding section.
 
 Break the assertions down into a list of atomic observable. This is the list of required information a screen reader should communicate in order for the test to pass, and each assertion should be able to fail or pass independently of the others. The assertions should be written in terms of the example widget in order to leave no room for ambiguity as to what the tester should observe after performing the relevant key command. If a user should hear the accessible name when navigating to a checkbox, and the accessible name of the checkbox is "Lettuce", then the test author should write the assertion: "Name 'Lettuce' is conveyed".
+
+The assertions can have priorities, the default is "1", but a assertion that is not as important can be given the priority "2".
+To give an assertion the priority "2", start the string with `2:`.
+
+Example assertions:
+* "The role 'menubar' is conveyed"
+* "The menubar name 'Text Formatting' is conveyed"
+* "The menu item name "Font" is conveyed"
+* "Availability of a submenu is conveyed"
+* "2: The position of the item and number of items in the menubar are conveyed"
 
 ## Outdated documentation (TODO)
 
