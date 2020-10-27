@@ -14,4 +14,4 @@
 
 If you would prefer to skip building the pages manually and/or share the tests with another colleague you can do the following:
 1. Commit and push the changed test data files to GitHub
-2. Open a draft pull request. Github actions will automatically generate the test and review files and commit them to your branch. And prefix your PR with a link to review those changes. 
+2. Open a draft pull request. Github actions will automatically generate the test and review files and commit them to your branch. And prefix your PR with a link to review those changes.
