@@ -1,6 +1,6 @@
 Welcome to the aria-at wiki!
 
-You can review the current tests [here](https://w3c.github.io/aria-at/)
+You can review the current tests [here](https://w3c.github.io/aria-at/).
 
 Here are the important pages to start contributing:
 
