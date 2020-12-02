@@ -119,6 +119,7 @@ The `refs` column contains ARIA roles, properties and states values associated w
 The name of reference information. The following is a list of `refId`s that are often included:
 * `author`
 * `authorEmail`
+* `designPattern` - The value contains the link to the design pattern found in ARIA Practices, like https://w3c.github.io/aria-practices/#checkbox
 * `example` - **required** - The value contains the link to original example html from aria practices, like `https://w3c.github.io/aria-practices/examples/accordion/accordion.html`
 * `reference` - **required** - The value contains a link to the reference `html` file for the example the user will be using doing the test, like `reference/2020-11-23_175030/checkbox-1/checkbox-1.html`. A skeleton for this reference can be generated from the `example` using the `update-reference` script. The reference should be placed in the `reference` directory for the test in a subdirectory named with the date of creation format `YYYY-MM-DD_HHmmss`. Anything this reference needs to change in a way that might effect test results (i.e not just fixing a typo) a whole new reference subdirectory should be created and this file should be updated.
 * states, properties, roles - The key should be names of relevant roles, properties, and states for the example used in the `tests.csv`. The corresponding value should be the url with more information about this reference. 
