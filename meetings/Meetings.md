@@ -1,7 +1,22 @@
 ## 2021 Meetings
 
+### 2021 Meeting Plan
+
+Three separate meeting series are being held in 2021, based on workstreams:
+1. Weekly community group meeting:
+   * Focused on screen reader test writing and manual test runs and verification for all but last week of the month.
+   * Last week of the month is a round up of all work across all workstreams.
+   * Held on Thursdays at 3:00 PM US eastern time.
+2. Weekly ARIA-AT app Development:   
+   * Focused on design and engineering of the aria-at.w3.org app.
+   * Date/time TBD; will only be held during weeks when this workstream is active.
+3. Weekly assistive technology automation development:
+   * Focused on development of the assistive technology automation driver for running aria-at tests.
+   * Date/time TBD; only held during weeks when this workstream is active.
+   
 ### January 2021 Meetings
 
+* [[January-21,-2021-Community-Group-Meeting]]
 * [[January-14,-2021-Community-Group-Meeting]]
 
 ## December 2020 and earlier
