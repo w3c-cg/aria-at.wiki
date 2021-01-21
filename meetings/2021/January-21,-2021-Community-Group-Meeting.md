@@ -6,13 +6,10 @@
 * Next community group meeting is January 28.
 * Any quick announcements?
 
-### topic 1 title
+### Role announcement consistency
 
-topic 1 description, goals, links, etc.
-
-### topic 2 title
-
-topic 2 description, goals, links, etc.
+* How opinioniated is aria-at about the words screen readers use to convey roles?
+* [aBbility to provide additional guidance for individual assertions · Issue #366 · w3c/aria-at](https://github.com/w3c/aria-at/issues/366)
 
 ## Meeting Resources
 
