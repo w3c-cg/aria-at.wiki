@@ -13,7 +13,9 @@ Three separate meeting series are being held in 2021, based on workstreams:
 3. Weekly assistive technology automation development:
    * Focused on development of the assistive technology automation driver for running aria-at tests.
    * Date/time TBD; only held during weeks when this workstream is active.
-   
+
+[[Instructions-for-Meeting-Organizers]]
+
 ### January 2021 Meetings
 
 * [[January-28,-2021-Community-Group-Meeting]]
