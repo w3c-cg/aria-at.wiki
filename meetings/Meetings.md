@@ -16,6 +16,7 @@ Three separate meeting series are being held in 2021, based on workstreams:
    
 ### January 2021 Meetings
 
+* [[January-28,-2021-Community-Group-Meeting]]
 * [[January-21,-2021-Community-Group-Meeting]]
 * [[January-14,-2021-Community-Group-Meeting]]
 
