@@ -15,14 +15,18 @@
    * APG redesign (Bocoup): Feb 16 (includes aria-at integration)
    * Test writing (PAC): already running, but need to plan backlog prioritization discussions.
 
-### Test writing overview
+### Working mode updates
 
-* Pr overview
-* Highlight dependencies on other workstreams as planning inputs
+[Updates to Working Mode/Test Review Process · Issue #375 · w3c/aria-at](https://github.com/w3c/aria-at/issues/375)
+
+
+### New test development planning
+
+* Any dependencies on other workstreams that we need to highlight as planning inputs?
+* Pr triage: order of review/merge?
 
 ### TBD
 
-Remaining topics still being planned.
 
 ## Meeting Resources
 
