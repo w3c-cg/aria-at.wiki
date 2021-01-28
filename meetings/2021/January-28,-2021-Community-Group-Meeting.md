@@ -25,8 +25,11 @@
 * Any dependencies on other workstreams that we need to highlight as planning inputs?
 * Pr triage: order of review/merge?
 
-### TBD
+### Issues related to example page load
 
+* [Should the screen reader setting to automatically read web pages on load be disabled for testing? · Issue #370 · w3c/aria-at](https://github.com/w3c/aria-at/issues/370)
+* [Potential setup script improvements · Issue #369 · w3c/aria-at](https://github.com/w3c/aria-at/issues/369)
+* [How to reset state within a test · Issue #358 · w3c/aria-at](https://github.com/w3c/aria-at/issues/358)
 
 ## Meeting Resources
 
