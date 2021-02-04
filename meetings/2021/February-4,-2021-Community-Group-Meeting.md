@@ -4,7 +4,8 @@
 * Meeting focus: screen reader test writing and manual test runs
 * Next community group meeting: February 11
 * Quick announcements:
-    * None
+    * Next week's Community Group meeting (February 11th) will run for 90 minutes, and be dedicated to kicking off the next phase of the ARIA-ATT app development workstream.  Matt will send out the public mailing list reminder with more info.
+    * To avoid confusion, the same Zoom link should be used for all Community Group meetings going forward, irrespective of chair/organiser.
 
 ### Proposed Agenda Items
 
@@ -24,5 +25,5 @@ These items can be discussed if there is time remaining after working through th
 
 ## Meeting Resources
 
-* Link to meeting minutes will be provided after the call.
+* [Meeting Minutes](https://www.w3.org/2021/02/04-aria-at-minutes.html)
 * [[All Meetings|Meetings]]
