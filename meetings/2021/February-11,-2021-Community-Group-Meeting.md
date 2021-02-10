@@ -14,9 +14,9 @@
         - Seth Thompson, he/him, Product Owner
         - Jes Daigle, she/her, Engineering Manager / Project Support
         - Sheila Moussavi, she/her, Project Support
-        - Boaz Sender, he/him, Account Manager
+        - Boaz Sender, he/him, Project Support
     - Facebook
-        - Matt King, he/him, Client
+        - Matt King, he/him, Sponsor, CG Chair
 - Code of Conduct
 
 ### Scope
@@ -38,7 +38,7 @@
     - Upgrade App to support hybrid manual and automated test results.
     - Upgrade App to incorporate test sources beyond APG
     - Add accessible UX affordances to handle increased scale of data, including pagination and search
-### Delivery Process
+### Logistics
 - Timeline
     - Project Start Date: February 16, 2021
     - Projected End Date: December 31, 2021
