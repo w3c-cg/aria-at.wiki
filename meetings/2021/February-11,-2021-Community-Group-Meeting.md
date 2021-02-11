@@ -13,7 +13,6 @@
     - Bocoup
         - Seth Thompson, he/him, Product Owner
         - Jes Daigle, she/her, Engineering Manager / Project Support
-        - Sheila Moussavi, she/her, Project Support
         - Boaz Sender, he/him, Project Support
     - Facebook
         - Matt King, he/him, Sponsor, CG Chair
