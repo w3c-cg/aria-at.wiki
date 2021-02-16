@@ -8,8 +8,8 @@
         1. Multiple agenda labels to match the meeting plan ([issue 386](https://github.com/w3c/aria-at/issues/386))
         2. Updates to Working Mode/Test Review Process ([issue 375](https://github.com/w3c/aria-at/issues/375))
         3. Need better way to discern if NVDA is in browse mode ([issue 382](https://github.com/w3c/aria-at/issues/382))
-    
-    It will be good to determine who wants to take on the action items from these.
+        
+        It will be good to determine who wants to take on the action items from these.
 
 ### Proposed Agenda Items
 
