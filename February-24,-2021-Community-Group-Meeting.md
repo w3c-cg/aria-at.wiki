@@ -25,9 +25,9 @@
 - Success Criteria
     - Research implementation feasibility on 5 platforms, and implement driver on 2 or more
     - Write a draft spec of AT driver protocol
-    - Unify manual and automated test formats and incorporate test sources beyond APG
+    - Unify manual and automated test formats (ensure test format doesn't preclude sources beyond APG)
     - Set up automated Test Harness and run one test end-to-end from CI environment to ARIA-AT App
-    - Get buy in broader stakeholders including AT vendors and all browser vendors
+    - Get buy in from broader stakeholders including AT vendors and all browser vendors
     - Plan alignment with web developer tools including WebDriver API semantics and DevTools integration
     - Center marginalized AT developers, manual testers, web devs, and others as co-designers
     - Mentor 1-2 beginners from under-represented backgrounds in contributing to the AT Automation project
