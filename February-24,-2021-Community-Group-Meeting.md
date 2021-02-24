@@ -8,7 +8,7 @@
 ### Introductions
 - Roles
     - Bocoup
-        - Simon Pieters, Principal Engineer
+        - Simon Pieters, he/they, Principal Engineer
         - Seth Thompson, he/him, Product Manager
         - Jes Daigle, she/her, Engineering Manager / Project Support
         - Sheila Moussavi, she/her, Project Support
