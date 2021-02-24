@@ -35,7 +35,7 @@
     - Recruit and work with co-design experts on automated test format
     - Implement AT Drivers
         - NVDA on Windows
-        - Narrator on Windows
+        - JAWS on Windows
         - VoiceOver on macOS
     - Test feasibility and implement mobile AT Drivers
         - VoiceOver on iOS
