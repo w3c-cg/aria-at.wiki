@@ -10,6 +10,7 @@
         3. Need better way to discern if NVDA is in browse mode ([issue 382](https://github.com/w3c/aria-at/issues/382))
         
         It will be good to determine who wants to take on the action items from these.
+    * Next week's meeting (February 25) will also have a test writing focus, as the other workstreams are only just resuming.
 
 ### Proposed Agenda Items
 
