@@ -3,8 +3,15 @@
 
 * Meeting focus: round up of all work across all workstreams
 * Next community group meeting: April 1
-* Quick announcements:
-    * None.
+* Quick announcements
+    
+### Workstream updates
+
+* App development workstream
+* Automation workstream
+* Test development
+
+    
 
 ## Meeting Resources
 
