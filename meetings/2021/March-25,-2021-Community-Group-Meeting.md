@@ -11,7 +11,19 @@
 * Automation workstream
 * Test development
 
+### Running and reviewing current tests
+
+* We have new tests in the system
+* They need to be reviewed/vetted by runnng them
+* Discuss how CG members can help
+* Discuss feedback process
+
+### test  format to support automated tests
     
+* [Update test authoring format to support automated tests · Issue #404 · w3c/aria-at](https://github.com/w3c/aria-at/issues/404)    
+* [Support for command sequences in tests · Issue #363 · w3c/aria-at](https://github.com/w3c/aria-at/issues/363)
+
+
 
 ## Meeting Resources
 
