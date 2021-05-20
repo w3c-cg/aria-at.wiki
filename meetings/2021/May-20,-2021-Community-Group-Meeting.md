@@ -12,7 +12,7 @@ Please follow the links to the associated issues to read or add any comments.
 
 1. Potential GitHub automation workflow/script improvements ([issue 384](https://github.com/w3c/aria-at/issues/384))
 2. Compositional Test Plan Creation ([issue 388](https://github.com/w3c/aria-at/issues/388))
-3. Construction of test titles and instructions text ([issue 364](https://github.com/w3c/aria-at/issues/364))
+3. How should we manage ARIA-AT App roles? ([issue 436](https://github.com/w3c/aria-at/issues/436))
 4. Add ability to distinguish between property, role, and state metadata ([issue 345](https://github.com/w3c/aria-at/issues/345))
 
 ## Meeting Resources
