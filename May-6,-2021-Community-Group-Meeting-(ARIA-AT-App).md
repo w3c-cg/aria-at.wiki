@@ -23,5 +23,5 @@ Please follow the links to the associated issues to read or add any comments.
 
 ## Meeting Resources
 
-* [Meeting Minutes (link will only become active after meeting)](https://www.w3.org/2021/04/22-aria-at-minutes.html)
+* [Meeting Minutes (link will only become active after meeting)](https://www.w3.org/2021/05/06-aria-at-minutes.html)
 * [[All Meetings|Meetings]]
