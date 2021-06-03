@@ -10,7 +10,7 @@
 
 Please follow the links to the associated issues to read or add any comments.
 
-1. Potential GitHub automation workflow/script improvements ([issue 384](https://github.com/w3c/aria-at/issues/384))
+1. Support command sequences in at-commands.mjs ([PR 438](https://github.com/w3c/aria-at/pull/438))
 2. Impact of hint text/help messages on test results ([issue 365](https://github.com/w3c/aria-at/issues/365))
 3. Any other topics relating to screen reader behaviour and its impact on tests.
 4. Compositional Test Plan Creation ([issue 388](https://github.com/w3c/aria-at/issues/388))
