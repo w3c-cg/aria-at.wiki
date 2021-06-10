@@ -10,7 +10,7 @@
 
 Please follow the links to the associated issues to read or add any comments.
 
-1. Need better way to discern if NVDA is in browse mode ([issue 382](https://github.com/w3c/aria-at/issue/382))
+1. Need better way to discern if NVDA is in browse mode ([issue 382](https://github.com/w3c/aria-at/issues/382))
 2. Any other topics relating to screen reader behaviour and its impact on tests.
 3. Construction of test titles and instructions text ([issue 364](https://github.com/w3c/aria-at/issues/364))
 4. Compositional Test Plan Creation ([issue 388](https://github.com/w3c/aria-at/issues/388))
