@@ -9,10 +9,10 @@ Three separate meeting series are being held in 2021, based on workstreams:
    * Held on Thursdays at 3:00 PM US eastern time.
 2. Weekly ARIA-AT app Development:   
    * Focused on design and engineering of the aria-at.w3.org app.
-   * Date/time TBD; will only be held during weeks when this workstream is active.
+   * Date/time biweekly Thursdays at 2:00 PM US eastern time; will only be held during weeks when this workstream is active.
 3. Weekly assistive technology automation development:
    * Focused on development of the assistive technology automation driver for running aria-at tests.
-   * Date/time TBD; only held during weeks when this workstream is active.
+   * Date/time biweekly Mondays at 3:00 PM US eastern time; only held during weeks when this workstream is active.
 
 [[Instructions-for-Meeting-Organizers]]
 
