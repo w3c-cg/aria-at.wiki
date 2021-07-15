@@ -2,7 +2,7 @@
 ### Preamble
 
 * Meeting focus: ARIA-AT App development update and next sprint plan
-* Next ARIA-AT App meeting: July 1
+* Next ARIA-AT App meeting: July 29
 * Quick announcements:
     * Note: This meeting wiki page is for the ARIA-AT App workstream. There will be separate pages for the Test Writing / workstream meetings and combined CG meetings.
 
