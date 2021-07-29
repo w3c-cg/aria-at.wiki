@@ -1,9 +1,10 @@
 ## Overview
 
 This page explains:
-1. Background, including how new releases of assistive technologies, browsers, and operating systems effect the goals of ARIA-AT assistive technology testing.
-2. Strategy  and priorities for addressing product version management.
-3. Operational plan for version management.
+1. Background describing ARIA-AT goals and the technologies that effect them.
+2. The goals of manual testing.
+3. How product versions impact manual test goals.
+4. Resulting requirements for product versions.
 
 ## Background
 
