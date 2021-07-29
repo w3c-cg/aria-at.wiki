@@ -26,6 +26,12 @@ Goal: discuss approach to planning manual testing for specific screenreader/brow
 
 * Wiki page to discuss: [Product Version Requirements for Assistive Technologies and Browsers · w3c/aria-at Wiki](https://github.com/w3c/aria-at/wiki/Product-Version-Requirements-for-Assistive-Technologies-and-Browsers)
 * Relevant issues:
+   * [Which browser / AT combinations to test · Issue #116 · w3c/aria-at](https://github.com/w3c/aria-at/issues/116)
+   * [Should we capture the OS version? · Issue #146 · w3c/aria-at](https://github.com/w3c/aria-at/issues/146)
+   * [Test result reports should include information about version, build, date · Issue #119 · w3c/aria-at](https://github.com/w3c/aria-at/issues/119)
+   * ["generic" or "comparable" tests -- should we be able to compare test results across NVDA, JAWS and VoiceOver? · Issue #336 · w3c/aria-at](https://github.com/w3c/aria-at/issues/336)
+   * [Updates to Working Mode/Test Review Process · Issue #375 · w3c/aria-at](https://github.com/w3c/aria-at/issues/375)
+   * [Add ability to track status of a test · Issue #300 · w3c/aria-at](https://github.com/w3c/aria-at/issues/300)
 
 ## Meeting Resources
 
