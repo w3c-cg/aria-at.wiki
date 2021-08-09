@@ -8,7 +8,7 @@ This page provides definitions for terms with special meaning in the ARIA-AT pro
 
 ### <a id="assertion"> Assertion
 
-Statement of an expected behavior for an assistive technology.
+Statement of an expected behavior for an assistive technology. (referenced by [[working Mode]])
 
 ### <a id="test"> Test
 
