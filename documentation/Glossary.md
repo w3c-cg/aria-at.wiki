@@ -6,7 +6,7 @@ This page provides definitions for terms with special meaning in the ARIA-AT pro
 
 ## ARIA-AT Terms
 
-### Assertion
+### <a id="assertion"> Assertion
 
 Statement of an expected behavior for an assistive technology.
 
