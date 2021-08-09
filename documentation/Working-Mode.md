@@ -1,4 +1,6 @@
-Please provide feedback/questions in [issue 41](https://github.com/w3c/aria-at/issues/41).
+## 2021 Revision in progress
+
+A new version of this page is being drafted in [[Working-Mode-2021-Update-Draft]].
 
 ## Tests
 
