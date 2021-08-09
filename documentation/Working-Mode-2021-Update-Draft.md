@@ -1,6 +1,6 @@
 ## About this page
 
-This is a draft of a new version of the [Working Mode].
+This is a draft of a new version of the [[Working Mode]].
 Please  use [issue 375](https://github.com/w3c/aria-at/issues/375) for feedback and discussion.
 
 ## Definitions
