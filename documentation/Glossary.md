@@ -6,10 +6,10 @@ This page provides definitions for terms with special meaning in the ARIA-AT pro
 
 ## ARIA-AT Terms
 
-### <a id="assertion"> Assertion
+### Assertion
 
 Statement of an expected behavior for an assistive technology. (referenced by [[working Mode]])
 
-### <a id="test"> Test
+### Test
 
 List of assertions that apply to a test case
