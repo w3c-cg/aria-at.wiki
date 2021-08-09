@@ -10,6 +10,6 @@ This page provides definitions for terms with special meaning in the ARIA-AT pro
 
 Statement of an expected behavior for an assistive technology.
 
-### Test
+<a id="test">### Test
 
 List of assertions that apply to a test case
