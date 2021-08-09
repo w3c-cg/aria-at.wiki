@@ -5,6 +5,9 @@ Please  use [issue 375](https://github.com/w3c/aria-at/issues/375) for feedback 
 
 ## Definitions
 
+This is a test link to definition of [test](https://github.com/w3c/aria-at/wiki/Glossary#test).
+
+
 *   _Assertion_: Specifies an assistive technology behavior that is expected because a given accessibility semantic exists in a given context. For example, specifies how a screen reader is expected to behave when reading an element that has the checkbox role.
 *   _Assertion priority_: Specifies whether an assertion is “must have” or “optional”.
 *   _Expected user setting_: Specifies a non-default user setting in an AT for a test.
