@@ -3,27 +3,6 @@
 This is a draft of a new version of the [[Working Mode]].
 Please  use [issue 375](https://github.com/w3c/aria-at/issues/375) for feedback and discussion.
 
-## Definitions
-
-This is a test link to definition of [test](https://github.com/w3c/aria-at/wiki/Glossary#test).
-
-And this is a test using different syntax for [[definition of assertion|Glossary#assertion]].
-
-
-*   _Assertion_: Specifies an assistive technology behavior that is expected because a given accessibility semantic exists in a given context. For example, specifies how a screen reader is expected to behave when reading an element that has the checkbox role.
-*   _Assertion priority_: Specifies whether an assertion is “must have” or “optional”.
-*   _Expected user setting_: Specifies a non-default user setting in an AT for a test.
-*   _Test_: Specifies assertions to test in a specific scenario, where each assertion has a priority and optionally an expected user setting. That is, given an implementation of an ARIA design pattern, specifies a task for a tester to complete and the assertions that need to be tested after completing the task. For example, given a checkbox, read the checkbox and then test that it's role, name, and state are correctly conveyed. Note that a screen reader may provide multiple commands that read a checkbox. So, a test includes a list of commands for the tester to test.
-*   _Test plan_: Specifies all tests for a particular implementation of an ARIA design pattern. A plan covers all AT currently supported by the project, e.g., all tests for all AT for the grouped checkbox example.
-*   _Test plan run_: A run of a test plan for a specific browser/AT combination, e.g., run the checkbox test with JAWS and Chrome.
-*   _Test plan run suite_: The set of test plan runs that covers all applicable, in-scope AT/Browser combinations for a test plan. In the present scope, we have 6 AT/Browser combinations, so a test plan run suite would have 6 test plan runs and cover a given test plan.
-*   _Test cycle_: A collection of test plan run suites completed using a defined set of specific assistive technology versions. Thus, the testers would not choose which version of JAWS to use for the JAWS runs. The runs would specifically require a version, such as JAWS 2020.1912.11. A full test cycle would be a round of testing that completes all test plans using all in-scope assistive technologies at specific versions.
-*   _Full test cycle_: A test cycle including all available test plan run suites.
-*   _Partial test cycle_: An arbitrary subset of full test cycle. This could be used for re-running a specific test plan or a specific browser/AT combination.
-*   _Raw test results_: Results from a tester running a test.
-*   _Draft test results_: Consolidated test results based on the raw test results.
-*   _Reviewed test results_: Draft test results that have been marked as reviewed by one or more AT developers.
-
 ## Roles
 
 Role | Responsibility
