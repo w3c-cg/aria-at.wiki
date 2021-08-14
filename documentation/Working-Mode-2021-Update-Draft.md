@@ -8,10 +8,10 @@ Please  use [issue 375](https://github.com/w3c/aria-at/issues/375) for feedback 
 Role | Responsibility
 -----|---------------
 Test developer | Research assistive technology behavior, propose [assertions](Glossary#assertion), propose tests, and formulate [draft test plans](Glossary#draft-test-plan).
-Community Group | Review draft test plans to develop consensus on tests, assertions, and assertion priorities, moving draft test plans to [candidate status](Glossary#candidate-test-plan).
+ARIA-AT Community Group | Review draft test plans to develop consensus on tests, assertions, and assertion priorities, moving draft test plans to [candidate status](Glossary#candidate-test-plan).
 Tester | Manually run tests to produce report data.
 AT developer | Review candidate test plans, raise test plan issues, review assertion failures, utilize failure data to resolve AT bugs.
-Community Group Chair | Manage review processes and resolve conflicts.
+ARIA-AT Community Group Chair | Manage  working mode process and resolve conflicts.
 Test admin | Manage reporting database access,  support test plan review process.
 APG Task Force | Resolve issues in test cases based on examples in the WAI-ARIA Authoring Practices Guide.
 ARIA Working Group | Follow up on issues with the ARIA specification, browser implementations, or OS-level accessibility API implementations.
