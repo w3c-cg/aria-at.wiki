@@ -19,7 +19,7 @@ Web developer (or other interested party) | Utilize report data to identify  roo
 
 ## Process
 
-1. (Test developer) Select a GitHub issue specifying an ARIA design pattern implementation for which a test plan is needed from the “[Test Plan Workflow](https://github.com/w3c/aria-at/projects/1)” GitHub project’s backlog. All documentation of the test plan development will be recorded in the GitHub issue.
+1. (Test developer) Select a GitHub issue specifying a test case   for which a test plan is needed from the “[Test Plan Workflow](https://github.com/w3c/aria-at/projects/1)” GitHub project’s backlog. All documentation of the test plan development will be recorded in the GitHub issue for that test case.
 2. (Test developer) Read the relevant parts of the [ARIA specification](https://w3c.github.io/aria/) and the [APG](https://w3c.github.io/aria-practices/) to understand the intent of the accessibility semantics and features present in the implementation that will be tested. Document understanding and provide links in the GitHub issue.
 3. (Test developer) If there are native OS components with similar accessibility semantics, study how AT behaves when using those components. Document relevant findings in the GitHub issue.
 4. (Test developer) Research any special AT configuration requirements. If some relevant accessibility semantics are not supported using the default AT configuration, explore and document the AT configuration changes needed to convey the semantics. Document relevant findings in the GitHub issue.
