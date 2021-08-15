@@ -27,9 +27,9 @@ The following sections describe the steps the community group follows to develop
 In practice, at any given time, there are multiple test plans moving through the process that could all be at different steps; many test plans are  developed and executed in parallel.
 
 AT a high level, the process is broken into three phases:
-1. *Draft test phase:* a new test plan is developed. When the community group believes  a draft plan is ready for review by assistive technology developers or  other relevant stakeholders outside the community group, promote the plan  to the candidate test plan status.
-1. *Candidate test phase:* Assistive technology developers are given 120 days to begin providing feedback on candidate test plans. After 180 days in the candidate phase, as long as all stakeholder feedback has been resolved, the candidate tes plan is promoted to the recommended test plan status.
-1. *Recommended test phase:* Test plans are executed to generate reports. Anyone may raise issues if they believe they have discovered an error in a report. The community group will triage report issues within 30 days, and if it concurs with the issue, will retract the data and resolve the issue, which could return the test plan to the candidate phase. Retractions are  publicly logged.
+1. **Draft test phase:** a new test plan is developed. When the community group believes  a draft plan is ready for review by assistive technology developers or  other relevant stakeholders outside the community group, promote the plan  to the candidate test plan status.
+1. **Candidate test phase:** Assistive technology developers are given 120 days to begin providing feedback on candidate test plans. After 180 days in the candidate phase, as long as all stakeholder feedback has been resolved, the candidate tes plan is promoted to the recommended test plan status.
+1. **Recommended test phase:** Test plans are executed to generate reports. Anyone may raise issues if they believe they have discovered an error in a report. The community group will triage report issues within 30 days, and if it concurs with the issue, will retract the data and resolve the issue, which could return the test plan to the candidate phase. Retractions are  publicly logged.
 
 ### Draft Test Phase
 
@@ -42,36 +42,40 @@ AT a high level, the process is broken into three phases:
 1. (Test developer) If there are native OS components with similar accessibility semantics, study how AT behaves when using those components. Document relevant findings in the GitHub issue.
 1. (Test developer) Research any special AT configuration requirements. If some relevant accessibility semantics are not supported using the default AT configuration, explore and document the AT configuration changes needed to convey the semantics. Document relevant findings in the GitHub issue.
 1. (Test developer) Create a draft pull request in the aria-at repo containing a [draft test plan](How-to-contribute-tests)  proposing instructions, commands, assertions, assertion priorities, and expected user settings that:
-    *   Are aligned with the intent of the ARIA specification and APG documentation.
-    *   Are aligned with what ATs already do or what the test developer believes the AT developers are willing to implement.
+   *   Are aligned with the intent of the ARIA specification and APG documentation.
+   *   Are aligned with what ATs already do or what the test developer believes the AT developers are willing to implement.
 1. (Test admin) When a test developer indicates a draft test plan is ready for review, merge the pull request into the main branch of the aria-at repo, and create a draft test plan in the [ARIA-AT Test Queue]().
-1. (Community Group) Review and run the tests in the draft test plan and raise issues if if it is incomplete, inaccurate, overly restrictive, excessively  prescriptive, does not satisfy editorial conventions, contains scripting bugs, or otherwise does not meet community group standards for test plans.
-1. (test developer) Resolve issues raised against draft test plan.
+1. (Community Group) Review and run the tests in the draft test plan and raise issues if the plan is incomplete, inaccurate, overly restrictive, excessively  prescriptive, does not satisfy editorial conventions, contains scripting bugs, or otherwise does not meet community group standards for test plans.
+1. (test developer) Resolve issues raised against draft test plan. If the test plan issue is unresolvable due to a problem with the ARIA specification, the APG, a browser, or an OS-level accessibility API, then:
+   * File an issue for the ARIA Working Group or APG Task Force as appropriate.
+   * Mark the semantic "blocked" in the accessibility semantics index.
+   * Change the test plan status to "Blocked".
 
 ### Candidate test phase
 
 
-1. (Test admin) Promote draft test plan to [[candidate test plan|Glossary#candidate-test-plan]] when:
+1. (Test admin) Promote draft test plan to [[candidate test plan|Glossary#candidate-test-plan]] when all the following conditions are met:
    * All review issues are closed.
    * Identical test run results have been generated by at least 2 testers in at least one browser.
- 1. (AT developer, optionally Web developer) Review the proposed assertions, assertion priorities, and expected user settings (within 3 weeks prior to next full test cycle)
-1. (Test developer) Address any review feedback.
+1. (AT developer) Within 120 days, if the plan is not satisfactory, raise issues in the aria-at repo.
+1. (Test admin, Test developer, and AT developer) Collaborate to resolve test plan issues within 60 days. After the plan has been in the candidate phase for 180 days, if issues remain, do one of the following:
+   * Agree to extend candidate phase for a specific time period.
+   * Agree to change disputed assertions to optional.
+1. (Community Group) If a  test plan issue is unresolvable due to a problem with the ARIA specification, the APG, a browser, or an OS-level accessibility API, then:
+   * File an issue for the ARIA Working Group or APG Task Force as appropriate.
+   * Mark the appropriate semantics "blocked" in the accessibility semantics index.
+   * Change the test plan status to "Blocked".
+
 
 ### Recommended test phase
 
-
-1. (Test admin) Initiate a full test cycle or a partial test cycle. Assign testers to different test plan runs.
-1. (Tester) Run the test as part of a test cycle. Each test is run by two testers.
-1. (Tester) Report raw test results.
-1. (Tester, Test admin) Resolve any differences between raw results from different testers.
-1. (Test admin) Report draft test results.
-1. (AT developer, optionally Web developer) Review the draft test results. (Timebox: TODO)
-    *   Provide feedback if any in the relevant GitHub issue.
-    *   (Test admin) Mark test results as reviewed if they are OK.
-    *   AT developers may change their implementation and ask the Community Group to re-run the test in a new build/version.
-1. (Community Group) Address any feedback on the draft test results. This can include changing test plans, tests, and re-running tests.
-1. (Community Group) Report reviewed test results.
-1. (Community Group) If there are issues in the ARIA specification, the APG document, browser implementations, or OS-level accessibility API implementations, then file an issue for the ARIA Working Group or APG Task Force as appropriate.
+1. (Test admin) Promote candidate test plan to [[recommended test plan|Glossary#recommended-test-plan]] when all the following conditions are met:
+   * The test plan has been in candidate phase for at least 120 days.
+   * There are no open test plan issues.
+1. (Tester) For any test plan that does not have a published report for a current assistive  technology and browser combination, execute a [[test plan run|Glossary#test-plan-run]] for that combination.
+1. (Test admin) When all the following conditions are met, publish report for a [[test plan run|Glossary#test-plan-run]]:
+   * The results from the test plan run are in full agreement with results from at least one other tester using a comparable AT/Browser combination.
+   * If conflicts with a third comparable AT/Browser combination exist, root cause   of the conflict is determined to be   either product version differences or tester error.
 1. (AT developer) If there is a bug in AT, file the bug for the AT.
 1. (AT developer) Fix the bug, or provide (late) feedback on the test.
 
