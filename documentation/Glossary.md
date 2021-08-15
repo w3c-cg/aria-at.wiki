@@ -66,13 +66,14 @@ A test plan includes all tests for a particular implementation of an ARIA design
 
 ### Test Plan Run
 
-Execution of all tests in a test plan with a specific assistive technology using a specific browser, e.g., run all tests in the checkbox test plan with JAWS and Chrome.
+Execution of all tests in a test plan with a specific assistive technology at a specific version using a specific browser at specific version, e.g., run all tests in the checkbox test plan with JAWS X and Chrome Y X and Y include minor version numbers..
 
 ## Working Mode Process Terms
 
 ### Draft Test Plan
 
-A test plan containing tests that are in the process of being developed. It is not yet ready for community group members to review.
+A test plan containing tests that are in the process of being developed by a tes developer and the community group.
+It is not yet ready for review by assistive technology developers or the broader accessibility community.
 
 ### Candidate Test Plan
 
@@ -80,5 +81,12 @@ A test plan that has been reviewed for accuracy and completeness by community gr
 
 ### Recommended Test Plan
 
-A test plan that has been reviewed by assistive technology developers, and they have agreed that it can be used to generate consensus reports.
+A test plan that has been reviewed by assistive technology developers, and they have agreed that it can be used to generate public reports.
+
+### Blocked Test Plan
  
+A test plan that has unresolved issues with upstream dependency on an open issue related to the ARIA Authoring Practices Guide, the ARIA specification, a browser, or OS-level accessibility API.
+
+### Blocked Accessibility Semantic
+
+An ARIA attribute, HTML element, or HTML attribute that cannot be tested due to unresolved issues with upstream dependency on an open issue related to the ARIA Authoring Practices Guide, the ARIA specification, a browser, or OS-level accessibility API.
