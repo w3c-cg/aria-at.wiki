@@ -19,6 +19,19 @@ Web developer (or other interested party) | Utilize report data to identify  roo
 
 ## Process
 
+### Summary
+
+The   working mode process describes how the community group works with stakeholders to define expectations for interoperable assistive technologies and generates interoperability reports.
+The following sections describes the steps of the process for a single test plan. In practice, at any given time, there are multiple test plans that could all be at different steps; many test plans are  developed and executed in parallel.
+
+AT a high level, the process is broken into three phases:
+1. **Draft test phase:** a new test plan is developed. When the community group believes  a draft plan is ready for review by assistive technology developers or  other relevant stakeholders outside the community group, promote the plan  to the candidate test plan status.
+1. **Candidate test phase:** Assistive technology developers are given 120 days to provide feedback on candidate test plans. After 180 days in the candidate phase, as long as all stakeholder feedback has been resolved, the candidate tes plan is promoted to the recommended test plan status.
+1. Recommended test phase: Test plans are executed to generate 
+
+
+### Draft Test Phase
+
 1. (Community Group) Populate the backlog in the [Test Plan Workflow Github Project](https://github.com/w3c/aria-at/projects/1)
    with GitHub issues specifying [[test cases|Glossary#test-case]]   for which a [[test plan|Glossary#test-plan]] is needed. 
    The community group is responsible for setting the currnt scope of the backlog, such that it covers the accessibility semantics and assistive technologies being prioritized by the community group.
