@@ -21,13 +21,15 @@ Web developer (or other interested party) | Utilize report data to identify  roo
 
 ### Summary
 
-The   working mode process describes how the community group works with stakeholders to define expectations for interoperable assistive technologies and generates interoperability reports.
-The following sections describes the steps of the process for a single test plan. In practice, at any given time, there are multiple test plans that could all be at different steps; many test plans are  developed and executed in parallel.
+The   working mode process describes how the community group works with stakeholders to define expectations for assistive technologies that, if met, would make the assistive technologies interoperable and then generates interoperability reports about how many of those expectations are met.
+The expectations are defined in [[test plans|Glossary#test-plan]].
+The following sections describe the steps the community group follows to develop and report on expectations in a single test plan.
+In practice, at any given time, there are multiple test plans moving through the process that could all be at different steps; many test plans are  developed and executed in parallel.
 
 AT a high level, the process is broken into three phases:
 1. *Draft test phase:* a new test plan is developed. When the community group believes  a draft plan is ready for review by assistive technology developers or  other relevant stakeholders outside the community group, promote the plan  to the candidate test plan status.
-1. *Candidate test phase:* Assistive technology developers are given 120 days to provide feedback on candidate test plans. After 180 days in the candidate phase, as long as all stakeholder feedback has been resolved, the candidate tes plan is promoted to the recommended test plan status.
-1. *Recommended test phase:* Test plans are executed to generate reports. 
+1. *Candidate test phase:* Assistive technology developers are given 120 days to begin providing feedback on candidate test plans. After 180 days in the candidate phase, as long as all stakeholder feedback has been resolved, the candidate tes plan is promoted to the recommended test plan status.
+1. *Recommended test phase:* Test plans are executed to generate reports. Anyone may raise issues if they believe they have discovered an error in a report. The community group will triage report issues within 30 days, and if it concurs with the issue, will retract the data and resolve the issue, which could return the test plan to the candidate phase. Retractions are  publicly logged.
 
 ### Draft Test Phase
 
