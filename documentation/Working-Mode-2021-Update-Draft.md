@@ -19,11 +19,15 @@ Web developer (or other interested party) | Utilize report data to identify  roo
 
 ## Process
 
-1. (Test developer) Select a GitHub issue specifying a test case   for which a test plan is needed from the backlog in the [Test Plan Workflow](https://github.com/w3c/aria-at/projects/1) GitHub project. All documentation of the test plan development will be recorded in the GitHub issue for that test case.
-2. (Test developer) Read the relevant parts of the [ARIA specification](https://w3c.github.io/aria/) and the [APG](https://w3c.github.io/aria-practices/) to understand the intent of the accessibility semantics and features present in the test case. Document understanding and provide links in the GitHub issue.
-3. (Test developer) If there are native OS components with similar accessibility semantics, study how AT behaves when using those components. Document relevant findings in the GitHub issue.
-4. (Test developer) Research any special AT configuration requirements. If some relevant accessibility semantics are not supported using the default AT configuration, explore and document the AT configuration changes needed to convey the semantics. Document relevant findings in the GitHub issue.
-5. (Test developer) [Write a test plan](https://github.com/w3c/aria-at/wiki/How-to-contribute-tests) that proposes assertions, assertion priorities, and expected user settings, that:
+1. (Community Group) Populate the backlog in the [Test Plan Workflow Github Project](https://github.com/w3c/aria-at/projects/1)
+   with GitHub issues specifying [[test cases|Glossary#test-case]]   for which a [[test plan|Glossary#test-plan]] is needed. 
+   The community group is responsible for setting the currnt scope of the backlog, such that it covers the accessibility semantics and assistive technologies being prioritized by the community group.
+1. (Test developer) Select a GitHub issue specifying a test case for which a test plan is needed from the backlog in the [Test Plan Workflow Github Project](https://github.com/w3c/aria-at/projects/1).
+   All documentation of the test plan development will be recorded in the GitHub issue for that test case.
+1. (Test developer) Read the relevant parts of the [ARIA specification](https://w3c.github.io/aria/) and the [APG](https://w3c.github.io/aria-practices/) to understand the intent of the accessibility semantics and features present in the test case. Document understanding and provide links in the GitHub issue.
+1. (Test developer) If there are native OS components with similar accessibility semantics, study how AT behaves when using those components. Document relevant findings in the GitHub issue.
+1. (Test developer) Research any special AT configuration requirements. If some relevant accessibility semantics are not supported using the default AT configuration, explore and document the AT configuration changes needed to convey the semantics. Document relevant findings in the GitHub issue.
+1. (Test developer) [Write a draft test plan](How-to-contribute-tests)  proposing instructions, commands, assertions, assertion priorities, and expected user settings that:
     *   Are aligned with the intent of the ARIA specification and APG documentation.
     *   Are aligned with what ATs already do or what the test developer believes the AT developers are willing to implement.
 6. (Community Group) Internal review of the proposed assertions, assertion priorities, and expected user settings.
