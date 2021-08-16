@@ -80,3 +80,45 @@ However, since we have limited manual testing capacity, it is important to use t
 2. Since we want reports to be useful to the broadest audience possible, it is best to use only public releases of products.
 
 In addition, when running manual tests, it is important to record detailed version information for the assistive technology, browser, and operating system. This information can then be leveraged in reporting.
+
+## Comparable version tracking
+
+It is useful to know when test results have changed because of a change in an assistive technology or browser rather than because of a change in a test plan.
+For instance, if two test plan runs for two different versions of  the same  assistive technology with  the same browser yield different output for some tests but  have exactly matching assertion outcomes, i.e. all assertions that passed in run 1 also passed in run 2 and all assertions that failed in run 1 also failed in run 2, assuming no tester errors, then:
+* Manual test results will yield  conflicts and the runs are not comperable. Another run with one of the versions should be conducted.
+* If the variable output is associated with passing assertions, the expected output for automated test runs needs to be adjusted.
+* People writing automated tests of their own web components need to be aware of acceptable changes in output due to version differences.
+
+This section defines how the ARIA-AT project will track comparability of product versions.
+
+### Terms
+
+* Let **A** represent a specific assistive technology (e.g., JAWS)
+* Let **B** represent a specific browser (e.g., Google Chrome)
+* Let **A/B** represent use of a specific assistive technology with a specific browser (e.g., JAWS with Chrome)
+* Let **N** represent a specific product version number.
+* Let **A.N** represent a specific assistive technology  at a specific version (e.g., JAWS version 2021.2105.53.400).
+* Let **B.N** represent a specific browser at a specific version (e.g., Gooogle Chrome version 92.0.4515.131))
+* Let **N+1** represent the next version of a product (e.g. **A.N+1** is the next version of **A** after version **N**).
+
+### Equivalent test results
+
+The AT/Browser combination **A.N/B.N** yields equivalent results to **A.N+1/B.N** for test **T** if:
+1. **A.N/B.N** and **A.N+1/B.N** yield identical assertion support for every command in T:
+   * Every assertion supported by **A.N** is also supported by **A.N+1**.
+   * Every assertion not supported by **A.N** is also not supported by **A.N+1**.
+   * Every assertion incorrectly supported by **A.N** is also incorrectly supported by **A.N+1**.
+2. **A.N/B.N** and **A.N+1/B.N** yield identical output for every command in test **T**, including unexpected excess output.
+
+### Equivalent test plan results
+
+If **A.N/B.N** and **A.N+1/B.N** yield equivalent results for all tests in a plan, their test plan results are said to be equivalent.
+
+### Comparable product versions
+
+Two combinations of a given AT and browser that differ  in version of either AT or browser or both are said to be comparable for a given test if  the combinations yield equivalent results for that test.
+Similarly, they are comparable for a test plan if  the  combinations yield equivalent test plan results.
+
+The ARIA-AT project tracks comparability of product versions  only for combinations of an AT and browser.
+While a given AT may yield equivalent results in two different browsers, equivalent results across browsers is not essential to interoperability.
+For instance, a screen reader may yield slightly different output in two browsers, but that output meets  expectations in both cases.
