@@ -68,6 +68,18 @@ A test plan includes all tests for a particular implementation of an ARIA design
 
 Execution of all tests in a test plan with a specific assistive technology at a specific version using a specific browser at a specific version, e.g., run all tests in the checkbox test plan with JAWS X and Chrome Y. X and Y include minor version numbers.
 
+### Equivalent Test Results
+
+Some steps in ARIA-AT processes  require comparing results from two different executions of a given test **T** to determine if they are equivalent (agree with one another) or are conflicting (disagree with one another). For example, the process mitigates the likelihood of human error by having two people run the same test.
+
+Results **R1** and **R2** from test **T** are equivalent if:
+1. **R1** and **R2** contain identical assertion support for every command in T:
+   * Each assertion designated  as supported for a given command in **R1** is also designated as supported for that command in **R2**.
+   * Each assertion designated  as not supported for a given command in **R1** is also designated as not supported for that command in **R2**.
+   * Each assertion designated  as incorrectly supported for a given command in **R1** is also designated as incorrectly supported for that command in **R2**.
+2. **R1** and **R2** contain identical output for every command in test **T**, including unexpected excess output.
+
+
 ## Working Mode Process Terms
 
 ### Draft Test Plan
@@ -90,3 +102,10 @@ A test plan that has unresolved issues with upstream dependency on an open issue
 ### Blocked Accessibility Semantic
 
 An ARIA attribute, HTML element, or HTML attribute that cannot be tested due to unresolved issues with upstream dependency on an open issue related to the ARIA Authoring Practices Guide, the ARIA specification, a browser, or OS-level accessibility API.
+
+### Comparable Product Versions
+
+Version **X** and version **Y** of a given AT/browser combination are comparable for a test if they yield [equivalent test results](#equivalent-test-results).
+
+**X** and **Y** refer to different versions of the same AT and browser. For instance, if **X** refers to JAWS version **j1** and Chrome version **c1**, then **Y** must refer to a different pairing of JAWS and Chrom versions, e.g., JAWS **J2** and Chrome **c1**.
+Version comparability does not refer to comparison of a given AT when used with  two different browsers or a given browser when used with two different assistive technologies.
