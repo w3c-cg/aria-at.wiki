@@ -66,7 +66,7 @@ A test plan includes all tests for a particular implementation of an ARIA design
 
 ### Test Plan Run
 
-Execution of all tests in a test plan with a specific assistive technology at a specific version using a specific browser at specific version, e.g., run all tests in the checkbox test plan with JAWS X and Chrome Y X and Y include minor version numbers..
+Execution of all tests in a test plan with a specific assistive technology at a specific version using a specific browser at a specific version, e.g., run all tests in the checkbox test plan with JAWS X and Chrome Y. X and Y include minor version numbers.
 
 ## Working Mode Process Terms
 
