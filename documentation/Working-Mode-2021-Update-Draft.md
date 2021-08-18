@@ -44,7 +44,7 @@ AT a high level, the process is broken into three phases:
 1. (Test developer) Create a draft pull request in the aria-at repo containing a [draft test plan](How-to-contribute-tests)  proposing instructions, commands, assertions, assertion priorities, and expected user settings that:
    *   Are aligned with the intent of the ARIA specification and APG documentation.
    *   Are aligned with what ATs already do or what the test developer believes the AT developers are willing to implement.
-1. (Test admin) When a test developer indicates a draft test plan is ready for review, merge the pull request into the main branch of the aria-at repo, and create a draft test plan in the [ARIA-AT Test Queue]().
+1. (Test admin) When a test developer indicates a draft test plan is ready for community group review, merge the pull request into the main branch of the aria-at repo, and create a draft test plan in the [ARIA-AT Test Queue](https://aria-at.w3.org/test-queue).
 1. (Community Group) Review and run the tests in the draft test plan and raise issues if the plan is incomplete, inaccurate, overly restrictive, excessively  prescriptive, does not satisfy editorial conventions, contains scripting bugs, or otherwise does not meet community group standards for test plans.
 1. (test developer) Resolve issues raised against draft test plan. If the test plan issue is unresolvable due to a problem with the ARIA specification, the APG, a browser, or an OS-level accessibility API, then:
    * File an issue for the ARIA Working Group or APG Task Force as appropriate.
