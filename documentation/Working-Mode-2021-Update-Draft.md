@@ -75,13 +75,20 @@ AT a high level, the process is broken into three phases:
 1. (Tester) For any test plan that does not have a published report for a current assistive  technology and browser combination, manually execute a [[test plan run|Glossary#test-plan-run]] for that combination.
 1. (Test admin) When all the following conditions are met, publish report for a [[test plan run|Glossary#test-plan-run]]:
    * There are [[equivalent test results|Glossary#equivalent-test-results]] from at least one other tester using a [[comparable AT/Browser combination|Glossary#comparable-product-versions]].
-   * If conflicting  results generated  from other testers or other versions of the same AT/Browser combination exist, root cause   of the conflicts is determined to be   either product version differences or tester error. If due to product versions, the version comparability database is updated.
-1 (test developer) For every published test run report, update expected results database with expected output data from manual test runs for every command where all assertions are designated as supported. **Note:** Good expected outputs are utilized by automated tests and are not part of the test plan, so updating expected output  does not effect the test plan version.)
+   * If conflicting  results generated  from other testers or other versions of the same AT/Browser combination exist, root cause   of the conflicts is determined to be   either product version differences or tester error. If due to product versions, update the version comparability database.
+1. (test developer) For every published test run report, update expected results database with expected output data from manual test runs for every command where all assertions are designated as supported. **Note:** Good expected outputs are utilized by automated tests and are not part of the test plan, so updating expected output  does not effect the test plan version.
 1. (Test developer and AT developer) For all commands where test results indicate an assertion is either not supported or incorrectly supported:
    * Collaborate to define expected output and update database of expected outputs.
    * File an interoperability bug against the AT.
-1. (AT developer) Resolve interoperability bugs; optionally integrate the aria-at test into build process.
 1. (Test developer) Configure automated testing for the test plan.
+1. (AT developer) Resolve interoperability bugs; optionally integrate the aria-at test into build process.
+1. (Test admin) When a new version of an AT or browser is released:
+   * Update version tracking database
+   * Configure automated tests to run with the new versions.
+1. (Community Group) When automated tests indicate a potential  regression in support, do one of the following:
+   * If root cause is  an acceptable change in AT output, update expected output database, update version comparability database, and re-run test.
+   * If root cause is an AT bug, file an AT interoperability bug.
+   * If root cause is a browser or an OS-level accessibility API bug, raise a bug with the owner of that product.
 
 ## Conflict resolution
 
