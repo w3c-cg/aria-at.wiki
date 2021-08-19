@@ -94,14 +94,17 @@ AT a high level, the process is broken into three phases:
    * If root cause is  an acceptable change in AT output, update expected output database, update version comparability database, and re-run test.
    * If root cause is an AT bug, file an AT interoperability bug.
    * If root cause is a browser or an OS-level accessibility API bug, raise a bug with the owner of that product.
+1. (Community Group) When an issue is raised questioning the accuracy of a test report:
+   * Mark the report for that test as disputed.
+   * Within 30 days, determine whether the report should be retracted and what corrective action, if any to take.
+   * If the community group does not support the claims in the issue, document the rationale and remove the disputed status of the report.
 
 ## Conflict resolution
 
 If agreement regarding (1) what is being asserted in a test or (2) the assertion’s priority, or (3) the assertion’s expected user setting cannot be reached, it can be resolved as follows:
-
-*   The test author should evaluate the feedback and make a decision on whether to redo steps 5-13, or respond and keep the test as-is.
+*   The test developer should evaluate the feedback and make a decision on whether to modify the test or respond and keep the test as-is.
 *   If the involved AT developers agree with each other but disagree with the test author, then:
-    *   The test author should edit the test plan and the test to reflect AT developer consensus, or escalate to the chairs.
+   *   The test developer should edit the test plan and the test to reflect AT developer consensus, or escalate to the chairs.
 
 In any case, if agreement still cannot be made, either party can escalate to the chairs.
 
@@ -110,21 +113,11 @@ In any case, if agreement still cannot be made, either party can escalate to the
 Escalate by sending an email to the Chairs, or at-mentioning the Chairs in the relevant GitHub issue.
 
 The Chairs attempt to resolve the conflict. If this is not possible, the Chairs can opt for one of the following, as they deem appropriate:
-
 *   Find a solution that is mutually acceptable.
 *   Choose one behavior based on merit or based on majority implemented behavior in AT.
 *   Raise the issue with the ARIA WG.
 *   Remove the test.
 
-The chairs should respond within TODO.
-
-## Test Runner
-
-The [development plan of the test runner](https://docs.google.com/document/d/1nm4bIZf-lUnSon6LeUMxor1fjXk9TsZdcsxmCTOyIFM/edit) is outlined in a separate document.
-
-Provide feedback by reporting an issue in GitHub with “[test-runner]” prefix in the issue summary.
-
-If there are disagreements that can’t be resolved among the involved parties, the issue can be escalated to the chairs.
 
 ## GitHub management
 
