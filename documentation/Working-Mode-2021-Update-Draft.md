@@ -72,7 +72,7 @@ AT a high level, the process is broken into three phases:
    * Remove assertions effected by the blocked semantic.
    * Catalog each assertion that was removed in the test plan development issue and reference the appropriate blocked semantic issue.
 
-### Recommended test phase
+### Recommended test phase
 
 1. (Test admin) Promote candidate test plan to [[recommended test plan|Glossary#recommended-test-plan]] when all the following conditions are met:
    * The test plan has been in candidate phase for at least 120 days.
