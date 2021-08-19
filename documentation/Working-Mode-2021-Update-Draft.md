@@ -35,7 +35,7 @@ AT a high level, the process is broken into three phases:
 
 1. (Community Group) Populate the backlog in the [Test Plan Workflow Github Project](https://github.com/w3c/aria-at/projects/1)
    with GitHub issues specifying [[test cases|Glossary#test-case]]   for which a [[test plan|Glossary#test-plan]] is needed. 
-   The community group is responsible for setting the currnt scope of the backlog, such that it covers the accessibility semantics and assistive technologies being prioritized by the community group.
+   The community group is responsible for setting the current scope of the backlog, such that it covers the accessibility semantics and assistive technologies being prioritized by the community group.
 1. (Test developer) Select a GitHub issue specifying a test case for which a test plan is needed from the backlog in the [Test Plan Workflow Github Project](https://github.com/w3c/aria-at/projects/1).
    All documentation of the test plan development will be recorded in the GitHub issue for that test case.
 1. (Test developer) Read the relevant parts of the [ARIA specification](https://w3c.github.io/aria/) and the [APG](https://w3c.github.io/aria-practices/) to understand the intent of the accessibility semantics and features present in the test case. Document understanding and provide links in the GitHub issue.
