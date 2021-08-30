@@ -17,7 +17,7 @@ Please follow the links to the associated issues to read or add any comments.
     1. Do we need to support contributors who are using screen readers in a language other than English?
     1. How much flexibility will contributors need when choosing the version of web browsers and screen readers under test?
 
-1. Technical approaches for making an "automation voice" accessible
+1. [Technical approaches for making an "automation voice" accessible](https://github.com/bocoup/at-automation-experiment/issues/1)
 1. Next sprint
 
 ## Meeting Resources
