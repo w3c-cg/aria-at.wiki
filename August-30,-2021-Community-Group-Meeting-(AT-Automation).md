@@ -11,6 +11,12 @@
 Please follow the links to the associated issues to read or add any comments.
 
 1. Open questions
+    1. What is the expected user experience for a non-sighted developer?
+    1. What are the safety concerns of disabling and reenabling the AT voice? Can developers recover if this automation fails?
+    1. What happens on the input devices?
+    1. Do we need to support contributors who are using screen readers in a language other than English?
+    1. How much flexibility will contributors need when choosing the version of web browsers and screen readers under test?
+
 1. Technical approaches for making an "automation voice" accessible
 1. Next sprint
 
