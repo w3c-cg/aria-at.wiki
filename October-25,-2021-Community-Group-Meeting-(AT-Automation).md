@@ -10,8 +10,7 @@
 
 Please follow the links to the associated issues to read or add any comments.
 
-1. ARIA-AT API Standard proposal
-   * [Draft W3C proposal](https://github.com/bocoup/aria-at-automation)
+1. [ARIA-AT API Standard explainer](https://github.com/bocoup/aria-at-automation)
 1. [Technical approaches for making an "automation voice" accessible](https://github.com/bocoup/at-automation-experiment/issues/1)
 1. Next sprint
 
