@@ -8,6 +8,6 @@
 |--------------|-----------|------------|
 | JAWS       | JAWS+Space+H      | Access to the history of JAWS speech        |
 | Voice Over | Control+Option+Shift+C  | Copies only the last utterance spoken    |
-| NVDA      | ???  | ???       |
+| NVDA      | Clicking in speech viewer suspends speech   | Select text for copying     |
 
 
