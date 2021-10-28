@@ -1,6 +1,6 @@
 ## Directions
-* Copy all output after pressing the "Run Test Settings" button
-* Copy text from the speech viewer, not what the synthesizers speaks
+* Copy all speech output after pressing the "Run Test Settings" button in the test window
+* Copy text from the speech viewer, not what the synthesizers actually speaks
 
 ## Copy Text Output Commands for Screen Readers
 
