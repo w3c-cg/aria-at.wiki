@@ -1,4 +1,4 @@
-## Directions
+## Guidance
 * ***Only*** use commands defined in the test case procedures.
 * Copy all speech output after pressing the "Run Test Settings" button in the test window.
 * Copy text from the speech viewer, not what the synthesizers actually says.
