@@ -10,9 +10,13 @@
 
 Please follow the links to the associated issues to read or add any comments.
 
-1. Request for comments: Screen reader settings [w3c/aria-at#574](https://github.com/w3c/aria-at/issues/574)
-1. Further discussion on [API Proposal](https://github.com/bocoup/aria-at-automation)
+1. Updates to [ARIA-AT API Standard explainer](https://github.com/bocoup/aria-at-automation) and sharing more broadly
+    - Merged feedback from last CG meeting
+    - Ready to share with broader ARIA-AT group?
+    - Should we share with BTT WG at their next meeting on Wednesday or 1 month from now?
+    - What additional context might we need before sharing further?
 1. Further discussion on key presses & screen reader standards
+    - Mike will facilitate further discussion about how the system under test accommodates key press signal handling
 
 ## Meeting Resources
 
