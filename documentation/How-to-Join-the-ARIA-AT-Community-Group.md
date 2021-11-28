@@ -1,7 +1,7 @@
 ## Instructions for Joining ARIA-AT Community Group
 
 The ARIA-AT Community Group is organized within the
-[World Wide Web Consortium (W3C)](https://www.w3.org/TR/wai-aria-practices/).
+[World Wide Web Consortium (W3C)](https://www.w3.org/).
 So, to join, you first need to have a W3C account.
 
 You do not have to be a member of the W3C to join a W3C community group. However, if your
@@ -14,4 +14,4 @@ affiliated with your employer.
     [request to join the ARIA-AT Community Group](https://www.w3.org/community/aria-at/join).
 
 If you run into any difficulty or have questions, please contact us by sending email to the
-[public ARIA-AT mailing list](mailto:[(No%20Title)](mailto:public-aria-at@w3.org)).
+[public ARIA-AT mailing list](mailto:public-aria-at@w3.org).
