@@ -5,7 +5,7 @@ page](https://aria-at.w3.org/), then:
 
 -   Read [[How Gaps in Assistive Technology Interoperability Hinder Inclusion]]
 -   Read the community group’s [[Working Mode]]
--   Read the [draft assistive technology automation protocol explainer](https://github.com/bocoup/aria-at-automation).
+-   Read the [draft assistive technology automation API explainer](https://github.com/bocoup/aria-at-automation).
 
 ## If ARIA-AT succeeds, won’t it make all screen readers the same and kill screen reader competition?
 
