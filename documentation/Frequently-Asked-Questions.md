@@ -1,10 +1,7 @@
 ## How can I learn more about the problems ARIA-AT aims to solve?
 
-If you have already watched the introduction video on the [ARIA-AT Home
-page](https://aria-at.w3.org/), then:
-
+- Watch the introduction video on the [ARIA-AT Home page](https://aria-at.w3.org/), then:
 -   Read [[How Gaps in Assistive Technology Interoperability Hinder Inclusion]]
--   Read the community group’s [[Working Mode]]
 -   Read the [draft assistive technology automation API explainer](https://github.com/bocoup/aria-at-automation).
 
 ## If ARIA-AT succeeds, won’t it make all screen readers the same and kill screen reader competition?
@@ -41,9 +38,9 @@ long-term industry-wide collaboration and support.
 
 ## Why is ARIA-AT focusing on only five screen readers at this time?
 
-Currently, we are focused on test plans that cover APG examples for
+Currently, we are focused on test plans that cover APG examples when using
 NVDA, JAWS, and VoiceOver on macOS. Assuming sufficient progress, we
-will start work on VoiceOver on iOS and TalkBack
+will start work on test plans for VoiceOver on iOS and TalkBack on Android
 in the second half of 2022.
 
 With a project of this magnitude, keeping the scope manageable is
@@ -54,11 +51,15 @@ interoperability problems, browser expectations are clearly defined by
 ARIA, much of the stack has publicly available source code, and there
 are multiple potential paths toward automation.
 
-## Where are the tests being written?
+## What is the   process for developing tests and gaining consensus on expected behaviors?
 
-Test plans are developed in this w3c/aria-at repository. Development
-work is tracked on the [test plan development project board](https://github.com/w3c/aria-at/projects/1). All draft tests plans
-merged to the main branch can be viewed on the [test plan review page](https://w3c.github.io/aria-at/build/).
+* The test development team drafts a test plan, documenting design decisions in a GitHub issue.
+* Each test plan development issue is tracked on the [test plan development project board](https://github.com/w3c/aria-at/projects/1).
+* After a draft test plan is merged into the main branch, it can be viewed on the [test plan review page](https://w3c.github.io/aria-at/build/).
+* When community group members are ready to review, validate, and run a draft test plan, the test plan is added to the [test queue](https://aria-at.w3.org/test-queue).
+* After at least two group members generate identical results for a test plan and agree that the plan meets its objectives, their test results are pushed to the [reports page](https://aria-at.w3.org/reports) as a candidate report.
+*  Candidate test plan reports are  shared with assistive technology developers and the process of resolving issues and establishing consensus begins. Once consensus is established, the plan moves from candidate status to recommended status.
+* The complete process is documented in the community group [[working mode]].
 
 ## What opportunities are available to people who want to help?
 
