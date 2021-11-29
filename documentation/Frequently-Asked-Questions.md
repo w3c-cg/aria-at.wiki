@@ -1,6 +1,6 @@
 ## How can I learn more about the problems ARIA-AT aims to solve?
 
-- Watch the introduction video on the [ARIA-AT Home page](https://aria-at.w3.org/), then:
+- Watch the introduction video on the [ARIA-AT Home page](https://aria-at.w3.org/)
 -   Read [[How Gaps in Assistive Technology Interoperability Hinder Inclusion]]
 -   Read the [draft assistive technology automation API explainer](https://github.com/bocoup/aria-at-automation).
 
