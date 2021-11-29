@@ -3,10 +3,10 @@
 If you have already watched the introduction video on the [ARIA-AT Home
 page](https://aria-at.w3.org/), then:
 
--   Read \[\[How Gaps in Assistive Technology Interoperability Hinder
-    Inclusion\]\]
+-   Read [[How Gaps in Assistive Technology Interoperability Hinder
+    Inclusion]]
 
--   Read the community group’s \[\[Working Mode\]\]
+-   Read the community group’s [[Working Mode]]
 
 -   Read the [draft assistive technology automation protocol
     explainer](https://github.com/bocoup/aria-at-automation).
@@ -71,17 +71,17 @@ page](https://w3c.github.io/aria-at/build/).
 ## What opportunities are available to people who want to help?
 
 You can learn about community group work streams and opportunities to
-help on our page about \[\[Contributing to the ARIA and Assistive
-Technologies Project\]\].
+help on our page about [[Contributing to the ARIA and Assistive
+Technologies Project]].
 
 ## When does the community group meet?
 
 Each workstream has a separate meeting schedule described on the
-\[\[Meetings\]\] page. The primary community group meeting where test
+[[Meetings]] page. The primary community group meeting where test
 plans are discussed is weekly on Thursdays. Meetings are announced on
 the [public aria-at mailing
 list](https://lists.w3.org/Archives/Public/public-aria-at/), and agendas
-are posted on the \[\[Meetings\]\] page.
+are posted on the [[Meetings]] page.
 
 ## How can I ask questions or provide feedback?
 
