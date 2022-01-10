@@ -21,15 +21,21 @@ Web developer (or other interested party) | Utilize report data to identify  roo
 
 ### Summary
 
-The   working mode process describes how the community group works with stakeholders to define expectations for assistive technologies that, if met, would make the assistive technologies interoperable and then generates interoperability reports about how many of those expectations are met.
+The   working mode process describes how the ARIA-AT community group works with stakeholders to define expectations for assistive technologies.
+The ultimate goal of the process is to achieve stakeholder consensus for  expectations so assistive technologies that meet the expectations are interoperable.
+The project's primary deliverables are interoperability reports about which expectations are met by each assistive technology.
+
 The expectations are defined in [[test plans|Glossary#test-plan]].
-The following sections describe the steps the community group follows to develop and report on expectations in a single test plan.
+The following sections describe the steps the community group follows to develop and report on expectations for each test plan.
 In practice, at any given time, there are multiple test plans moving through the process that could all be at different steps; many test plans are  developed and executed in parallel.
 
-AT a high level, the process is broken into three phases:
-1. **Draft test phase:** a new test plan is developed. When the community group believes  a draft plan is ready for review by assistive technology developers or  other relevant stakeholders outside the community group, promote the plan  to the candidate test plan status.
-1. **Candidate test phase:** Assistive technology developers are given 120 days to begin providing feedback on candidate test plans. After 180 days in the candidate phase, as long as all stakeholder feedback has been resolved, the candidate test plan is promoted to the recommended test plan status.
-1. **Recommended test phase:** Test plans are executed to generate reports. Anyone may raise issues if they believe they have discovered an error in a report. The community group will triage report issues within 30 days, and if it concurs with the issue, will retract the data and resolve the issue, which could return the test plan to the candidate phase. Retractions are  publicly logged.
+AT a high level, the process is broken into the following phases:
+1. **Test plan research and development:** The scope of expectations for a specific accessibility semantic or design pattern implementation is defined for an in-scope set of assistive technologies, relevant  existing behaviors are documented, and a set of tests for the in-scope assistive technologies is proposed in a draft test plan.
+2. **Draft test review:** The community group vets the quality and potential efficacy of the plan by running the draft tests to generate  results for each in-scope assistive technology. When the community group believes  a draft plan is ready for review by assistive technology developers and other relevant stakeholders, the plan and   test results are published in a  candidate test plan report.
+1. **Candidate test phase:** In-scope assistive technology developers have 120 days to begin providing feedback on candidate test plan reports. After 180 days in the candidate phase, as long as all feedback from in-scope developers or other relevant stakeholders  has been resolved, the candidate test plan and its report are promoted to the recommended test plan status.
+1. **Recommended test phase:** Recommended test plans are repeatedly  executed as in-scope assistive technology and browser versions change. Regressions and any unexpected behaviors flag the report for the failing assistive technology as requiring issue triage. Anyone who reads a report and believes they have discovered an error may also raise an issue, which will also flag the report as requiring issue triage.
+1. **Recommended report issue triage:** The community group has 30 days to identify a resolution plan for each issue raised   against a recommended test plan report. Resolution plans for valid issues that require changes to assertions or commands may return the test plan to either the draft or candidate phases, depending on the severity and scope of the issue. Corrections that do not alter assertions or commands can be made  without changing the status of the test plan. All changes are publicly logged.
+
 
 ### Draft Test Phase
 
