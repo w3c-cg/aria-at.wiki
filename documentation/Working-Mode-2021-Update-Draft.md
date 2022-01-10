@@ -97,24 +97,25 @@ AT a high level, the process is broken into the following phases:
 1. (Test Admin) Promote candidate test plan to [[recommended test plan|Glossary#recommended-test-plan]] when all the following conditions are met:
    * The test plan has been in candidate phase for at least 120 days.
    * There are no open test plan issues.
-1. (Test Admin) When a new version of an AT or browser is released:
-   * Update version tracking database
-   * Update test queue to show that the  AT/Browser combination does not have current test results.
-1. (Tester) For any recommended test plan that does not have a published report for a current assistive  technology and browser combination, execute a [[test plan run|Glossary#test-plan-run]] for that combination.
+1. (Test Admin) If a recommended test plan does not have a report for all in-scope AT and browser combinations, add the missing test plan runs to the test queue.
+1. (Tester) Execute  all test plan runs in the test queue for the recommended test plan.
 1. (Test Admin) Publish the reports for any [[test plan runs|Glossary#test-plan-run]] where there are [[equivalent test results|Glossary#equivalent-test-results]] from at least two testers using a [[comparable AT/Browser combination|Glossary#comparable-product-versions]].
-1. (Test Admin and AT developer) For all commands where test results indicate an assertion is either not supported or incorrectly supported, file an interoperability bug against the AT.
+1. (Test Admin or AT Developer) For all commands where test results indicate an assertion is either not supported or incorrectly supported, file an interoperability bug against the AT.
 1. (AT developer) Resolve interoperability bugs; optionally integrate the aria-at test into AT build process.
+1. (Test Admin) When a new version of an in-scope AT or browser is released:
+   * Update lists of product versions for which  testing is required.
+   * Update test queue to show that the  AT/Browser combination is missing test results for current versions.
+1. (Tester) For any recommended test plan that does not have a published report for a current assistive  technology and browser combination, execute a [[test plan run|Glossary#test-plan-run]] for that combination.
+1. (Tester) If a report for a new AT or browser version generates regressions, i.e., the assertions passed with the prior version and fail with the new version, raise an issue against the recommended test report.
+1. (At Large Web Developer or Interested Party) If testing a different but valid implementation of an accessibility semantic generates results that differ from the recommended test report, raise an issue against the report.
 
 ### Issue Triage for Recommended Test Plans
 
-1. (Community Group) When automated tests indicate a potential  regression in support, do one of the following:
-   * If root cause is  an acceptable change in AT output, update expected output database, update version comparability database, and re-run test.
-   * If root cause is an AT bug, file an AT interoperability bug.
+1. (Test Admin) When an issue is raised against a recommended report, within 30 days, complete one of the following:
+   * If the issue is a regression and the root cause is a  change in AT output that appears to still satisfy assertions, validate this conclusion with community group and revise the report accordingly, i.e., the newly failing assertion becomes a passing assertion.
+   * If root cause is a new AT bug, file an AT interoperability bug with the AT developer.
    * If root cause is a browser or an OS-level accessibility API bug, raise a bug with the owner of that product.
-1. (Community Group) When an issue is raised questioning the accuracy of a test report:
-   * Mark the report for that test as disputed.
-   * Within 30 days, determine whether the report should be retracted and what corrective action, if any to take.
-   * If the community group does not support the claims in the issue, document the rationale and remove the disputed status of the report.
+   * If root cause is a problem with the test or test infrastructure, discuss corrective action options with community group and disposition report accordingly, e.g., revert the plan to candidate status and follow the candidate phase process.
 
 ## Conflict resolution
 
