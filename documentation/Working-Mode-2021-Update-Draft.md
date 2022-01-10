@@ -30,14 +30,14 @@ The following sections describe the steps the community group follows to develop
 In practice, at any given time, there are multiple test plans moving through the process that could all be at different steps; many test plans are  developed and executed in parallel.
 
 AT a high level, the process is broken into the following phases:
-1. **Test plan research and development:** The scope of expectations for a specific accessibility semantic or design pattern implementation is defined for an in-scope set of assistive technologies, relevant  existing behaviors are documented, and a set of tests for the in-scope assistive technologies is proposed in a draft test plan.
-2. **Draft test review:** The community group vets the quality and potential efficacy of the plan by running the draft tests to generate  results for each in-scope assistive technology. When the community group believes  a draft plan is ready for review by assistive technology developers and other relevant stakeholders, the plan and   test results are published in a  candidate test plan report.
-1. **Candidate test phase:** In-scope assistive technology developers have 120 days to begin providing feedback on candidate test plan reports. After 180 days in the candidate phase, as long as all feedback from in-scope developers or other relevant stakeholders  has been resolved, the candidate test plan and its report are promoted to the recommended test plan status.
+1. **Test research and development:** The scope of assistive technology expectations for a specific set of assistive technologies and a specific accessibility semantic or design pattern implementation is defined, relevant  existing behaviors are documented, and a set of tests for the in-scope assistive technologies is proposed in a draft test plan.
+1. **Draft test review:** The community group vets the quality and potential efficacy of the plan by running the draft tests to generate  results for each in-scope assistive technology. When the community group believes  a draft plan is ready for review by assistive technology developers and other relevant stakeholders, the plan and   test results are published in a  candidate test plan report.
+1. **Candidate test phase:** Developers of the in-scope assistive technologies have 120 days to begin providing feedback on candidate test plan reports. After 180 days in the candidate phase, as long as all feedback from  assistive technology developers has been resolved, the candidate test plan and its report are promoted to the recommended test plan status.
 1. **Recommended test phase:** Recommended test plans are repeatedly  executed as in-scope assistive technology and browser versions change. Regressions and any unexpected behaviors flag the report for the failing assistive technology as requiring issue triage. Anyone who reads a report and believes they have discovered an error may also raise an issue, which will also flag the report as requiring issue triage.
 1. **Recommended report issue triage:** The community group has 30 days to identify a resolution plan for each issue raised   against a recommended test plan report. Resolution plans for valid issues that require changes to assertions or commands may return the test plan to either the draft or candidate phases, depending on the severity and scope of the issue. Corrections that do not alter assertions or commands can be made  without changing the status of the test plan. All changes are publicly logged.
 
 
-### Draft Test Phase
+### Test Research and Development Phase
 
 1. (Community Group) Populate the backlog in the [Test Plan Workflow Github Project](https://github.com/w3c/aria-at/projects/1)
    with GitHub issues specifying [[test cases|Glossary#test-case]]   for which a [[test plan|Glossary#test-plan]] is needed. 
@@ -51,6 +51,10 @@ AT a high level, the process is broken into the following phases:
    *   Are aligned with the intent of the ARIA specification and APG documentation.
    *   Are aligned with what ATs already do or what the test developer believes the AT developers are willing to implement.
 1. (Test admin) When a test developer indicates a draft test plan is ready for community group review, merge the pull request into the main branch of the aria-at repo, and create a draft test plan in the [ARIA-AT Test Queue](https://aria-at.w3.org/test-queue).
+
+### Draft Test Review
+
+
 1. (Community Group) Review and run the tests in the draft test plan and raise issues if the plan is incomplete, inaccurate, overly restrictive, excessively  prescriptive, does not satisfy editorial conventions, contains scripting bugs, or otherwise does not meet community group standards for test plans.
 1. (test developer) Resolve issues raised against draft test plan. If an issue is due to a problem with the ARIA specification, the APG, a browser, or an OS-level accessibility API, then:
    * File an issue for the ARIA Working Group or APG Task Force as appropriate.
