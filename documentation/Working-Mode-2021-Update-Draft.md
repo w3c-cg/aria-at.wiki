@@ -1,8 +1,11 @@
 ## About this page
 
-This is a draft of a new version of the [[Working Mode]].
-Please  use [issue 375](https://github.com/w3c/aria-at/issues/375) for feedback and discussion.
+The ARIA-AT working mode describes roles, responsibilities, and process for the primary community group deliverables -- assistive technology (AT) interoperability reports. It does not cover every aspect of community group operations.
 
+Note that while automated robot testers  will soon  play a role in the working mode, there role is not defined here. If the roles and responsibilities of humans are impacted by the needs of the robots, the working mode will be updated accordingly.
+
+The development of this revision  of the working mode was discussed in [issue 375](https://github.com/w3c/aria-at/issues/375). Please raise a new issue to provide feedback or discuss further revision.
+ 
 ## Roles
 
 Role | Responsibility
@@ -30,16 +33,16 @@ The following sections describe the steps the community group follows to develop
 In practice, at any given time, there are multiple test plans moving through the process that could all be at different steps; many test plans are  developed and executed in parallel.
 
 AT a high level, the process is broken into the following phases:
-1. **Test research and development:** The scope of assistive technology expectations for a specific set of assistive technologies and a specific accessibility semantic or design pattern implementation is defined, relevant  existing behaviors are documented, and a set of tests for the in-scope assistive technologies is proposed in a draft test plan.
-1. **Draft test review:** The community group vets the quality and potential efficacy of the plan by running the draft tests to generate  results for each in-scope assistive technology. When the community group believes  a draft plan is ready for review by assistive technology developers and other relevant stakeholders, the plan and   test results are published in a  candidate test plan report.
-1. **Candidate test phase:** Developers of the in-scope assistive technologies have 120 days to begin providing feedback on candidate test plan reports. After 180 days in the candidate phase, as long as all feedback from  assistive technology developers has been resolved, the candidate test plan and its report are promoted to the recommended test plan status.
-1. **Recommended test phase:** Recommended test plans generate reports of actual  interoperability levels based on consensus expectations.
+1. **Test Plan Research and Development:** The scope of assistive technology expectations for a specific set of assistive technologies and a specific accessibility semantic or design pattern implementation is defined, relevant  existing behaviors are documented, and a set of tests for the in-scope assistive technologies is proposed in a draft test plan.
+1. **Draft Test Plan Review:** The community group vets the quality and potential efficacy of the plan by running the draft tests to generate  results for each in-scope assistive technology. When the community group believes  a draft plan is ready for review by assistive technology developers and other relevant stakeholders, the plan and   test results are published in a  candidate test plan report.
+1. **Candidate Test Plan Review:** Developers of the in-scope assistive technologies have 120 days to begin providing feedback on candidate test plan reports. After 180 days in the candidate phase, as long as all feedback from  assistive technology developers has been resolved, the candidate test plan and its report are promoted to the recommended test plan status.
+1. **Recommended Test Plan Reporting:** Recommended test plans generate reports of actual  interoperability levels based on consensus expectations.
    Recommended test plans are repeatedly  executed as in-scope assistive technology and browser versions change.
    AT developers use recommended test reports to make changes that improve interoperability.
    Regressions cause an issue to be raised against the  report. Anyone who reads a report and believes they have discovered an error may also raise an issue against the report.
-1. **Issue triage for recommended test plan reports:** The community group has 30 days to identify a resolution plan for each issue raised   against a recommended test plan report. Resolution plans for valid issues that require changes to assertions or commands may return the test plan to either the draft or candidate phases, depending on the severity and scope of the issue. Corrections that do not alter assertions or commands can be made  without changing the status of the test plan. All changes are publicly logged.
+1. **Issue Triage for Recommended Test Reports:** The community group has 30 days to identify a resolution plan for each issue raised   against a recommended test report. Resolution plans for valid issues that require changes to assertions or commands may return the test plan to either the draft or candidate phases, depending on the severity and scope of the issue. Corrections that do not alter assertions or commands can be made  without changing the status of the test plan. All changes are publicly logged.
 
-### Test Research and Development Phase
+### Test Plan Research and Development
 
 1. (Community Group) Populate the backlog in the [Test Plan Workflow Github Project](https://github.com/w3c/aria-at/projects/1)
    with GitHub issues specifying [[test cases|Glossary#test-case]]   for which a [[test plan|Glossary#test-plan]] is needed. 
@@ -54,7 +57,7 @@ AT a high level, the process is broken into the following phases:
    *   Are aligned with what ATs already do or what the test developer believes the AT developers are willing to implement.
 1. (Test Admin) When a test developer indicates a draft test plan is ready for community group review, merge the pull request into the main branch of the aria-at repo, and create a draft test plan in the [ARIA-AT Test Queue](https://aria-at.w3.org/test-queue).
 
-### Draft Test Review
+### Draft Test Plan Review
 
 1. (Tester) Review and run the tests in the draft test plan.
 1. (Tester) If  the plan is missing a test, raise an issue against the plan.
@@ -72,7 +75,7 @@ AT a high level, the process is broken into the following phases:
 1. (Test Admin) For each test plan run where there are no conflicts and where some tests fail, facilitate Community Group conversation about the failures  to ensure Community Group consensus that the test is appropriate and that the failure indicates the presence of a browser, accessibility API, or AT bug.
 
 
-### Candidate test phase
+### Candidate Test Plan Review
 
 
 1. (Test Admin) When all the following conditions are met, promote draft test plan to [[candidate test plan|Glossary#candidate-test-plan]]:
@@ -92,7 +95,7 @@ AT a high level, the process is broken into the following phases:
    * Remove assertions effected by the blocked semantic.
    * Catalog each assertion that was removed in the test plan development issue and reference the appropriate blocked semantic issue.
 
-### Recommended test phase
+### Recommended Test Plan Reporting
 
 1. (Test Admin) Promote candidate test plan to [[recommended test plan|Glossary#recommended-test-plan]] when all the following conditions are met:
    * The test plan has been in candidate phase for at least 120 days.
@@ -109,9 +112,9 @@ AT a high level, the process is broken into the following phases:
 1. (Tester) If a report for a new AT or browser version generates regressions, i.e., the assertions passed with the prior version and fail with the new version, raise an issue against the recommended test report.
 1. (At Large Web Developer or Interested Party) If testing a different but valid implementation of an accessibility semantic generates results that differ from the recommended test report, raise an issue against the report.
 
-### Issue Triage for Recommended Test Plans
+### Issue Triage for Recommended Test Reports
 
-1. (Test Admin) When an issue is raised against a recommended report, within 30 days, complete one of the following:
+1. (Test Admin) When an issue is raised against a recommended test report, within 30 days, complete one of the following:
    * If the issue is a regression and the root cause is a  change in AT output that appears to still satisfy assertions, validate this conclusion with community group and revise the report accordingly, i.e., the newly failing assertion becomes a passing assertion.
    * If root cause is a new AT bug, file an AT interoperability bug with the AT developer.
    * If root cause is a browser or an OS-level accessibility API bug, raise a bug with the owner of that product.
