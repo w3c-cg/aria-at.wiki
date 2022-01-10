@@ -7,12 +7,12 @@ Please  use [issue 375](https://github.com/w3c/aria-at/issues/375) for feedback 
 
 Role | Responsibility
 -----|---------------
-Test developer | Research assistive technology behavior, propose [assertions](Glossary#assertion), propose tests, and formulate [draft test plans](Glossary#draft-test-plan).
+Test developer | Research assistive technology behavior, propose [assertions](Glossary#assertion), propose tests, and formulate [draft test plans](Glossary#draft-test-plan). Note: Test developers are Community Group members.
 ARIA-AT Community Group | Review draft test plans to develop consensus on tests, assertions, and assertion priorities, moving draft test plans to [candidate status](Glossary#candidate-test-plan).
-Tester | Manually run tests to produce report data.
+Tester | Manually run tests to produce report data. Note: Testers are Community Group members.
 AT developer | Review candidate test plans, raise test plan issues, review assertion failures, utilize failure data to resolve AT bugs.
 ARIA-AT Community Group Chair | Manage  working mode process and resolve conflicts.
-Test admin | Manage reporting database access,  support test plan review process.
+Test admin | Manage reporting database access,  support test plan review and consensus process. Note: Test admins are Community Group members who can represent the Community Group in negotiations  with AT developers.
 APG Task Force | Resolve issues in test cases based on examples in the WAI-ARIA Authoring Practices Guide.
 ARIA Working Group | Follow up on issues with the ARIA specification, browser implementations, or OS-level accessibility API implementations.
 Web developer (or other interested party) | Utilize report data to identify  root causes of unexpected AT behaviors in their products. If discrepancies with ARIA-AT reports arise, raise issues.
@@ -34,7 +34,7 @@ AT a high level, the process is broken into the following phases:
 1. **Draft test review:** The community group vets the quality and potential efficacy of the plan by running the draft tests to generate  results for each in-scope assistive technology. When the community group believes  a draft plan is ready for review by assistive technology developers and other relevant stakeholders, the plan and   test results are published in a  candidate test plan report.
 1. **Candidate test phase:** Developers of the in-scope assistive technologies have 120 days to begin providing feedback on candidate test plan reports. After 180 days in the candidate phase, as long as all feedback from  assistive technology developers has been resolved, the candidate test plan and its report are promoted to the recommended test plan status.
 1. **Recommended test phase:** Recommended test plans are repeatedly  executed as in-scope assistive technology and browser versions change. Regressions and any unexpected behaviors flag the report for the failing assistive technology as requiring issue triage. Anyone who reads a report and believes they have discovered an error may also raise an issue, which will also flag the report as requiring issue triage.
-1. **Recommended report issue triage:** The community group has 30 days to identify a resolution plan for each issue raised   against a recommended test plan report. Resolution plans for valid issues that require changes to assertions or commands may return the test plan to either the draft or candidate phases, depending on the severity and scope of the issue. Corrections that do not alter assertions or commands can be made  without changing the status of the test plan. All changes are publicly logged.
+1. **Issue triage for recommended test plan reports:** The community group has 30 days to identify a resolution plan for each issue raised   against a recommended test plan report. Resolution plans for valid issues that require changes to assertions or commands may return the test plan to either the draft or candidate phases, depending on the severity and scope of the issue. Corrections that do not alter assertions or commands can be made  without changing the status of the test plan. All changes are publicly logged.
 
 
 ### Test Research and Development Phase
