@@ -42,41 +42,48 @@ AT a high level, the process is broken into the following phases:
 1. (Community Group) Populate the backlog in the [Test Plan Workflow Github Project](https://github.com/w3c/aria-at/projects/1)
    with GitHub issues specifying [[test cases|Glossary#test-case]]   for which a [[test plan|Glossary#test-plan]] is needed. 
    The community group is responsible for setting the current scope of the backlog, such that it covers the accessibility semantics and assistive technologies being prioritized by the community group.
-1. (Test developer) Select a GitHub issue specifying a test case for which a test plan is needed from the backlog in the [Test Plan Workflow Github Project](https://github.com/w3c/aria-at/projects/1).
+1. (Test Developer) Select a GitHub issue specifying a test case for which a test plan is needed from the backlog in the [Test Plan Workflow Github Project](https://github.com/w3c/aria-at/projects/1).
    All documentation of the test plan development will be recorded in the GitHub issue for that test case.
-1. (Test developer) Read the relevant parts of the [ARIA specification](https://w3c.github.io/aria/) and the [APG](https://w3c.github.io/aria-practices/) to understand the intent of the accessibility semantics and features present in the test case. Document understanding and provide links in the GitHub issue.
-1. (Test developer) If there are native OS components with similar accessibility semantics, study how AT behaves when using those components. Document relevant findings in the GitHub issue.
-1. (Test developer) Research any special AT configuration requirements. If some relevant accessibility semantics are not supported using the default AT configuration, explore and document the AT configuration changes needed to convey the semantics. Document relevant findings in the GitHub issue.
-1. (Test developer) Create a draft pull request in the aria-at repo containing a [draft test plan](How-to-contribute-tests)  proposing instructions, commands, assertions, assertion priorities, and expected user settings that:
+1. (Test Developer) Read the relevant parts of the [ARIA specification](https://w3c.github.io/aria/) and the [APG](https://w3c.github.io/aria-practices/) to understand the intent of the accessibility semantics and features present in the test case. Document understanding and provide links in the GitHub issue.
+1. (Test Developer) If there are native OS components with similar accessibility semantics, study how AT behaves when using those components. Document relevant findings in the GitHub issue.
+1. (Test Developer) Research any special AT configuration requirements. If some relevant accessibility semantics are not supported using the default AT configuration, explore and document the AT configuration changes needed to convey the semantics. Document relevant findings in the GitHub issue.
+1. (Test Developer) Create a draft pull request in the aria-at repo containing a [draft test plan](How-to-contribute-tests)  proposing instructions, commands, assertions, assertion priorities, and expected user settings that:
    *   Are aligned with the intent of the ARIA specification and APG documentation.
    *   Are aligned with what ATs already do or what the test developer believes the AT developers are willing to implement.
-1. (Test admin) When a test developer indicates a draft test plan is ready for community group review, merge the pull request into the main branch of the aria-at repo, and create a draft test plan in the [ARIA-AT Test Queue](https://aria-at.w3.org/test-queue).
+1. (Test Admin) When a test developer indicates a draft test plan is ready for community group review, merge the pull request into the main branch of the aria-at repo, and create a draft test plan in the [ARIA-AT Test Queue](https://aria-at.w3.org/test-queue).
 
 ### Draft Test Review
 
-
-1. (Community Group) Review and run the tests in the draft test plan and raise issues if the plan is incomplete, inaccurate, overly restrictive, excessively  prescriptive, does not satisfy editorial conventions, contains scripting bugs, or otherwise does not meet community group standards for test plans.
-1. (test developer) Resolve issues raised against draft test plan. If an issue is due to a problem with the ARIA specification, the APG, a browser, or an OS-level accessibility API, then:
+1. (Tester) Review and run the tests in the draft test plan.
+1. (Tester) If  the plan is missing a test, raise an issue against the plan.
+1. (Tester) Raise an issue for any test in the plan that is incomplete, inaccurate, overly restrictive, excessively  prescriptive, does not satisfy editorial conventions, contains scripting bugs, or otherwise does not meet community group standards for tests.
+1. (Test Developer) Resolve issues raised against draft test plan. If an issue is due to a problem with the ARIA specification, the APG, a browser, or an OS-level accessibility API, then:
    * File an issue for the ARIA Working Group or APG Task Force as appropriate.
    * Raise an issue in the aria-at repo for each [[blocked accessibility semantic|Glossary#blocked-accessibility-semantic]]. Label the issue "blocked accessibility semantic".
    * In each blocked semantic issue, reference the appropriate specification and the issue raised against that specification.
    * Remove assertions effected by the blocked semantic.
    * Catalog each assertion that was removed in the test plan development issue and reference the appropriate blocked semantic issue.
-
+1. (Test Admin) Ensure each test plan run is fully executed by at least two testers.
+1. (Test Admin) For any test plan run where results from different testers conflict with one another, review conflicts to assess root cause.
+   * If the root cause is an error in the test, raise an issue against the test.
+   * If the root cause is tester interpretation, facilitate conversation to determine which tester's results should be modified.
+1. (Test Admin) For each test plan run where there are no conflicts and where some tests fail, facilitate Community Group conversation about the failures  to ensure Community Group consensus that the test is appropriate and that the failure indicates the presence of a browser, accessibility API, or AT bug.
+
+
 ### Candidate test phase
 
 
-1. (Test admin) When all the following conditions are met, promote draft test plan to [[candidate test plan|Glossary#candidate-test-plan]]:
+1. (Test Admin) When all the following conditions are met, promote draft test plan to [[candidate test plan|Glossary#candidate-test-plan]]:
    * All review issues are closed.
    * [[Equivalent test run results|Glossary#equivalent-test-results]] have been generated by at least 2 testers in at least one browser.
-1. (Test admin) Notify developers of the in-scope assistive technologies that  the candidate test report is available for their review and of the due date for initial feedback.
+1. (Test Admin) Notify developers of the in-scope assistive technologies that  the candidate test report is available for their review and of the due date for initial feedback.
 1. (AT developer) Within 120 days, if the plan is not satisfactory, raise issues in the aria-at repo.
-1. (Test admin, Test developer, and AT developer) Collaborate to resolve test plan issues within 60 days. After the plan has been in the candidate phase for 180 days, if any issues remain open, do one or more of  the following:
+1. (Test Admin, Test Developer, and AT Developer) Collaborate to resolve test plan issues within 60 days. After the plan has been in the candidate phase for 180 days, if any issues remain open, do one or more of  the following:
    * Agree to extend candidate phase for a specific time period.
    * Agree the  [[assertion priority|Glossary#assertion-priority]] of a disputed assertion can be changed from required to optional.
    * Agree that a disputed assertion is unnecessary and remove it from the plan.
    * Agree that an [[accessibility semantic is blocked|Glossary#blocked-accessibility-semantic]] by an upstream issue, and assertions that test it should be removed.  
-1. (test developer) If closing a test plan issue required agreement that an accessibility semantic is blocked by a problem with the ARIA specification, the APG, a browser, or an OS-level accessibility API, then:
+1. (Test Developer) If closing a test plan issue required agreement that an accessibility semantic is blocked by a problem with the ARIA specification, the APG, a browser, or an OS-level accessibility API, then:
    * File an issue for the ARIA Working Group or APG Task Force as appropriate.
    * Raise an issue in the aria-at repo for each [[blocked accessibility semantic|Glossary#blocked-accessibility-semantic]]. Label the issue "blocked accessibility semantic".
    * In each blocked semantic issue, reference the appropriate specification and the issue raised against that specification.
@@ -85,22 +92,16 @@ AT a high level, the process is broken into the following phases:
 
 ### Recommended test phase
 
-1. (Test admin) Promote candidate test plan to [[recommended test plan|Glossary#recommended-test-plan]] when all the following conditions are met:
+1. (Test Admin) Promote candidate test plan to [[recommended test plan|Glossary#recommended-test-plan]] when all the following conditions are met:
    * The test plan has been in candidate phase for at least 120 days.
    * There are no open test plan issues.
-1. (Tester) For any test plan that does not have a published report for a current assistive  technology and browser combination, manually execute a [[test plan run|Glossary#test-plan-run]] for that combination.
-1. (Test admin) When all the following conditions are met, publish report for a [[test plan run|Glossary#test-plan-run]]:
-   * There are [[equivalent test results|Glossary#equivalent-test-results]] from at least one other tester using a [[comparable AT/Browser combination|Glossary#comparable-product-versions]].
-   * If conflicting  results generated  from other testers or other versions of the same AT/Browser combination exist, root cause   of the conflicts is determined to be   either product version differences or tester error. If due to product versions, update the version comparability database.
-1. (test developer) For every published test run report, update expected results database with expected output data from manual test runs for every command where all assertions are designated as supported. **Note:** Good expected outputs are utilized by automated tests and are not part of the test plan, so updating expected output  does not effect the test plan version.
-1. (Test developer and AT developer) For all commands where test results indicate an assertion is either not supported or incorrectly supported:
-   * Collaborate to define expected output and update database of expected outputs.
-   * File an interoperability bug against the AT.
-1. (Test developer) Configure automated testing for the test plan.
-1. (AT developer) Resolve interoperability bugs; optionally integrate the aria-at test into build process.
-1. (Test admin) When a new version of an AT or browser is released:
+1. (Test Admin) When a new version of an AT or browser is released:
    * Update version tracking database
-   * Configure automated tests to run with the new versions.
+   * Update test queue to show that the  AT/Browser combination does not have current test results.
+1. (Tester) For any recommended test plan that does not have a published report for a current assistive  technology and browser combination, execute a [[test plan run|Glossary#test-plan-run]] for that combination.
+1. (Test Admin) Publish the reports for any [[test plan runs|Glossary#test-plan-run]] where there are [[equivalent test results|Glossary#equivalent-test-results]] from at least two testers using a [[comparable AT/Browser combination|Glossary#comparable-product-versions]].
+1. (Test Admin and AT developer) For all commands where test results indicate an assertion is either not supported or incorrectly supported, file an interoperability bug against the AT.
+1. (AT developer) Resolve interoperability bugs; optionally integrate the aria-at test into AT build process.
 
 ### Issue Triage for Recommended Test Plans
 
