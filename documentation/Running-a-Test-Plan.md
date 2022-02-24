@@ -2,7 +2,7 @@
 * ***Only*** use commands defined in the test case procedures.
 * Copy all speech output after pressing the "Run Test Settings" button in the test window.
 * Copy text from the speech viewer, not what the synthesizers actually says.
-* Any output not related to the assertions should be identified as an "additional undesirable behaviors", for example when NVDA says "clickable" for a `combobox`.  Put in the additional text "Clickable" in the "Other" textbox as an additional undesirable behavior.
+* Output not related to the assertions should be identified as an "additional undesirable behaviors".
 
 ## Copy Text Output Commands for Screen Readers
 
