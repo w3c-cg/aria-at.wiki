@@ -76,7 +76,7 @@ The specific scenarios and use cases are derived from the [working mode](https:/
 * **User Journey:**
   1. Navigates to the Test Queue
   2. Identifies Test Plan that went through the review.
-  3. Clicks the "Mark as Candidate" button.Note: This  is currently labeled as "Mark as in Review"
+  3. Clicks the "Mark as Candidate" button. (Note: This  is currently labeled as "Mark as in Review")
 
 ## Phase 4: Recommended Test Plan Reporting
 
@@ -87,17 +87,17 @@ The specific scenarios and use cases are derived from the [working mode](https:/
 * **Precondition:** The test plan has been in the Candidate phase for at least 120 days and no issues have been open for it.
 * **User Journey:**
   1. Navigates to the Test Queue.
-  2. Clicks the "Mark as Recommended" button.Note: This  is currently labeled as "Mark as Finalized".
+  2. Clicks the "Mark as Recommended" button. (Note: This  is currently labeled as "Mark as Finalized".)
 
 ### Scenario 6: Publish a Recommended Test Plan Report
 
 * **Use Case Overview:** When a test plan has been promoted to Recommended it is ready to be published.
-* **Trigger:** An AT Developer has promoteda Candidate Test Plan to Recommended.Note: This action doesn't exist in the app yet.
+* **Trigger:** An AT Developer has promoteda Candidate Test Plan to Recommended. (Note: This action doesn't exist in the app yet.)
 * **Precondition:** A Candidate Test Plan has been promoted to Recommended.
 * **User Journey:**
   1. Navigates to the Test Queue.
   2. Identifies Recommended Test Plan.
-  3. Clicks the "Publish Report" button.Note: This action doesn't exist in the app yet but it would be nice to have a button that explicitly publishes a report.
+  3. Clicks the "Publish Report" button. (Note: This action doesn't exist in the app yet but it would be nice to have a button that explicitly publishes a report.)
 
 ### Scenario 7: Add a new AT Version to the app 
 
@@ -123,15 +123,15 @@ The specific scenarios and use cases are derived from the [working mode](https:/
 * **Precondition:** The Test Plan needs to be promoted to Candidate.
 * **User Journey:**
   1. Navigates to the Test Reports page.
-  2. Identifies the Candidate Test Plan to review.Note: There's currently no way to differentiate a Candidate Test Plan from a Recommended one from the Reports Page. It would be good to have some sort of label for them.Candidate Test Plans should only be available to Admins and AT Developers, (maybe even Testers?) while Recommended Test Plans should be public, meaning the user doesn't need to log in to see them.
+  2. Identifies the Candidate Test Plan to review. (Note: There's currently no way to differentiate a Candidate Test Plan from a Recommended one from the Reports Page. It would be good to have some sort of label for them. Candidate Test Plans should only be available to Admins and AT Developers, maybe even Testers?, while Recommended Test Plans should be public, meaning the user doesn't need to log in to see them.)
   3. Clicks the Candidate Test Plan name.
   4. Scrolls through the Report to identify the AT/Browser combination to review.
   5. Goes through the tests in the Reports Table to review the passing and failing assertions.
   6. Clicks on one of the Test Names.
-  7. Scrolls through the table to see if there are any failures.Note: There are a few different actions and paths an AT Developer could take from here.
+  7. Scrolls through the table to see if there are any failures. (Note: There are a few different actions and paths an AT Developer could take from here.)
     - Opens the Test to review it.
-    - Opens the Test Run for the Test Plan they are reviewing.Note: This option is not implemented in the app yet, but it would be nice for an AT Developer to see the Test Run for a Test Plan. This of course without being able to make any edits.
-  8. Navigates back to the main Test Plan report's page and clicks the "Test Plan reviewed".Note: This is something that's not implemented but an idea to discuss.I think it would be good for the AT Developer to mark a Test Plan as "reviewed with no issues" or something like tha. Something that could tell the Admins: "ok this one's good to go now and it's ready to be promote it to Recommended when the Admin's ready".
+    - Opens the Test Run for the Test Plan they are reviewing. (Note: This option is not implemented in the app yet, but it would be nice for an AT Developer to see the Test Run for a Test Plan. This of course without being able to make any edits.)
+  8. Navigates back to the main Test Plan report's page and clicks the "Test Plan reviewed". (Note: This is something that's not implemented but an idea to discuss. I think it would be good for the AT Developer to mark a Test Plan as "reviewed with no issues" or something like that. Something that could tell the Admins: "ok this one's good to go now and it's ready to be promote it to Recommended when the Admin's ready".)
 
 ### Scenario 2: Raise an Issue for a Candidate Test Plan with failing assertions
 
@@ -146,13 +146,13 @@ The specific scenarios and use cases are derived from the [working mode](https:/
   5. Goes through the tests in the Reports Table to review the passing and failing assertions.
   6. Clicks on one of the Test Names.
   7. Scrolls through the table to identify failing assertions.
-  8. Clicks the "File and Issue" button in one of the failing assertions.Note: This is something that's not implemented but an idea to discuss.It would be nice for the AT Developer to create an issue referencing an specific assertion within a test.
+  8. Clicks the "File and Issue" button in one of the failing assertions. (Note: This is something that's not implemented but an idea to discuss.It would be nice for the AT Developer to create an issue referencing an specific assertion within a test.)
 
 ### Scenario 3: Review a Candidate Test Plan after issues have been resolved
 
 * **Use Case Overview:** When a Test Plan's failing assertions have been resolved and it's ready to be reviewed again by the AT Developer.
 * **Trigger:** The AT Developer has been notified that a Test Plan's issues have been resolved and it's ready to be reviewed again.
-* **Precondition:** The Test Plan "Issue indicator" is not present or displays "0 remaining"Note: This is something that's not implemented but an idea to discuss.When an AT Developer creates an issue for a specific assertion, it would be nice to have an indicator at a high level that displays how many open issues there are for a given Test Plan. These could be automatically updated when they are closed on Github
+* **Precondition:** The Test Plan "Issue indicator" is not present or displays "0 remaining" (Note: This is something that's not implemented but an idea to discuss. When an AT Developer creates an issue for a specific assertion, it would be nice to have an indicator at a high level that displays how many open issues there are for a given Test Plan. These could be automatically updated when they are closed on Github)
 * **User Journey:**
   1. Navigates to the Test Reports page.
   2. Identifies the Candidate Test Plan to review.
