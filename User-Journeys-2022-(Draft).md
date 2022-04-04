@@ -48,7 +48,7 @@ The specific scenarios and use cases are derived from the [working mode](https:/
   12. Modifies the test results.
   13. Clicks the "Submit Results" or the "Next Test" button.
 
-### Scenario 4: Review Test Plan Conflicts where the root cause is an error in the test
+### Scenario 3: Review Test Plan Conflicts where the root cause is an error in the test
 
 * **Use Case Overview:** When at least two testers have fully executed a Test Plan in at least one browser and results from the different testers conflict with one another due to an error in the test.
 * **Trigger:** The Admin has been notified (or noticed themself) that a Test Plan has been fully executed by at least two testers and there are conflicts.
