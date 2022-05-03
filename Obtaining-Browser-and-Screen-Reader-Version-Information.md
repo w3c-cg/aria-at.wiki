@@ -73,7 +73,7 @@ This page describes how to obtain the version information associated with a runn
 4. Close the NVDA Python Console by pressing Escape.
 
 ### VoiceOver on macOS
-At the time of writing, it is not known whether VoiceOver has specific version information that differs from the overall operating system.  An email has been sent to a contact at Apple to enquire, but in the meantime you are asked to capture the version number and build string for macOS itself, plus the version number from VoiceOver Utility, using these steps:
+Note: it is not known whether VoiceOver, internally, has specific version information that differs from the overall operating system.  However, Apple has requested that ARIA-AT testers simply gather the version number and build string for macOS itself.
 
 1. Disable VoiceOver's "Quick Nav" setting, by pressing the Left and Right Arrow keys together until you hear the screen reader announce: "Quick Nav off".
 2. Press VO+M, to move to the menu bar, followed by Enter to open the "Apple" menu.
@@ -83,21 +83,8 @@ At the time of writing, it is not known whether VoiceOver has specific version i
 6. Press VO+Space, to activate the version number and make the full build identifier appear.
 7. Press VO+F3 (including the FN key if applicable on your device), to have VoiceOver read the item under its cursor.
 8. Press VO+Shift+C to copy the information to the clipboard.
-9. Paste the version information somewhere to note it down as the macOS version; it will look something like this:
+9. Paste the version information somewhere to note it down; it will look something like this:
 	
 	> 11.6 (20G165) text is in the VoiceOver cursor
-	
-	Note: you can remove the, "text is in the VoiceOver cursor", suffix.
-	
-10. Press VO+FN+8 to open the VoiceOver Utility.
-11. Press VO+M to move to the menu bar.
-12. Press the letter V, to move to the "VoiceOver Utility" menu, and then press Enter to open it.
-13. Press the letter A to find the "About VoiceOver Utility" option, and press Enter to activate it.  A dialog will open.
-14. Move the VoiceOver Cursor to the right by one item, with VO+Right Arrow.  You should arrive at the text element conveying the version and build numbers.
-15. Press VO+F3 (including the FN key if applicable on your device), to have VoiceOver read the item under its cursor.
-16. Press VO+Shift+C to copy the information to the clipboard.
-17. Paste the version information somewhere to note it down as the VoiceOver Utility version; it will look something like this:
-	
-	> Version 10 (767.29) text is in the VoiceOver cursor
 	
 	Note: you can remove the, "text is in the VoiceOver cursor", suffix.
