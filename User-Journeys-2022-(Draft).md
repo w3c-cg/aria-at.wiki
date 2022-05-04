@@ -121,55 +121,72 @@ The specific scenarios and use cases are derived from the [working mode](https:/
 
 ## Phase 3: Candidate Test Plan Review
 
-### Scenario 1: Review a Candidate Test Plan with no failing assertions
+### Scenario 1: Review the status of Candidate Test Plans
 
-* **Use Case Overview:** When a Test Plan has been promoted to the Candidate and is ready to be reviewed by AT Developers.
-* **Trigger:** The AT Developer has been notified that a Test Plan is ready to be reviewed
+* **Use Case Overview:** When an AT Developer wants to know Candidate Test Plans that are waiting for their review
 * **Precondition:** The Test Plan needs to be promoted to Candidate.
 * **User Journey:**
-  1. Navigates to the Test Reports page.
-  2. Identifies the Candidate Test Plan to review.
-  3. Clicks the Candidate Test Plan name.
-  4. Scrolls through the Report to identify the AT/Browser combination to review.
-  5. Goes through the tests in the Reports Table to review the passing and failing assertions.
-  6. Clicks on one of the Test Names.
-  7. Scrolls through the table to see if there are any failures. (Note: There are a few different actions and paths an AT Developer could take from here.)
-    - Opens the Test to review it.
-    - Opens the Test Run for the Test Plan they are reviewing.
-  8. Navigates back to the main Test Plan report's page and clicks the "Test Plan reviewed".
+    1. Navigates to the Test Reports page.
 * **User Journey gaps and/or suggested changes:**
-  1. Incorporate a status label for Test plans on the Reports page so users can differentiate Candidate from Recommended Test Plans
-  2. Add an option to the Reports so an AT Developer can review a Test run. They should not be able to make any edits.
+    1. Incorporate a “phase” labels for Test plans on the Reports page so users can differentiate Candidate from Recommended Test Plans
+    2. Incorporate “status” labels for Test Plans on the Reports page so AT Developers know if their help is needed and to identify progress. The proposed labels are:
+        1. **Ready for review:** When a new Test Plan is moved to the Candidate Phase or when all issues have been resolved
+        1. **X open issues:** When an AT Developer requests changes or leaves feedback, both of these actions culminate in the creation of a new Github issue. The number of open issues should be automatically updated in the app.
+        1. **Approved:** When an AT Developer reviews a Candidate Test Plan and considered is ready to be moved to the Recommended phase but the Admin.
 
-### Scenario 2: Raise an Issue for a Candidate Test Plan with failing assertions
+### Scenario 2: Mark the status of a Candidate Test Plan
 
-* **Use Case Overview:** When an AT Developer reviews failing assertions of a Candidate Test Plan and creates issues for them.
-* **Trigger:** The AT Developer has been notified that a Test Plan is ready to be reviewed.
-* **Precondition:** A Candidate Test Plan has failing assertions.
+* **Use Case Overview:** When an AT Developer wants to mark their review of a Candidate Test Plan
+* **Precondition:** The AT Developer has reviewed a Candidate Test Plan
 * **User Journey:**
-  1. Navigates to the Test Reports page.
-  2. Identifies the Candidate Test Plan to review.
-  3. Clicks the Candidate Test Plan name.
-  4. Scrolls through the Report to identify the AT/Browser combination to review.
-  5. Goes through the tests in the Reports Table to review the passing and failing assertions.
-  6. Clicks on one of the Test Names.
-  7. Scrolls through the table to identify failing assertions.
-  8. Clicks the "File an Issue" button in one of the failing assertions.
-* **User Journey gaps and/or suggested changes:** Ability for AT Developers to create a Github issue referencing a specific assertion within a test.
+    1. Navigates to the Test Reports page.
+    2. Identifies a Candidate Test Plan from the table.
+    3. Clicks the Candidate Test Plan name.
+    4. Scrolls through the Report to identify the AT/Browser combination to review.
+    5. Marks their review with 1 of the 3 different statuses available: Approved, Request Changes, or Leave Feedback
+* **User Journey gaps and/or suggested changes:**
+    1. Incorporate 3 actions for Candidate Test Plans with the following functionalities
+        1. **Approved:** This action will mark a Candidate Test plan as ready to be moved to the Recommended phase by the Admin.
+        1. **Request Changes:**
+            1. This option should be available in two places, at a high level so the AT Developer can request changes for a Test Plan in general and within the report’s detail page so they can do the same for a single test.
+            1. When the AT Developer requests changes, they will be taken to a pre-populated Github Issue where they can elaborate. A “Request Changes” label will be automatically added to the GitHub Issue. 
+            1. Once the issue is saved, the “open issues” indicator in the app should reflect this. When an issue gets closed, the app should reflect this update as well
+        1. **Leave Feedback:** 
+            1. Like the “Request Changes” action, this option should also be available in two places, at a high level so the AT Developer can leave feedback for a Test Plan in general and within the report’s detail page so they can do the same for a single test.
+            1. When this option is clicked, the AT Developer will be taken to a pre-populated Github Issue where they can elaborate on the feedback they want to provide. A “Feedback” label should be automatically added to the GitHub issue. Once the issue is saved, the “open issues” indicator in the app should reflect this. When an issue gets closed, the app should reflect this update as well.
+    1. There is currently a “Raise an issue” button when looking at a single test in a Test Plan Report. This should be removed to avoid confusion
 
-### Scenario 3: Review a Candidate Test Plan after issues have been resolved
+### Scenario 3: Review the report form (test run page) of a test plan.
 
-* **Use Case Overview:** When a Test Plan's failing assertions have been resolved and it's ready to be reviewed again by the AT Developer.
-* **Trigger:** The AT Developer has been notified that a Test Plan's issues have been resolved and it's ready to be reviewed again.
-* **Precondition:** The Test Plan "Issue indicator" is not present or displays "0 remaining".
+* **Use Case Overview:** When an AT Developer is reviewing a Test Plan report and wants to view the report’s form. 
+* **Precondition:** The AT Developer is reviewing a Test Plan report. 
 * **User Journey:**
-  1. Navigates to the Test Reports page.
-  2. Identifies the Candidate Test Plan to review.
-  3. Clicks the Candidate Test Plan name.
-  4. Scrolls through the Report to identify the AT/Browser combination to review.
-  5. Notices there are 0 issues remaining
-  6. Goes through the tests in the Reports Table to review the passing and failing assertions again.
-  7. Clicks on one of the Test Names.
-  8. Scrolls through the table.
-  9. Navigates back to the main Test Plan report's page and clicks the "Test Plan reviewed".
-* **User Journey gaps and/or suggested changes:** Implement an indicator at a high level that displays how many open issues there are for a given Test Plan. These could be automatically updated when they are closed on Github.
+    1. Navigates to the Test Reports page.
+    1. Identifies a Candidate Test Plan from the table.
+    1. Clicks the Candidate Test Plan name.
+    1. Scrolls through the Report to identify the AT/Browser combination to review.
+    1. Clicks the “Open Test Plan Run”
+* **User Journey gaps and/or suggested changes:**
+    1. Add an option to the Reports so an AT Developer can review a Test run.
+    1. This option could be available in two places.
+        1. Under the AT and Browser details heading, which would take the AT Developer to the first test in the Test Run page
+        1. Under the Test Name heading in the details page, which will take the AT Developer to that particular test in the Test Run page 
+    1. They should not be able to make any edits. 
+
+### Scenario 4: Raise a bug with a Screen Reader
+
+* **Use Case Overview:** When an AT Developer  encounters a bug in a screen reader while reviewing a Test Plan report
+* **Precondition:** The AT Developer is reviewing a Test Plan report
+* **User Journey:**
+    1. Navigates to the Test Reports page.
+    1. Identifies a Candidate Test Plan from the table.
+    1. Clicks the Candidate Test Plan name.
+    1. Scrolls through the Report to identify the AT/Browser combination to review.
+    1. Goes through the tests in the Reports Table to review the passing and failing assertions.
+    1. Clicks on one of the Test Names.
+    1. Clicks the “Open Test” button
+    1. Identifies a screen reader bug
+    1. Clicks the “File Screen Reader Bug” button
+* **User Journey gaps and/or suggested changes:**
+    1. We need to incorporate the “File Screen Reader Bug”, which should probably go where the current “Raise an issue” button is.
+    1. This button should take the AT Developer to the Screen Reader’s repository
