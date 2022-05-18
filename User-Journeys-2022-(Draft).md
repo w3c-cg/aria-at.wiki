@@ -85,10 +85,11 @@ The specific scenarios and use cases are derived from the [working mode](https:/
 
 * **Use Case Overview:** When a test plan has been in the Candidate phase for at least 120 days and there are no open test plan issues.
 * **Trigger:** The Admin has been notified (or noticed themself) that a Test Plan has been in the Candidate phase for at least 120 days. 
-* **Precondition:** The test plan has been in the Candidate phase for at least 120 days and no issues have been open for it.
+* **Precondition:** The test plan has been in the Candidate phase for at least 120 days and all issues have been resolved.
 * **User Journey:**
   1. Navigates to the Test Queue.
-  2. Clicks the "Mark as Recommended" button.
+  2. Identifies the Candidate Test Plan that is ready to be moved to the Recommended phase
+  3. Clicks the "Mark as Recommended" button.
 * **User Journey gaps and/or suggested changes:** We need to change "Mark as Finalized" to be "Mark as Recommended"
 
 ### Scenario 6: Publish a Recommended Test Plan Report
@@ -101,7 +102,6 @@ The specific scenarios and use cases are derived from the [working mode](https:/
   2. Identifies Recommended Test Plan.
   3. Clicks the "Publish Report" button.
 * **User Journey gaps and/or suggested changes:**
-  1. Ability to let AT Developers promote a Candidate Test Plan to Recommended or let them mark a Test plan as reviewed.
   2. Implement a "Publish Report" action to make a Test Plan Report available on the Reports page.
 
 ### Scenario 7: Add a new AT Version to the app 
