@@ -70,9 +70,9 @@ The specific scenarios and use cases are derived from the [working mode](https:/
 
 ### Scenario 4: Promote a Draft Test Plan to Candidate Test Plan
 
-* **Use Case Overview:** When at least two testers have fully executed a Test Plan in at least one browser and all review issues are close.
+* **Use Case Overview:** When at least two testers have fully executed a Test Plan in at least one browser with each in-scope assistive technology and all review issues are close.
 * **Trigger:** The Admin has been notified (or noticed themself) that a Test Plan has no conflicts anymore.
-* **Precondition:** All review issues are close and at least two testers have generated equivalent test results in at least one browser.
+* **Precondition:** All review issues are close and at least two testers have generated equivalent test results in at least one browser with each in-scope assistive technology.
 * **User Journey:**
   1. Navigates to the Test Queue
   2. Identifies Test Plan that went through the review.
