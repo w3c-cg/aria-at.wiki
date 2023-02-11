@@ -21,4 +21,4 @@ Some opportunities for people who join the community group are:
 -   As progress is made on automation driver implementation, engineers interested in automated testing can help exercise early implementations and provide feedback.
 -   If you have background in accessibility and skills in communications, technical writing, or training development, you could help develop the community group’s member support programs.
 
-For joining instructions, see [[How-to-Join-the-ARIA-AT-Community-Group]].
+For joining instructions, see [[How to Join the ARIA-AT Community Group]].
