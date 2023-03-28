@@ -24,11 +24,12 @@ Conditions:
         * Admin uses the "Add Test Plans to the Test Queue" experience on the "Test Management" page to add 3 runs of the  Feb 1 version of "Alert Example" test plan to the test queue -- one run each for   JAWS/Chrome, NVDA/Chrome, and VoiceOver/Safari.
     * Outcome: On the "Test Queue" page, in the tables for  "JAWS and Chrome", "NVDA and Chrome", and "VoiceOver and Safari", there is a row representing test plan runs of the "Alert Example" test plan.
     * App issues:
-        * **Critical Bug** -- Test Management Page: 19 test plans are missing from the status summary table.
-        * **Critical bug** - Add Test Plans to the Test Queue: Plan version dropdown shows commits that do not include a change in the chosen test plan.
-        * Add Test Plans to the Test Queue: Test plan dropdown includes two tests that are not in the tests directory of aria-at.
-        * Add Test Plans to the Test Queue: The design creates inefficiencies and opportunities for data integrity errors by combining add and update capabilities. The design should distinguish between adding new runs of a test plan to the queue from updating the version of a test plan being used by an existing run. A new plan must be reviewed for all in-scope AT. The add experience forces the admin to repeat the same process for each in-scope AT, and it does not surface information about which AT are in scope nor about which already have test runs in the test queue.
-        * Add Test Plans to the Test Queue: Does not provide clear confirmation of action and reloads the entire page after each operation.
+        * **p0 Bug** [Issue 580: On the Test Management Page, 19 test plans are missing from the status summary table](https://github.com/w3c/aria-at-app/issues/580)
+        * **p0 bug** [Issue 579: When adding a test plan to the test queue, the plan version dropdown shows commits that do not include a change in the chosen test plan](https://github.com/w3c/aria-at-app/issues/579)
+        * [Issue 581: When adding test plans to the Test queue: the test plan dropdown includes two tests that are not in the tests directory of aria-at](https://github.com/w3c/aria-at-app/issues/581)
+        * [Issue 582: When adding test plans to the Test Queue, The design creates inefficiencies and opportunities for data integrity errors by combining add and update capabilities](https://github.com/w3c/aria-at-app/issues/582):
+            * The design should distinguish between adding new runs of a test plan to the queue from updating the version of a test plan being used by an existing run. A new plan must be reviewed for all in-scope AT. The add experience forces the admin to repeat the same process for each in-scope AT, and it does not surface information about which AT are in scope nor about which already have test runs in the test queue.
+            * The design does not provide clear confirmation of action.
 
 ### Phase: Draft Test Plan Review
 
