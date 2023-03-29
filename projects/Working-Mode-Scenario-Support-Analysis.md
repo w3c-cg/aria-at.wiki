@@ -59,7 +59,7 @@ Conditions:
         * After discussions are complete, admin marks test runs as fully executed. On the test queue page, in the three table rows that represent  each of the 3 runs of the Feb 1 version of the Alert Example test plan, the admin activates the "Mark as In Review" button in the "Report Status" column.
     * Outcome: On the "Test Queue" page, in the tables for  "JAWS and Chrome", "NVDA and Chrome", and "VoiceOver and Safari", the "Report Status" column of the rows for "Alert Example" contain  text "In Review" and a button named "Mark as Candidate".
     * App issues:
-        * Test Queue: Test plan run results summaries are not available. Information about numbers of passing and failing tests is not visible during the test running process.
+        * Test Queue: Test plan run results summaries are not available. Information about numbers of passing and failing tests is not visible during the test running process. Identifying which tests have failures requires paging through the entire plan.
         * Test Queue Report Status: The status "Draft" is not correct for a fully executed test plan run. Suggest: "N complete result sets".
         * Test Queue Report Status: The button label "Mark as In Review" does not accurately represent the function the admin needs to perform when test plan run results satisfy process requirements. Suggest: "Mark Results Complete".
         * Test Queue Report Status: The status "In Review" is not correct for a fully executed and finalized test plan run. Suggest that marking a test plan run complete should remove it from the test queue. Links to reports from "Draft" test plans could be made available from the "Test Management" page.
