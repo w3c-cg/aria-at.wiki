@@ -1,8 +1,33 @@
 ## Overview
 
-This is an analysis of aria-at.w3.org app functionality based on [[Working Mode]] scenarios. It serves as documentation of functionality needed for the   aria-at app to provide MVP support of the working mode.
+This is an analysis of how community group (CG) members execute the ARIA-AT business process as defined by the [[Working Mode]].
+The analysis is based on a list of scenarios that CG members encounter while executing that process.
+For example, one common senario is the CG needs to modify a candidate test plan as a result of discussions with AT developers.
 
-Scenario numbering is based on the working mode phases and steps as of March 25, 2023, (Working Mode V2). Scenario 0 is the "happy path" where a test plan does not require any rework or iteration. The numbering of subsequent scenarios is based on the step where the scenario deviates from the happy path. For example, scenario 2.2 is a variation of the happy path scenario that is identical to scenario 0 until the test plan reaches the second step of the second phase of the working mode.
+A significant portion of CG ability to execute the working mode depends on data and test plan management capabilities provided by the aria-at.w3.org app.
+The goal of this analysis is to identify critical gaps in the ARIA-AT app functionality.
+
+## Scenario numbering
+
+Scenario numbering is based on the working mode phases and steps as of March 25, 2023, (Working Mode V2). 
+Scenario 0 is the "happy path" where a test plan does not require any rework or iteration.
+The numbering of subsequent scenarios is based on the step where the scenario deviates from the happy path.
+For example, scenario 2.2 is a variation of the happy path scenario that is identical to scenario 0 until the test plan reaches the second step of the second phase of the working mode.
+
+## Assumptions
+
+Some of the following are implied by the working mode and some may need to be either added to the working mode or glossary.
+
+1. The version of a test plan is equivalent to the date-time stamp of the commit where it was merged to the main branch of the aria-at repository.
+2. The initial working mode phase of a new version of a test plan is "Draft".
+3. A given test plan can have only one version in any given phase of the working mode:
+    * Creating a new draft version replaces the current draft version if one exists.
+    * Advancing a draft version to candidate replaces the existing candidate version if one exists.
+    * Advancing a candidate version to recommended replaces the existing recommended version if one exists.
+4. Test plan changes may be either substantive or editorial:
+    * Substantive changes are modifications that affect the meaning or scope of reports generated from the plan.
+    * Editorial changes are modifications that affect content that does not appear in reports (e.g., instructions) or modifications to correct errors that do not affect the meaning or scope of reports generated from the plan.
+5. If a new version of an existing test plan is created and the changes in the plan are all editorial, the test plan administrator may advance the new version to the phase of the prior version without re-generating any report data.
 
 ## Scenario 0: Working Mode Happy Path -- 0 rework
 
