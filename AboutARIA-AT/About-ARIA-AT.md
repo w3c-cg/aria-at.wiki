@@ -1,4 +1,4 @@
-## General Information and Background on the ARIA-AT Community Group
+## Overview and Background
 
 ### [How Gaps  in  Assistive  Technology  Interoperability  Hinder  Inclusion](How-Gaps-in-Assistive-Technology-Interoperability-Hinder-Inclusion)
 Describes what assistive technology interoperability is and why it is important to both web developers and end users of assistive technology.
