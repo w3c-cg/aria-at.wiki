@@ -1,7 +1,9 @@
 <nav aria-label="ARIA-AT Wiki">
+
 ### ARIA-AT Wiki Pages
+
+* [[Home]]  
 * [[Meetings]]
-* [[Home|Home]]  
 * [[About ARIA AT]]
 
 #### Getting Started
