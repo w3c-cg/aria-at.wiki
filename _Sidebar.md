@@ -17,6 +17,6 @@
 * [[Test Writing Documentation]]
 
 #### Projects
-
+* [[Project List]]
 
 </nav>
