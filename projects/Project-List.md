@@ -11,4 +11,4 @@
 * [[Test Harness Feature Requirements]]
 * [[Use Cases]]
 * [[User Journeys 2022 (Draft)]]
-* [[[Archived] 2020 Test Authorship and Test Runner Development Plan]]
+* [[Archived 2020 Test Authorship and Test Runner Development Plan]]
