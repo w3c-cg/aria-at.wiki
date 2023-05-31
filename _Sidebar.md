@@ -9,6 +9,7 @@
 #### Getting Started
 * [[Contributing to the ARIA and Assistive Technologies Project]]
 * [[How to Join the ARIA AT Community Group]]
+* [New member welcome kit](New-Member-Welcome-Kit)
 
 #### Running and Developing AT Tests
 * [[Running a Test Plan]]
