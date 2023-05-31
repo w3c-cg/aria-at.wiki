@@ -4,7 +4,7 @@ This page provides a guide to resources and information related to the ARIA-AT C
 
 ### For new visitors and community group members
 
-* New member welcome kit
+* [New member welcome kit](New-Member-Welcome-Kit)
 * [Learning how to run manual tests](Running-a-Test-Plan)
 
 ### Meeting Information
