@@ -1,6 +1,6 @@
 ## Introduction to Assistive Technology Interoperability
 
-Since the initial phases of the ARIA-AT project (at least through 2023)
+Since the initial phases of the ARIA-AT project, which will run through 2024,
 are focused on screen readers, we’ll explain interoperability using
 screen readers as the assistive technology. We will explain first from
 the perspective of a web developer. Even if you are not a developer,
@@ -68,7 +68,7 @@ specification](https://www.w3.org/TR/wai-aria/) provides a dictionary of
 every possible accessibility semantic that can be used in a web page. It
 also provides rules that browsers use for exposing the accessibility
 semantics to assistive technologies. And, the [ARIA Authoring Practices
-Guide](https://www.w3.org/TR/wai-aria-practices/) (APG) helps web
+Guide](https://www.w3.org/wai/aria/apg/) (APG) helps web
 developers understand how to use the semantics defined in the ARIA
 specification and provides examples of appropriate usage. For instance,
 it includes a design pattern for tree view controls and several working
