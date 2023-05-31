@@ -1,4 +1,4 @@
-## Welcome to the ARIA-AT wiki!
+# Welcome to the ARIA-AT wiki!
 
 This page provides a guide to resources and information related to the ARIA-AT Community Group and its work.
 
