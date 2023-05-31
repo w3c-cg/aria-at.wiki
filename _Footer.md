@@ -1,1 +1,1 @@
-[ARIA-AT App Home](https://aria-at.w3.org) [[ARIA-AT Wiki Home|Home]] [Email ARIA-AT](mailto:public-aria-at@w3.org).
+[ARIA-AT App Home](https://aria-at.w3.org) [[ARIA-AT Wiki Home|Home]] [Email ARIA-AT](mailto:public-aria-at@w3.org)
