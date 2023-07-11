@@ -6,6 +6,15 @@
 * Next CG Meeting: July 27
 * Next automation meeting: July 31
 
+### VoiceOver support for binary  states
+
+* Review findings of how VoiceOver speaks binary states across common patterns.
+* Discuss implications for test plans.
+
+### Testing of mode switching
+
+* Review open questions related to writing tests for mode switching behaviors.
+* Discuss next steps.
 
 ### Data Integrity Strategy
 
