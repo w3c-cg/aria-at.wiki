@@ -45,7 +45,7 @@ Examples:
 
 ### `refs`
 
-Space separated list of ARIA roles, properties, and states covered by the assertions in this test.
+Space separated list of the names of ARIA roles, properties, and states covered by the assertions in this test.
 
 ### `instructions`
 
