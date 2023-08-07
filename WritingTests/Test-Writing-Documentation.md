@@ -2,7 +2,7 @@
 
 * [[How to contribute tests]]
 * [[Test-Format-Definition]]
-* [Proposal for V2 of test format](Test-Format-Definition-V2.md)
+* [Proposal for V2 of test format](Test-Format-Definition-V2)
 * [[Assessment Methodology]]
 * [[Local Development for Runner and Tests]]
 * [[Test Harness and Test vocabulary]]
