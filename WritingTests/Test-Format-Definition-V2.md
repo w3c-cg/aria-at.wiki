@@ -184,3 +184,27 @@ The following is a list of `refId`s that are often included:
 ### value
 
 The value for the corresponding `refId`. 
+
+## `command-settings.mjs`
+
+This file defines the constants that specify an AT-specific setting that must be active at the time a command is executed. When the necessary constants are defined, any command can be listed multiple times in the same test. For example, in a JAWS test, you can specify to run the test once pressing "Tab with virtual cursor active" and again pressing "Tab with PC cursor active".
+
+The string values of the constants are rendered in the test runner and in test reports where the specific command is rendered. The rendering takes the form "COMMAND with COMMAND_SETTING1[ and COMMAND_SETTING2]", e.g., "Tab with virtual cursor active".
+
+Note: At the time of this writing, there aren't any use cases for multiple settings, but it is likely that some future tests may require turning on a specific screen reader feature, e.g., speaking of annotations in rich text. This would create the need to specify not only an active cursor setting but also a verbosity setting.
+
+For example, with the following constants defined in `command-settings.mjs`:
+
+~~~
+export const JAWS_PC = "PC cursor active";
+export const JAWS_VIRTUAL = "virtual cursor active";
+~~~
+
+The `jaws-commands.csv` could contain:
+
+testId | title | commandSettings | command | invalidAssertions
+--- | --- | --- | --- | ---
+1 | Navigate forwards to a slider | JAWS_PC | TAB |
+1 | Navigate forwards to a slider | JAWS_VIRTUAL | TAB |
+
+In the test runner and reports, when the Tab key is specified for test 1, because the commandSetting value is specified, the Tab command will never be rendered as just "Tab". It will be rendered as either "Tab with PC cursor active" or "Tab with virtual cursor active".
