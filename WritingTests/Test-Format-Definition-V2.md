@@ -65,6 +65,8 @@ Each assertion is in a separate column. There may be up to 26 assertions.
 
 Each assertion is a human-readable string that describes a single expected behavior of the assistive technology. The complete set of assertions answers the question: "What information should be communicated to users by the assistive technology as a result of this interaction?"
 
+**NOTE:** The assertion may be written with tokens that are replaced with AT-specific values during the test build process. The method of token definition and substitution is described below.
+
 Assertions should be written such that:
 * Each assertion can fail or pass independently of other assertions.
 * It provides precise expectations in terms of the example test case. For example, if asserting the name of a checkbox is conveyed, and the accessible name of the checkbox is "Lettuce", then the assertion should be written as: "Name 'Lettuce' is conveyed".
@@ -83,6 +85,42 @@ Example assertions:
 * "Availability of a submenu is conveyed"
 * "2: The position '1' of the item in the menu is conveyed"
 * "2: The menu contains a total of '3' items is conveyed"
+
+It is possible to write assertions that are rendered with AT-specific language. This reduces how often people reading reports need to learn ARIA-AT terms that are used to describe AT features in a generic way, e.g., "reading cursor" or "application focus". It also helps avoid misunderstandings when communicating with AT developers.
+
+For example, to test for mode switching in Windows screen readers, a generic assertion might be: "The screen reader switched from reading mode to interaction mode". Reports would be more clear if a report about JAWS listed the assertion as "JAWS changed from virtual cursor active to PC cursor active, and a report about NVDA listed the assertion as "NVDA switched from browse mode to focus mode.
+
+This can be done by writing the assertion using tokens that enable the build script to pull AT-specific values from `tests/support.json`. The format of the assertion is "generic-assertion-wording|tokenized-assertion-wording". The generic wording allows for a fall-back presentation of the assertion in the event that an AT doesn't have the necessary values specified in `support.json`.
+
+The build script uses the values in the `ats` array in `support.json`. It extracts a value for `ats[key]` from the file name of the `AT_KEY-commands.csv` file described below. When rendering the assertion for that AT, it looks up token values using that key. For example, if there is a file named `jaws-commands.csv`, the value `jaws` will be used to identify  an entry in the `ats` array.
+
+In the assertion text, tokens are specified in curly braces, e.g., `{ats[name]}` or `ats[reading-mode]}`.
+
+For example, the above assertion could be written as:
+
+~~~
+The screen reader switched from reading mode to interaction mode|{ats[name]} switched from {ats[reading-mode]} to {ats[interaction-mode]}
+~~~
+
+For the build script to translate this assertion into JAWS and NVDA specific wording, `support.json` would need to contain:
+
+~~~
+  "ats": [
+    {
+      "name": "JAWS",
+      "key": "jaws",
+      "reading-mode": "virtual cursor active",
+      "interaction-mode": "PC cursor active"
+    },
+    {
+      "name": "NVDA",
+      "key": "nvda",
+      "reading-mode": "browse mode",
+      "interaction-mode": "focus mode"
+    },
+~~~
+
+If the build script cannot find the necessary entries in the array, it will use the generic wording of the assertion.
 
 ## `AT_KEY-commands.csv` (Example: `voiceover_macos-commands.csv`)
 
