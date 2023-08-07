@@ -187,7 +187,7 @@ The value for the corresponding `refId`.
 
 ## `command-settings.mjs`
 
-This file defines the constants that specify an AT-specific setting that must be active at the time a command is executed. When the necessary constants are defined, any command can be listed multiple times in the same test. For example, in a JAWS test, you can specify to run the test once pressing "Tab with virtual cursor active" and again pressing "Tab with PC cursor active".
+This file is in the `tests/resources` directory, and it defines the constants that specify an AT-specific setting that must be active at the time a command is executed. When the necessary constants are defined, any command can be listed multiple times in the same test. For example, in a JAWS test, you can specify to run the test once pressing "Tab with virtual cursor active" and again pressing "Tab with PC cursor active".
 
 The string values of the constants are rendered in the test runner and in test reports where the specific command is rendered. The rendering takes the form "COMMAND with COMMAND_SETTING1[ and COMMAND_SETTING2]", e.g., "Tab with virtual cursor active".
 
