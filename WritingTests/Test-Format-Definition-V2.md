@@ -61,12 +61,11 @@ This is a short description of the user task that is accomplished when the test 
 * It includes a verb that is synonomous with the verb used in the test name.
 * It may start with a prepositional phrase that provides information about the starting point of the task being performed.
 * If the description includes multiple statements that should be presented as separate list items in the test instructions, the `|` character is used to separate statements. 
+* Note: If a test will be performed with both reading cursor commands and application commands, be careful to avoid wording that infers a particular cursor or screen reader mode.
 
 Examples:
 * Starting at the 'Navigate forwards from here' link, navigate to the 'Print Page' button
 * With focus on the 'Red' slider, increment the value 10 steps to a value of 138.
-
-Note: If a test will be performed with both reading cursor commands and application commands, be careful to avoid wording that infers a particular cursor or screen reader mode.
 
 ### `assertions`
 
