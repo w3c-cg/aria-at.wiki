@@ -66,13 +66,13 @@ a comma-separated list of assertionId values that specify which assertions to in
 
 Example: `1,2,3` specifies that assertions 1, 2, and 3 should be included in this test.
 
-It is possible to override the priority of an assertion with the syntax:
+It is possible to override the assertion priority that is specified in `assertions.csv` with the syntax:
 
 ~~~
-new_assertion_priority_integer:assertionId
+new_assertion_priority_integer|assertionId
 ~~~
 
-For example, `1,2,2:3` specifies that assertions 1, 2, and 3 should be included in the test and that assertion 3 should have a priority of `2` (SHOULD).
+For example, `1,2,2|3` specifies that assertions 1, 2, and 3 should be included in the test and that assertion 3 should have a priority of `2` (SHOULD).
 
 Details about assertion priority syntax are provided below in the description of `assertions.csv`.
 
@@ -96,20 +96,27 @@ Assertions should be written such that:
 * Each assertion can fail or pass independently of other assertions.
 * It provides precise expectations in terms of the example test case. For example, if asserting the name of a checkbox is conveyed, and the accessible name of the checkbox is "Lettuce", then the assertion should be written as: "Name 'Lettuce' is conveyed".
 
-Assertions can have three priorities specified with the integer 1, 2, or 3:
-* `1:` MUST-have behavior
-* `2:` SHOULD-have behavior
-* `3:` MAY-have behavior
+Assertions can have three priorities specified with the integer 1, 2, or 3.
 
-To specify a priority, start the assertion string with the priority level followed by a colon character, e.g., "2: The position of the item and number of items in the menubar are conveyed". If a priority is not specified, it defaults to 1. 
+Priority ID | Priority Name
+--- | ---
+1 | MUST-have behavior
+2 | SHOULD-have behavior
+3 | MAY-have behavior
+
+To specify a priority, start the assertion string with the priority level followed by a vertical bar, AKA pipe,  character ('|'). For example, "2|The position of the item and number of items in the menubar are conveyed". If a priority is not specified, it defaults to 1. 
 
 Example assertions:
 * "The role 'menubar' is conveyed"
 * "The menubar name 'Text Formatting' is conveyed"
 * "The menu item name "Font" is conveyed"
 * "Availability of a submenu is conveyed"
-* "2: The position '1' of the item in the menu is conveyed"
-* "2: The menu contains a total of '3' items is conveyed"
+* "2|The position '1' of the item in the menu is conveyed"
+* "2|The menu contains a total of '3' items is conveyed"
+
+Note:
+* If the assertion priority 'P' is specified for testId 'T' in `tests.csv`, 'P' takes precedence over the assertion priority value specified in `assertions.csv` for all AT only when running and reporting on 'T'.
+* If assertion priority 'P' is specified in `AT_KEY-commands.csv for testId 'T' and command 'C' of AT 'A', 'P' takes precedence over assertion priority values specified in both `tests.csv` and `assertions.csv` only when running and reporting on performance of 'T' with 'C' of AT 'A'.
 
 It is possible to write assertions that are rendered with AT-specific language. This reduces how often people reading reports need to learn ARIA-AT terms that are used to describe AT features in a generic way, e.g., "reading cursor" or "application focus". It also helps avoid misunderstandings when communicating with AT developers.
 
@@ -190,7 +197,9 @@ The setting names must match the value of the `name` property of one of the obje
       "name": "JAWS",
       "key": "jaws",
       "settings": [
-        {"name": "VIRTUAL_CURSOR", "text": "virtual cursor active", "instructions": "Verify the Virtual Cursor is active by pressing Alt+Delete. If it is not, exit Forms Mode to activate the Virtual Cursor by pressing Escape."}
+        "name": "VIRTUAL_CURSOR",
+        "text": "virtual cursor active",
+        "instructions": ["Press Alt+Delete to determine which cursor is active.", "If the PC cursor is active, press Escape to activate the virtual cursor."]
       ]
     }
 ~~~
@@ -203,15 +212,15 @@ The strings that represent keys are defined as constants in [resources/keys.mjs]
 
 ### `assertionExceptions`
 
-A comma-separated list of assertion priority exceptions in the form `NEW_PRIORITY:assertionId`. An assertion can be removed from a command by setting its priority to 0.
+A comma-separated list of assertion priority exceptions in the form `NEW_PRIORITY|assertionId`. An assertion can be removed from a command by setting its priority to 0.
 
 For example, to specify that the priority of assertion `1` should be set to `2` (SHOULD) and that assertion `7` should not be evaluated for a command, the value in this column for that command would be:
 
->2:1,0:7
+>2|1,0|7
 
 This is particularly useful for testing automatic switching from reading to interaction for JAWS and NVDA. They are expected to automatically switch settings when certain navigation and interaction commands are executed and not switch settings when other commands are used. Similarly, VoiceOver does not automatically change settings while navigating, so such assertions do not apply to voiceOver commands.
 
-If assertion `7` stated that the screen reader switched mode from reading to interaction, this column would need to include the value `0:7` in the rows for tests that include that assertion with commands that would not be expected to cause the change in screen reader state.
+If assertion `7` stated that the screen reader switched mode from reading to interaction, this column would need to include the value `0|7` in the rows for tests that include that assertion with commands that would not be expected to cause the change in screen reader state.
 
 ## `references.csv`
 
