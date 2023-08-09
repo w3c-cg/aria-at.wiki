@@ -30,6 +30,12 @@ The title string should:
 * Be written with sentence capitalization, i.e., the first word is capitalized.
 * describe the user task the test is evaluating in straightforward and brief terms that enable people reading reports to understand what users of this AT can and cannot do when they encounter an element represented by the test case.
 
+Examples:
+* Navigate forwards to a slider
+* Navigate backwards to a slider
+* Request information about a slider
+* Increment a slider by one step
+
 ### `setupScript`
 
 The name (not including .js extension) of a JavaScript file in the `tests/PLAN_DIRECTORY/data/js` directory. For example, a value of "focusOnFirstLink" in this column of the `tests.csv` file for `command-button` refers to file `tests/command-button/data/js/focusOnFirstLink.js`.
@@ -60,6 +66,8 @@ Examples:
 * Starting at the 'Navigate forwards from here' link, navigate to the 'Print Page' button
 * With focus on the 'Red' slider, increment the value 10 steps to a value of 138.
 
+Note: If a test will be performed with both reading cursor commands and application commands, be careful to avoid wording that infers a particular cursor or screen reader mode.
+
 ### `assertions`
 
 a comma-separated list of assertionId values that specify which assertions to include in this test. The assertionIds are specified in `assertions.csv`.
@@ -74,7 +82,9 @@ new_assertion_priority_integer|assertionId
 
 For example, `1,2,2|3` specifies that assertions 1, 2, and 3 should be included in the test and that assertion 3 should have a priority of `2` (SHOULD).
 
-Details about assertion priority syntax are provided below in the description of `assertions.csv`.
+Generally speaking, the priority of an assertion should be the same for all tests, so overriding assertion priority in this file should be unusual. It is not common that an assertion should have a given priority in one test and a different priority in another test.
+
+More details about assertion priority syntax are provided below in the description of `assertions.csv`.
 
 ## `assertions.csv`
 
@@ -114,7 +124,8 @@ Example assertions:
 * "2|The position '1' of the item in the menu is conveyed"
 * "2|The menu contains a total of '3' items is conveyed"
 
-Note:
+Note about the precedence of assertion priority specifications:
+* Assertion priorities specified in `assertions.csv` are the default for all tests run with any covered AT using any command specified for a test.
 * If the assertion priority 'P' is specified for testId 'T' in `tests.csv`, 'P' takes precedence over the assertion priority value specified in `assertions.csv` for all AT only when running and reporting on 'T'.
 * If assertion priority 'P' is specified in `AT_KEY-commands.csv for testId 'T' and command 'C' of AT 'A', 'P' takes precedence over assertion priority values specified in both `tests.csv` and `assertions.csv` only when running and reporting on performance of 'T' with 'C' of AT 'A'.
 
@@ -130,11 +141,9 @@ Token names are specified in curly braces. For example, the above assertion coul
 The screen reader switched from reading mode to interaction mode|{at} switched from {READING_MODE} to {INTERACTION_MODE}
 ~~~
 
-The build script uses data in the `ats` array in `tests/support.json`. It looks up the AT using the AT key from the name of the `at_key-commands.csv` file. In the object for that AT, it looks for an array named `assertionTokens`.
+The token names and their screen text equivalence are defined in an array named `assertionTokens` that is defined for specific ATs in the `ats` array in the file `tests/support.json`. The build script looks up the AT using the AT key from the name of the `at_key-commands.csv` file. In the object for that AT, it looks for an array named `assertionTokens`.
 
-The `assertionTokens` array contains objects with `name` and `string` properties. The build script substitutes the token  in the assertion with the string value.
-
-The build script can render the above example assertion for JAWS and NVDA as follows:
+The `assertionTokens` array contains objects with properties `name` and `screenText`. The build script substitutes the token  in the assertion with the string in the `screenText` property. The build script can render the above example assertion for JAWS and NVDA as follows:
 
 >JAWS switched from virtual cursor active to PC cursor active
 >
@@ -148,24 +157,24 @@ To get that result, `support.json` would need to contain the following:
       "name": "JAWS",
       "key": "jaws",
       "assertionTokens": [
-        {"name": "AT", "string": "JAWS"},
-        {"name": "READING_MODE", "string": "virtual cursor active"},
-        {"name": "INTERACTION_MODE", "string": "PC cursor active"}
+        {"name": "AT", "screenText": "JAWS"},
+        {"name": "READING_MODE", "screenText": "virtual cursor active"},
+        {"name": "INTERACTION_MODE", "screenText": "PC cursor active"}
       ]
     },
     {
       "name": "NVDA",
       "key": "nvda",
       "assertionTokens": [
-        {"name": "AT", "string": "NVDA"},
-        {"name": "READING_MODE", "string": "browse mode"},
-        {"name": "INTERACTION_MODE", "string": "focus mode"}
+        {"name": "AT", "screenText": "NVDA"},
+        {"name": "READING_MODE", "screenText": "browse mode"},
+        {"name": "INTERACTION_MODE", "screenText": "focus mode"}
       ]
     }
   ]
 ~~~
 
-If the build script cannot find the necessary entries in the array, it will use the generic wording of the assertion.
+If the build script cannot find the necessary entries in `support.json` for a specific AT, it will use the fallback generic wording of the assertion.
 
 ## `AT_KEY-commands.csv` (Example: `voiceover_macos-commands.csv`)
 
@@ -198,7 +207,7 @@ The setting names must match the value of the `name` property of one of the obje
       "key": "jaws",
       "settings": [
         "name": "VIRTUAL_CURSOR",
-        "text": "virtual cursor active",
+        "screenText": "virtual cursor active",
         "instructions": ["Press Alt+Delete to determine which cursor is active.", "If the PC cursor is active, press Escape to activate the virtual cursor."]
       ]
     }
@@ -235,35 +244,22 @@ The name of the reference information. This name is used to label the informatio
 The following is a list of `refId`s that are often included:
 * `author`
 * `authorEmail`
-* `designPattern` - The value contains the link to the design pattern found in ARIA Practices, e.g., `https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/`
-* `example` - **required** - The value contains the link to original example html from aria practices, e.g., `https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox/`
-* `reference` - **required** - The value contains a link to the reference `html` file for the example the user will be using doing the test, like `reference/2020-11-23_175030/checkbox-1/checkbox-1.html`. A skeleton for this reference can be generated from the `example` using the `update-reference` script. The reference should be placed in the `reference` directory for the test in a subdirectory named with the date of creation format `YYYY-MM-DD_HHmmss`. Anything this reference needs to change in a way that might effect test results (i.e not just fixing a typo) a whole new reference subdirectory should be created and this file should be updated.
-* states, properties, roles - The key should be names of relevant roles, properties, and states for the example used in the `tests.csv`. The corresponding value should be the url with more information about this reference. 
+* `designPattern`
+* `example` (**note:** this is a required refId)
+* `reference`
+* Names of ARIA roles, states, and properties, e.g., `button` or `aria-pressed`
 
 ### value
 
 The value for the corresponding `refId`. 
 
-## `command-settings.json`
+Following are the values that should be specified for the commonly used refIds listed above.
 
-This file is in the `tests/resources` directory, and it defines the constants that specify an AT-specific setting that must be active at the time a command is executed. When the necessary constants are defined, any command can be listed multiple times in the same test. For example, in a JAWS test, you can specify to run the test once pressing "Tab with virtual cursor active" and again pressing "Tab with PC cursor active".
-
-The string values of the constants are rendered in the test runner and in test reports where the specific command is rendered. The rendering takes the form "COMMAND with COMMAND_SETTING1[ and COMMAND_SETTING2]", e.g., "Tab with virtual cursor active".
-
-Note: At the time of this writing, there aren't any use cases for multiple settings, but it is likely that some future tests may require turning on a specific screen reader feature, e.g., speaking of annotations in rich text. This would create the need to specify not only an active cursor setting but also a verbosity setting.
-
-For example, with the following constants defined in `command-settings.mjs`:
-
-~~~
-export const JAWS_PC = "PC cursor active";
-export const JAWS_VIRTUAL = "virtual cursor active";
-~~~
-
-The `jaws-commands.csv` could contain:
-
-testId | title | commandSettings | command | invalidAssertions
---- | --- | --- | --- | ---
-1 | Navigate forwards to a slider | JAWS_PC | TAB |
-1 | Navigate forwards to a slider | JAWS_VIRTUAL | TAB |
-
-In the test runner and reports, when the Tab key is specified for test 1, because the commandSetting value is specified, the Tab command will never be rendered as just "Tab". It will be rendered as either "Tab with PC cursor active" or "Tab with virtual cursor active".
+refId | Value Description | Example Value
+--- | --- | ---
+`author` | Name of the author of the test plan | `John Doe`
+* `authorEmail` | Email address for the test plan author | `john.doe@example.com`
+`designPattern` | URI of the APG design pattern related to the test plan example | `https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/`
+`example` | URI of APG page containing the specific example implementation covered by the test plan `https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox/`
+`reference` | URI of the test case html contained in the reference subdirectory of the test plan directory. Skeleton HTML for this reference can be generated from the `example` using the `update-reference` script. The reference HTML file should be placed in a subdirectory of the `reference` directory that is named with the date of creation using format `YYYY-MM-DD_HHmmss`. When anything in this reference file needs to change in a way that could effect test results (i.e not just fixing a typo), a new reference subdirectory should be created and this file should be updated. | `reference/2020-11-23_175030/checkbox-1/checkbox-1.html`
+ARIA role, state, or propertyname, e.g., `checkbox` URI of the ARIA specification for the role, state, or property | `https://www.w3.org/TR/wai-aria-1.2/#checkbox`
