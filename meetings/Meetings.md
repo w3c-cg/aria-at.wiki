@@ -19,6 +19,7 @@ AT Driver subgroup | Focused on development of a specification for an automation
 
 ## 2023 Meetings
 
+* [[August 9, 2023 Agenda]]
 * [[July 19, 2023 Agenda]]
 * [[June 29, 2023 Agenda]]
 
