@@ -35,6 +35,6 @@ Technical description of test file formats and content are on the wiki page for 
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2023/08/09-aria-at-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2023/08/10-aria-at-minutes.html)
 * [Calendar for ARIA-AT Community Group](https://www.w3.org/groups/cg/aria-at/calendar)
 * [[All Meetings|Meetings]]
