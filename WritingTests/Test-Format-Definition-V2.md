@@ -20,7 +20,15 @@ This file specifies information about the tests included in a test plan, includi
 
 ### `testId`
 
-Integer that identifies the test. Tests are number sequentially starting with 1. This id controls the order of presentation of tests in the test runner and reports.
+Integer that identifies the test.
+
+### `presentationNumber`
+
+An integer that controls the order of presentation of tests in the test runner and reports. By default, tests will be presented in ascending order using the values in this column.
+
+Note that the testId is not useful for controling presentation sequence because the testId is referenced by commands in other files. Thus, changing the testId of a test would require changing every reference to that test from other files.
+
+With the values in this column, tests can be arranged in any order. Thus,  when a new test is added, it can be placed anywhere in the sequence.
 
 ### `title`
 
@@ -60,7 +68,6 @@ This is a short description of the user task that is accomplished when the test 
 
 * It includes a verb that is synonomous with the verb used in the test name.
 * It may start with a prepositional phrase that provides information about the starting point of the task being performed.
-* If the description includes multiple statements that should be presented as separate list items in the test instructions, the `|` character is used to separate statements. 
 * Note: If a test will be performed with both reading cursor commands and application commands, be careful to avoid wording that infers a particular cursor or screen reader mode.
 
 Examples:
@@ -69,9 +76,9 @@ Examples:
 
 ### `assertions`
 
-a comma-separated list of assertionId values that specify which assertions to include in this test. The assertionIds are specified in `assertions.csv`.
+a comma-separated list of assertionId values that specify which assertions to include in this test and in what order they should be presented. The assertionIds are specified in `assertions.csv`.
 
-Example: `1,2,3` specifies that assertions 1, 2, and 3 should be included in this test.
+Example: `1,2,3` specifies that assertions 1, 2, and 3 should be included in this test, and that they should be presented in that order.
 
 It is possible to override the assertion priority that is specified in `assertions.csv` with the syntax:
 
