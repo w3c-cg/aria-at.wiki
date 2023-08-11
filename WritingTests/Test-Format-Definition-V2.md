@@ -68,9 +68,9 @@ Examples:
 
 ### `assertions`
 
-a comma-separated list of assertionId values that specify which assertions to include in this test and in what order they should be presented. The assertionIds are specified in `assertions.csv`.
+a space-separated list of assertionId values that specify which assertions to include in this test and in what order they should be presented. The assertionIds are specified in `assertions.csv`.
 
-Example: `ROLE,NAME,VALUE_128,ORIENTATION`
+Example: `ROLE NAME VALUE_128 ORIENTATION`
 
  This specifies that four assertions with `assertionId` values of `ROLE`, `NAME`, `VALUE_128`, and `ORIENTATION` should be included in this test, and that they should be presented in that order.
 
@@ -83,7 +83,7 @@ new_assertion_priority_integer:assertionId
 For example, to specify that the `ORIENTATION` assertion in the above example should be reduced to a "MAY-have behavior" for a given test, it would be written as:
 
 ```
-ROLE,NAME,VALUE_128,3:ORIENTATION
+ROLE NAME VALUE_128 3:ORIENTATION
 ```
 
 Generally speaking, the priority of an assertion should be the same for all tests, so overriding assertion priority in this file should be unusual. It is not common that an assertion should have a given priority in one test and a different priority in another test.
@@ -184,7 +184,7 @@ If the build script cannot find the necessary entries in `support.json` for a sp
 
 ### `refs`
 
-Comma separated list of the names of ARIA roles, states, or properties covered by the assertion. Typically, an assertion should cover only one ARIA attribute. Some assertions will not have a value in this column, e.g, an assertion related to screen readers automatically switching from reading mode to interaction mode.
+A space-separated list of the names of ARIA roles, states, or properties covered by the assertion. Typically, an assertion should cover only one ARIA attribute. Some assertions will not have a value in this column, e.g, an assertion related to screen readers automatically switching from reading mode to interaction mode.
 
 ## `AT_KEY-commands.csv` (Example: `voiceover_macos-commands.csv`)
 
@@ -203,13 +203,13 @@ If a screen reader provides multiple commands for executing the task represented
 
 ### `command`
 
-This column contains the command the tester executes in order to perform the interaction being tested. If the command requires a sequence of key strokes, such as two consecutive presses of an arrow key, each key in the sequence is separated by a comma.
+This column contains the command the tester executes in order to perform the interaction being tested. If the command requires a sequence of key strokes, such as two consecutive presses of an arrow key, each key in the sequence is separated by a space.
 
 The strings that represent keys are defined as constants in [resources/keys.mjs](https://github.com/w3c/aria-at/blob/master/tests/resources/keys.mjs).
 
 ### `settings`
 
-A comma-separated list of setting  names.
+A space-separated list of setting  names.
 
 A value is specified in this column if it is necessary for the tester to ensure the screen reader is in a specific state before executing the command. Note, all tests assume a screen reader is in its default state.
 
@@ -231,11 +231,11 @@ The setting names must match the value of the `name` property of one of the obje
 
 ### `assertionExceptions`
 
-A comma-separated list of assertion priority exceptions in the form `NEW_PRIORITY:assertionId`. An assertion can be removed from a command by setting its priority to 0.
+A space-separated list of assertion priority exceptions in the form `NEW_PRIORITY:assertionId`. An assertion can be removed from a command by setting its priority to 0.
 
 For example, to specify that the priority of an assertion with assertionId `ROLE` should be set to `2` and that assertion with assertionId `INTERACTION_ON` should not be evaluated for a command, the value in this column for that command would be:
 
->2:ROLE,0:INTERACTION_ON
+>2:ROLE 0:INTERACTION_ON
 
 This is particularly useful for testing automatic switching from reading to interaction for JAWS and NVDA. They are expected to automatically switch settings when certain navigation and interaction commands are executed and not switch settings when other commands are used. Similarly, VoiceOver does not automatically change settings while navigating, so such assertions do not apply to voiceOver commands.
 
