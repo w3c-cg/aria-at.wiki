@@ -10,6 +10,7 @@ The test builder extracts and translates content from the following files:
 * `tests/PLAN_DIRECTORY/data/tests.csv`
 * `tests/PLAN_DIRECTORY/data/assertions.csv`
 * One file for each covered AT with a file name format of `tests/PLAN_DIRECTORY/data/AT_KEY-commands.csv`
+* `tests/PLAN_DIRECTORY/data/scripts.csv`
 * `tests/PLAN_DIRECTORY/data/references.csv`
 * `tests/resources/keys.mjs`
 * `tests/support.json`
@@ -20,15 +21,9 @@ This file specifies information about the tests included in a test plan, includi
 
 ### `testId`
 
-Integer that identifies the test.
+String that identifies the test.
 
-### `presentationNumber`
-
-An integer that controls the order of presentation of tests in the test runner and reports. By default, tests will be presented in ascending order using the values in this column.
-
-Note that the testId is not useful for controling presentation sequence because the testId is referenced by commands in other files. Thus, changing the testId of a test would require changing every reference to that test from other files.
-
-With the values in this column, tests can be arranged in any order. Thus,  when a new test is added, it can be placed anywhere in the sequence.
+The convention for the format of the string identifier is that often used for a constant name, i.e., all caps and underscore characters "_" separating words.
 
 ### `title`
 
@@ -44,49 +39,52 @@ Examples:
 * Request information about a slider
 * Increment a slider by one step
 
+### `presentationNumber`
+
+An integer that controls the order of presentation of tests in the test runner and reports. By default, tests will be presented in ascending order using the values in this column.
+
+Note that the testId is not useful for controling presentation sequence because the testId is referenced by commands in other files. Thus, changing the testId of a test would require changing every reference to that test from other files.
+
+The values in this column allow the test author to specify any order for the tests. Thus,  when a new test is added, it can be placed anywhere in the sequence.
+
 ### `setupScript`
 
 The name (not including .js extension) of a JavaScript file in the `tests/PLAN_DIRECTORY/data/js` directory. For example, a value of "focusOnFirstLink" in this column of the `tests.csv` file for `command-button` refers to file `tests/command-button/data/js/focusOnFirstLink.js`.
 
 This is the script that will run when the "Setup" button is pressed on the page that presents the test case, e.g., the window that displays the example command button that is used to test command button pattern assertions.
 
-### `setupScriptDescription`
-
-A short description of what the setup script does. This is presented in the test plan review page.
-
-Examples:
-* "sets focus on the 'Font' menu item"
-* "sets focus on a link just before the menubar"
-
-### `refs`
-
-Space separated list of the names of ARIA roles, properties, and states covered by the assertions in this test.
-
 ### `instructions`
 
-This is a short description of the user task that is accomplished when the test is run. It is presented as one or more list items in the list of instructions provided to people who are running a test.
+This is a short sentence that describes  the user task that is being evaluated by the test. It is presented as the last item in the list of instructions for a test.
 
-* It includes a verb that is synonomous with the verb used in the test name.
+The sentence:
+* Includes a verb that is synonomous with the verb used in the test name.
 * It may start with a prepositional phrase that provides information about the starting point of the task being performed.
 * Note: If a test will be performed with both reading cursor commands and application commands, be careful to avoid wording that infers a particular cursor or screen reader mode.
 
 Examples:
-* Starting at the 'Navigate forwards from here' link, navigate to the 'Print Page' button
+* Starting at the 'Navigate forwards from here' link, navigate to the 'Print Page' button.
 * With focus on the 'Red' slider, increment the value 10 steps to a value of 138.
 
 ### `assertions`
 
 a comma-separated list of assertionId values that specify which assertions to include in this test and in what order they should be presented. The assertionIds are specified in `assertions.csv`.
 
-Example: `1,2,3` specifies that assertions 1, 2, and 3 should be included in this test, and that they should be presented in that order.
+Example: `ROLE,NAME,VALUE_128,ORIENTATION`
+
+ This specifies that four assertions with `assertionId` values of `ROLE`, `NAME`, `VALUE_128`, and `ORIENTATION` should be included in this test, and that they should be presented in that order.
 
 It is possible to override the assertion priority that is specified in `assertions.csv` with the syntax:
 
 ~~~
-new_assertion_priority_integer|assertionId
+new_assertion_priority_integer:assertionId
 ~~~
 
-For example, `1,2,2|3` specifies that assertions 1, 2, and 3 should be included in the test and that assertion 3 should have a priority of `2` (SHOULD).
+For example, to specify that the `ORIENTATION` assertion in the above example should be reduced to a "MAY-have behavior" for a given test, it would be written as:
+
+```
+ROLE,NAME,VALUE_128,3:ORIENTATION
+```
 
 Generally speaking, the priority of an assertion should be the same for all tests, so overriding assertion priority in this file should be unusual. It is not common that an assertion should have a given priority in one test and a different priority in another test.
 
@@ -94,11 +92,13 @@ More details about assertion priority syntax are provided below in the descripti
 
 ## `assertions.csv`
 
-This file provides wording and priority for the assertions included in the test plan. It is located in the directory `tests/PLAN_DIRECTORY/data`, and the columns contain the following information.
+This file provides wording, priority, and ARIA spec reference information  for the assertions included in the test plan. It is located in the directory `tests/PLAN_DIRECTORY/data`, and the columns contain the following information.
 
 ### `assertionId`
 
-Integer that identifies the assertion.
+String that identifies the assertion.
+
+The convention for the format of the string identifier is that often used for a constant name, i.e., all caps and underscore characters "_" separating words.
 
 ### `assertion`
 
@@ -120,15 +120,15 @@ Priority ID | Priority Name
 2 | SHOULD-have behavior
 3 | MAY-have behavior
 
-To specify a priority, start the assertion string with the priority level followed by a vertical bar, AKA pipe,  character ('|'). For example, "2|The position of the item and number of items in the menubar are conveyed". If a priority is not specified, it defaults to 1. 
+To specify a priority, start the assertion string with the priority level followed by a colon character. For example, "2:The position of the item and number of items in the menubar are conveyed". If a priority is not specified, it defaults to 1. 
 
 Example assertions:
 * "The role 'menubar' is conveyed"
 * "The menubar name 'Text Formatting' is conveyed"
 * "The menu item name "Font" is conveyed"
 * "Availability of a submenu is conveyed"
-* "2|The position '1' of the item in the menu is conveyed"
-* "2|The menu contains a total of '3' items is conveyed"
+* "2:The position '1' of the item in the menu is conveyed"
+* "2:The menu contains a total of '3' items is conveyed"
 
 Note about the precedence of assertion priority specifications:
 * Assertion priorities specified in `assertions.csv` are the default for all tests run with any covered AT using any command specified for a test.
@@ -182,6 +182,10 @@ To get that result, `support.json` would need to contain the following:
 
 If the build script cannot find the necessary entries in `support.json` for a specific AT, it will use the fallback generic wording of the assertion.
 
+### `refs`
+
+Comma separated list of the names of ARIA roles, states, or properties covered by the assertion. Typically, an assertion should cover only one ARIA attribute. Some assertions will not have a value in this column, e.g, an assertion related to screen readers automatically switching from reading mode to interaction mode.
+
 ## `AT_KEY-commands.csv` (Example: `voiceover_macos-commands.csv`)
 
 These files specify what commands are to be performed for each test in the test plan. There is one file of commands for each AT covered by a plan. The name of the file starts with the key string defined for the AT in `tests/support.json`. For example, a test plan that covers JAWS, NVDA, and VoiceOver for macOS contains the following files in its data directory:
@@ -193,9 +197,15 @@ These files are located in the directory `tests/PLAN_DIRECTORY/data`, and the co
 
 #### `testId`
 
-An integer that refers to a value in the `testId` column in the `tests.csv` file.
+A string that matches a value in the `testId` column in the `tests.csv` file. The testId indicates a test in which the command on this line of the file will be used.
 
 If a screen reader provides multiple commands for executing the task represented by a test, this file will have multiple rows with the same testId value -- one for each command.
+
+### `command`
+
+This column contains the command the tester executes in order to perform the interaction being tested. If the command requires a sequence of key strokes, such as two consecutive presses of an arrow key, each key in the sequence is separated by a comma.
+
+The strings that represent keys are defined as constants in [resources/keys.mjs](https://github.com/w3c/aria-at/blob/master/tests/resources/keys.mjs).
 
 ### `settings`
 
@@ -219,27 +229,45 @@ The setting names must match the value of the `name` property of one of the obje
     }
 ~~~
 
-### `command`
-
-This column contains the command the tester executes in order to perform the interaction being tested. If the command requires a sequence of key strokes, such as two consecutive presses of an arrow key, each key in the sequence is separated by a comma.
-
-The strings that represent keys are defined as constants in [resources/keys.mjs](https://github.com/w3c/aria-at/blob/master/tests/resources/keys.mjs).
-
 ### `assertionExceptions`
 
-A comma-separated list of assertion priority exceptions in the form `NEW_PRIORITY|assertionId`. An assertion can be removed from a command by setting its priority to 0.
+A comma-separated list of assertion priority exceptions in the form `NEW_PRIORITY:assertionId`. An assertion can be removed from a command by setting its priority to 0.
 
-For example, to specify that the priority of assertion `1` should be set to `2` (SHOULD) and that assertion `7` should not be evaluated for a command, the value in this column for that command would be:
+For example, to specify that the priority of an assertion with assertionId `ROLE` should be set to `2` and that assertion with assertionId `INTERACTION_ON` should not be evaluated for a command, the value in this column for that command would be:
 
->2|1,0|7
+>2:ROLE,0:INTERACTION_ON
 
 This is particularly useful for testing automatic switching from reading to interaction for JAWS and NVDA. They are expected to automatically switch settings when certain navigation and interaction commands are executed and not switch settings when other commands are used. Similarly, VoiceOver does not automatically change settings while navigating, so such assertions do not apply to voiceOver commands.
 
-If assertion `7` stated that the screen reader switched mode from reading to interaction, this column would need to include the value `0|7` in the rows for tests that include that assertion with commands that would not be expected to cause the change in screen reader state.
+If assertion `INTERACTION_ON` stated that the screen reader switched mode from reading to interaction, this column would need to include the value `0:INTERACTION_ON` in the rows for tests that include that assertion with commands that would not be expected to cause the change in screen reader state.
+
+## `scripts.csv`
+
+This file provides descriptions for the setup pscripts specified in the `setupScript` column in the `tests.csv` file.
+
+This file is located in the directory `tests/PLAN_DIRECTORY/data`, and the columns contain the following information.
+
+### `setupScript`
+
+The name (not including .js extension) of a JavaScript file in the `tests/PLAN_DIRECTORY/data/js` directory. For example, a value of "focusOnFirstLink" in this column of the `tests.csv` file for `command-button` refers to file `tests/command-button/data/js/focusOnFirstLink.js`.
+
+This is the script that will run when the "Setup" button is pressed on the page that presents the test case, e.g., the window that displays the example command button that is used to test command button pattern assertions.
+
+### `setupScriptDescription`
+
+A short description of what the setup script does. This is presented in the test plan review page.
+
+Because this description will be embedded inside of a sentence, it should not start with a capital letter, and it should not have punctuation at the end.
+
+Examples:
+* "sets focus on the 'Font' menu item"
+* "sets focus on a link just before the menubar"
 
 ## `references.csv`
 
-This file provides values for the references specified in the `refs` column in the `tests.csv` file. The `refs` column contains names of ARIA roles, states, and properties covered by a test.
+This file provides values for various elements of reference information used when building the test. It contains two kinds of information:
+* Metadata about the test plan, e.g., author, test case URI, etc.
+* URIs for specifications of ARIA attributes specified in the `refs` column in the `assertions.csv` file.
 
 This file is located in the directory `tests/PLAN_DIRECTORY/data`, and the columns contain the following information.
 
