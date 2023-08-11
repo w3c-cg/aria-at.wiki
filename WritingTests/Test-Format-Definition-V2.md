@@ -133,7 +133,7 @@ Example assertions:
 Note about the precedence of assertion priority specifications:
 * Assertion priorities specified in `assertions.csv` are the default for all tests run with any covered AT using any command specified for a test.
 * If the assertion priority 'P' is specified for testId 'T' in `tests.csv`, 'P' takes precedence over the assertion priority value specified in `assertions.csv` for all AT only when running and reporting on 'T'.
-* If assertion priority 'P' is specified in `AT_KEY-commands.csv for testId 'T' and command 'C' of AT 'A', 'P' takes precedence over assertion priority values specified in both `tests.csv` and `assertions.csv` only when running and reporting on performance of 'T' with 'C' of AT 'A'.
+* If assertion priority 'P' is specified in `AT_KEY-commands.csv` for testId 'T' and command 'C' of AT 'A', 'P' takes precedence over assertion priority values specified in both `tests.csv` and `assertions.csv` only when running and reporting on performance of 'T' with 'C' of AT 'A'.
 
 It is possible to write assertions that are rendered with AT-specific language. This reduces how often people reading reports need to learn ARIA-AT terms that are used to describe AT features in a generic way, e.g., "reading cursor" or "application focus". It also helps avoid misunderstandings when communicating with AT developers.
 
@@ -189,7 +189,7 @@ Comma separated list of the names of ARIA roles, states, or properties covered b
 ## `AT_KEY-commands.csv` (Example: `voiceover_macos-commands.csv`)
 
 These files specify what commands are to be performed for each test in the test plan. There is one file of commands for each AT covered by a plan. The name of the file starts with the key string defined for the AT in `tests/support.json`. For example, a test plan that covers JAWS, NVDA, and VoiceOver for macOS contains the following files in its data directory:
-* `jaws-commands.csv
+* `jaws-commands.csv`
 * `nvda-commands.csv`
 * `voiceover_macos-commands.csv`.
 
