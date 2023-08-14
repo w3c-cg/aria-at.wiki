@@ -100,17 +100,9 @@ String that identifies the assertion.
 
 The convention for the format of the string identifier is that often used for a constant name, i.e., all caps and underscore characters "_" separating words.
 
-### `assertion`
+### `priority`
 
-This column specifies the assertion priority and wording.
-
-Each assertion is a human-readable string that describes a single expected behavior of the assistive technology. The complete set of assertions included in a given test answers the question: "What information should be communicated to users by the assistive technology as a result of this interaction?"
-
-**NOTE:** The assertion may be written with tokens that are replaced with AT-specific values during the test build process. The method of token definition and substitution is described below.
-
-Assertions should be written such that:
-* Each assertion can fail or pass independently of other assertions.
-* It provides precise expectations in terms of the example test case. For example, if asserting the name of a checkbox is conveyed, and the accessible name of the checkbox is "Lettuce", then the assertion should be written as: "Name 'Lettuce' is conveyed".
+An integer that specifies the priority of an assertion.
 
 Assertions can have three priorities specified with the integer 1, 2, or 3.
 
@@ -120,31 +112,41 @@ Priority ID | Priority Name
 2 | SHOULD-have behavior
 3 | MAY-have behavior
 
-To specify a priority, start the assertion string with the priority level followed by a colon character. For example, "2:The position of the item and number of items in the menubar are conveyed". If a priority is not specified, it defaults to 1. 
-
-Example assertions:
-* "The role 'menubar' is conveyed"
-* "The menubar name 'Text Formatting' is conveyed"
-* "The menu item name "Font" is conveyed"
-* "Availability of a submenu is conveyed"
-* "2:The position '1' of the item in the menu is conveyed"
-* "2:The menu contains a total of '3' items is conveyed"
-
 Note about the precedence of assertion priority specifications:
 * Assertion priorities specified in `assertions.csv` are the default for all tests run with any covered AT using any command specified for a test.
 * If the assertion priority 'P' is specified for testId 'T' in `tests.csv`, 'P' takes precedence over the assertion priority value specified in `assertions.csv` for all AT only when running and reporting on 'T'.
 * If assertion priority 'P' is specified in `AT_KEY-commands.csv` for testId 'T' and command 'C' of AT 'A', 'P' takes precedence over assertion priority values specified in both `tests.csv` and `assertions.csv` only when running and reporting on performance of 'T' with 'C' of AT 'A'.
 
+### `assertionStatement`
+
+Each assertion is a human-readable string that describes a single expected behavior of the assistive technology. The complete set of assertions included in a given test answers the question: "What information should be communicated to users by the assistive technology as a result of this interaction?"
+
+**NOTE:** The assertion may be written with tokens that are replaced with AT-specific values during the test build process. The method of token definition and substitution is described below.
+
+Assertions should be written such that:
+* Each assertion can fail or pass independently of other assertions.
+* Most are written in the form "attribute-name attribute-value is conveyed". Some may be written in form "AT verb  action".
+* The first word is capitalized, the value is enclosed in single-quote characters, and there is no punctuation at the end.
+* It provides precise expectations in terms of the example test case. For example, if asserting the name of a checkbox is conveyed, and the accessible name of the checkbox is "Lettuce", then the assertion should be written as: "Name 'Lettuce' is conveyed".
+
+Example assertions:
+* "Role 'menubar' is conveyed"
+* Mmenubar name 'Text Formatting' is conveyed"
+* "Menu item name "Font" is conveyed"
+* "Availability of a submenu is conveyed"
+* "Position '1' of the item in the menu is conveyed"
+* "Menu contains a total of '3' items is conveyed"
+
 It is possible to write assertions that are rendered with AT-specific language. This reduces how often people reading reports need to learn ARIA-AT terms that are used to describe AT features in a generic way, e.g., "reading cursor" or "application focus". It also helps avoid misunderstandings when communicating with AT developers.
 
-For example, to test for mode switching in Windows screen readers, a generic assertion might be: "The screen reader switched from reading mode to interaction mode". Reports would be more clear if a report about JAWS listed the assertion as "JAWS changed from virtual cursor active to PC cursor active, and a report about NVDA listed the assertion as "NVDA switched from browse mode to focus mode.
+For example, to test for mode switching in Windows screen readers, a generic assertion might be: "AT switched from reading mode to interaction mode". Reports would be more clear if a report about JAWS listed the assertion as "JAWS changed from virtual cursor active to PC cursor active, and a report about NVDA listed the assertion as "NVDA switched from browse mode to focus mode.
 
 This can be done by writing the assertion using tokens that enable the build script to pull AT-specific values from `tests/support.json`. The format of the assertion is "generic-assertion-wording|tokenized-assertion-wording". The generic wording allows for a fall-back presentation of the assertion in the event that an AT doesn't have the necessary values specified in `tests/support.json`.
 
 Token names are specified in curly braces. For example, the above assertion could be written as:
 
 ~~~
-The screen reader switched from reading mode to interaction mode|{at} switched from {READING_MODE} to {INTERACTION_MODE}
+AT switched from reading mode to interaction mode|{at} switched from {READING_MODE} to {INTERACTION_MODE}
 ~~~
 
 The token names and their screen text equivalence are defined in an array named `assertionTokens` that is defined for specific ATs in the `ats` array in the file `tests/support.json`. The build script looks up the AT using the AT key from the name of the `at_key-commands.csv` file. In the object for that AT, it looks for an array named `assertionTokens`.
@@ -182,7 +184,35 @@ To get that result, `support.json` would need to contain the following:
 
 If the build script cannot find the necessary entries in `support.json` for a specific AT, it will use the fallback generic wording of the assertion.
 
-### `refs`
+### `assertionPhrase`
+
+This column specifies a shorter phrase form of the assertion wording to be used in reports.
+
+The format is "convey attribute-name attribute-value". Some examples are:
+
+assertionStatement|assertionPhrase
+--- | ---
+Role 'slider' is conveyed|Convey role 'slider'
+Name 'Red' is conveyed|Convey name 'Red'
+Value '128' is conveyed|Convey value '128'
+Orientation 'horizontal' is conveyed|Convey orientation 'horizontal'
+Minimum value '0' is conveyed|Convey minimum value '0'
+Maximum value '255' is conveyed|Convey maximum value '255'
+AT switched from reading mode to interaction mode|{AT} switched from {READING_MODE} to {INTERACTION_MODE}|Switch from reading mode to interaction mode|Switch from {READING_MODE} to {INTERACTION_MODE}
+
+The assertion phrases:
+*  start with a lower case letter.
+* Don't contain ending punctuation.
+
+They should fit into a sentence of form:
+
+>AT-name MUST assertionPhrase
+
+For example:
+
+>JAWS MUST convey role 'slider'
+
+### `refIds`
 
 A space-separated list of the names of ARIA roles, states, or properties covered by the assertion. Typically, an assertion should cover only one ARIA attribute. Some assertions will not have a value in this column, e.g, an assertion related to screen readers automatically switching from reading mode to interaction mode.
 
@@ -241,6 +271,12 @@ This is particularly useful for testing automatic switching from reading to inte
 
 If assertion `INTERACTION_ON` stated that the screen reader switched mode from reading to interaction, this column would need to include the value `0:INTERACTION_ON` in the rows for tests that include that assertion with commands that would not be expected to cause the change in screen reader state.
 
+### `presentationNumber`
+
+An integer specifying the presentation order of commands for a test. For example:
+* This controls the order in which commands are presented in the test plan and reports where under each test, there is a heading for each command within that test.
+* This controls the order of commands in the test runner when manually running a test.
+
 ## `scripts.csv`
 
 This file provides descriptions for the setup pscripts specified in the `setupScript` column in the `tests.csv` file.
@@ -267,21 +303,22 @@ Examples:
 
 This file provides values for various elements of reference information used when building the test. It contains two kinds of information:
 * Metadata about the test plan, e.g., author, test case URI, etc.
-* URIs for specifications of ARIA attributes specified in the `refs` column in the `assertions.csv` file.
+* URIs for specifications of ARIA attributes specified in the `refIds` column in the `assertions.csv` file.
 
 This file is located in the directory `tests/PLAN_DIRECTORY/data`, and the columns contain the following information.
 
 ### refId
 
-The name of the reference information. This name is used to label the information when it is presented in a test plan.
+A string identifying the type of reference information.
 
 The following is a list of `refId`s that are often included:
 * `author`
 * `authorEmail`
-* `designPattern`
-* `example` (**note:** this is a required refId)
 * `reference` (**note:** this is a required refId)
-* Names of ARIA roles, states, and properties, e.g., `button` or `aria-pressed`
+* `example` (**note:** this is a required refId): Refers to the example test case, typically an APG example page.
+* `designPattern`: Refers to an APG design pattern if relevant.
+* `developmentDocumentation`: used for the GitHub issue that documents development of a test plan.
+* Names of ARIA roles, states, and properties: Each `refId` in `assertions.csv` must have a corresponding row in this file. Examples: `button` or `aria-pressed`
 
 ### value
 
@@ -293,7 +330,11 @@ refId | Value Description | Example Value
 --- | --- | ---
 `author` | Name of the author of the test plan | `John Doe`
 `authorEmail` | Email address for the test plan author | `john.doe@example.com`
-`designPattern` | URI of the APG design pattern related to the test plan example | `https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/`
-`example` | URI of APG page containing the specific example implementation covered by the test plan | `https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox/`
 `reference` | URI of the test case html contained in the reference subdirectory of the test plan directory. Skeleton HTML for this reference can be generated from the `example` using the `update-reference` script. The reference HTML file should be placed in a subdirectory of the `reference` directory that is named with the date of creation using format `YYYY-MM-DD_HHmmss`. When anything in this reference file needs to change in a way that could effect test results (i.e not just fixing a typo), a new reference subdirectory should be created and this file should be updated. | `reference/2020-11-23_175030/checkbox-1/checkbox-1.html`
-ARIA role, state, or propertyname, e.g., `checkbox` | URI of the ARIA specification for the role, state, or property | `https://www.w3.org/TR/wai-aria-1.2/#checkbox`
+`example` | URI of APG page containing the specific example implementation covered by the test plan | `https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox/`
+`designPattern` | URI of the APG design pattern related to the test plan example | `https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/`
+ARIA role, state, or propertyname, e.g., `checkbox` | Unversioned URI of the ARIA specification for the role, state, or property | `https://www.w3.org/TR/wai-aria/#checkbox`
+
+### `linkText`
+
+Specify when there is a URI in the value column. This is used when making a link from the URI in the value column.
