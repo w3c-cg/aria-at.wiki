@@ -331,10 +331,10 @@ refId | Value Description | Example Value
 `author` | Name of the author of the test plan | `John Doe`
 `authorEmail` | Email address for the test plan author | `john.doe@example.com`
 `reference` | URI of the test case html contained in the reference subdirectory of the test plan directory. Skeleton HTML for this reference can be generated from the `example` using the `update-reference` script. The reference HTML file should be placed in a subdirectory of the `reference` directory that is named with the date of creation using format `YYYY-MM-DD_HHmmss`. When anything in this reference file needs to change in a way that could effect test results (i.e not just fixing a typo), a new reference subdirectory should be created and this file should be updated. | `reference/2020-11-23_175030/checkbox-1/checkbox-1.html`
-`example` | URI of APG page containing the specific example implementation covered by the test plan | `https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox/`
-`designPattern` | URI of the APG design pattern related to the test plan example | `https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/`
+`example` | URI of APG page containing the specific example implementation covered by the test plan | https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox/
+`designPattern` | URI of the APG design pattern related to the test plan example | https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/
 `developmentDocumentation` | URI of GitHub issue that documents development of the test plan | https://github.com/w3c/aria-at/issues/156
-ARIA role, state, or propertyname, e.g., `checkbox` | Unversioned URI of the ARIA specification for the role, state, or property | `https://www.w3.org/TR/wai-aria/#checkbox`
+ARIA role, state, or propertyname, e.g., `checkbox` | Unversioned URI of the ARIA specification for the role, state, or property | https://www.w3.org/TR/wai-aria/#checkbox
 
 ### `linkText`
 
