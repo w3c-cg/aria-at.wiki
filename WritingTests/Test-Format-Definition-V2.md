@@ -198,7 +198,7 @@ Value '128' is conveyed|Convey value '128'
 Orientation 'horizontal' is conveyed|Convey orientation 'horizontal'
 Minimum value '0' is conveyed|Convey minimum value '0'
 Maximum value '255' is conveyed|Convey maximum value '255'
-AT switched from reading mode to interaction mode|{AT} switched from {READING_MODE} to {INTERACTION_MODE}|Switch from reading mode to interaction mode|Switch from {READING_MODE} to {INTERACTION_MODE}
+AT switched from reading mode to interaction mode\|{AT} switched from {READING_MODE} to {INTERACTION_MODE}|Switch from reading mode to interaction mode\|Switch from {READING_MODE} to {INTERACTION_MODE}
 
 The assertion phrases:
 *  start with a lower case letter.
