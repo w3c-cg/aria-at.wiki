@@ -13,6 +13,10 @@
 
 Discuss whether to pause testing as we update test format.
 
+### Test plan prioritization
+
+Discuss collection of APG visits data.
+
 ### Review mockup of new test format
 
 We have defined a new test writing format ([Test Format V2](https://github.com/w3c/aria-at/wiki/Test-Format-Definition-V2)) that changes how tests are written, what they can include, and how they are presented. We will re-write and re-run all test plans in this new format.
