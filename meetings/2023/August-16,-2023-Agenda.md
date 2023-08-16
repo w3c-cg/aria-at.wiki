@@ -6,7 +6,7 @@
 * Next CG Meeting: August 24
 * Next automation meeting: August 28
 
-### Check in on current review work
+### Check in on current testing work
 
 * Action menu button
 * disclosure navigation menu
