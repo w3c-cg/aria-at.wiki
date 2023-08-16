@@ -192,13 +192,13 @@ The format is "convey attribute-name attribute-value". Some examples are:
 
 assertionStatement|assertionPhrase
 --- | ---
-Role 'slider' is conveyed|Convey role 'slider'
-Name 'Red' is conveyed|Convey name 'Red'
-Value '128' is conveyed|Convey value '128'
-Orientation 'horizontal' is conveyed|Convey orientation 'horizontal'
-Minimum value '0' is conveyed|Convey minimum value '0'
-Maximum value '255' is conveyed|Convey maximum value '255'
-AT switched from reading mode to interaction mode\|{AT} switched from {READING_MODE} to {INTERACTION_MODE}|Switch from reading mode to interaction mode\|Switch from {READING_MODE} to {INTERACTION_MODE}
+Role 'slider' is conveyed|convey role 'slider'
+Name 'Red' is conveyed|convey name 'Red'
+Value '128' is conveyed|convey value '128'
+Orientation 'horizontal' is conveyed|convey orientation 'horizontal'
+Minimum value '0' is conveyed|convey minimum value '0'
+Maximum value '255' is conveyed|convey maximum value '255'
+AT switched from reading mode to interaction mode\|{AT} switched from {READING_MODE} to {INTERACTION_MODE}|switch from reading mode to interaction mode\|switch from {READING_MODE} to {INTERACTION_MODE}
 
 The assertion phrases:
 *  start with a lower case letter.
