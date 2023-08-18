@@ -339,3 +339,10 @@ ARIA role, state, or propertyname, e.g., `checkbox` | Unversioned URI of the ARI
 ### `linkText`
 
 Specify when there is a URI in the value column. This is used when making a link from the URI in the value column.
+
+## Validation
+
+1. Allow assertionId, testId, and refId to include `[A-Za-z0-9_-]` 
+1. The `assertionId` column of `assertions.csv` provides the list of valid values; they must be unique. All assertionId values in other files must exist in this column.
+1. The `testId` column of `tests.csv` provides the list of valid values; they must be unique. All testId values in other files must exist in this column.
+1. The `refId` column of `references.csv` provides the list of valid values; they must be unique. All refId values in other files must exist in this column.
