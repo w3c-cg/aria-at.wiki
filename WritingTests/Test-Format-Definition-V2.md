@@ -342,7 +342,19 @@ Specify when there is a URI in the value column. This is used when making a link
 
 ## Validation
 
-1. Allow assertionId, testId, and refId to include `[A-Za-z0-9_-]` 
+1. The following files must exist: `tests.csv`, `assertions.csv`, `scripts.csv`, and at least one `*-commands.csv`
+1. The portion of the file name before the `-` in any `*-commands.csv` file must be a valid `key` value in the `ats` array in `support.json`.
+1. Allow `assertionId`, and `testId` values to include characters that are in the set `[A-Za-z0-9_]`.
+1. Allow `refId` values to include characters in the set `[A-Za-z0-9_-]`.
 1. The `assertionId` column of `assertions.csv` provides the list of valid values; they must be unique. All assertionId values in other files must exist in this column.
 1. The `testId` column of `tests.csv` provides the list of valid values; they must be unique. All testId values in other files must exist in this column.
 1. The `refId` column of `references.csv` provides the list of valid values; they must be unique. All refId values in other files must exist in this column.
+1. Values in the `setupScript` column in `scripts.csv` must be unique and each must be equivalent to the name of a `.js` file in the `./js` directory.
+1. Values in the `title` column in `tests.csv` must be unique after converting to lowercase and removing white space.
+1. Values in the `presentationNumber` column in `tests.csv` must be unique integers.
+1. The `setupScript` values in `tests.csv` must be present in the `setupScript` column of `scripts.csv`.
+1. `assertionId` values with priority prefixes in the list of assertions  in the `assertions` column in `tests.csv` must match the pattern `[0-4]:\w+`.
+1. The list of assertions in a given cell of the `assertions` column in `tests.csv` must be unique. Comparison must be made after stripping away any priority prefixes, e.g., `1:role 2:role` is an error.
+1. Values in the `priority` column of assertions.csv` must be in the set `[0-3]`.
+1. Values in the `assertionStatement` and `assertionPhrase`columns of assertions.csv` must be unique after converting to lowercase and removing white space.
+
