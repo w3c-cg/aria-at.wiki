@@ -27,6 +27,7 @@ Specifications for the content of each file are in the following sections.
 
 This file specifies information about the tests included in a test plan, including their names, the order in which they are presented, and the assertions covered by each test.
 
+Note that:
 * It is located in the directory `tests/PLAN_DIRECTORY/data`.
 * The first row is assumed to contain column titles and will be ignored.
 * Otherwise, the order of rows in the file is inconsequential.
@@ -107,6 +108,7 @@ More details about assertion priority syntax are provided below in the descripti
 
 This file provides wording, priority, and ARIA spec reference information  for the assertions included in the test plan.
 
+Note that:
 * It is located in the directory `tests/PLAN_DIRECTORY/data`.
 * The first row is assumed to contain column titles and will be ignored.
 * Otherwise, the order of rows in the file is inconsequential.
@@ -336,6 +338,7 @@ An integer specifying the presentation order of commands for a test. For example
 
 This file provides descriptions for the setup pscripts specified in the `setupScript` column in the `tests.csv` file.
 
+Note that:
 * It is located in the directory `tests/PLAN_DIRECTORY/data`.
 * The first row is assumed to contain column titles and will be ignored.
 * Otherwise, the order of rows in the file is inconsequential.
@@ -364,6 +367,7 @@ This file provides values for various elements of reference information used whe
 * Metadata about the test plan, e.g., author, test case URI, etc.
 * URIs for specifications of ARIA attributes specified in the `refIds` column in the `assertions.csv` file.
 
+Note that:
 * It is located in the directory `tests/PLAN_DIRECTORY/data`.
 * The first row is assumed to contain column titles and will be ignored.
 * Otherwise, the order of rows in the file is inconsequential.
