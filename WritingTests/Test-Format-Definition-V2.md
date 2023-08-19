@@ -172,19 +172,25 @@ Example assertions:
 
 It is possible to write assertions that are rendered with AT-specific language. This reduces how often people reading reports need to learn ARIA-AT terms that are used to describe AT features in a generic way, e.g., "reading cursor" or "application focus". It also helps avoid misunderstandings when communicating with AT developers.
 
-For example, to test for mode switching in Windows screen readers, a generic assertion might be: "AT switched from reading mode to interaction mode". Reports would be more clear if a report about JAWS listed the assertion as "JAWS changed from virtual cursor active to PC cursor active, and a report about NVDA listed the assertion as "NVDA switched from browse mode to focus mode.
+For example, to test for mode switching in Windows screen readers, a generic assertion might be: "The screen reader switched from reading mode to interaction mode". Reports would be more clear if a report about JAWS listed the assertion as "JAWS changed from virtual cursor active to PC cursor active, and a report about NVDA listed the assertion as "NVDA switched from browse mode to focus mode.
 
-This can be done by writing the assertion using tokens that enable the build script to pull AT-specific values from `tests/support.json`. The format of the assertion is "generic-assertion-wording|tokenized-assertion-wording". The generic wording allows for a fall-back presentation of the assertion in the event that an AT doesn't have the necessary values specified in `tests/support.json`.
+This can be done by writing the assertion using tokens that enable the build script to pull AT-specific values from `tests/support.json`. The format of the assertion is:
+
+`generic-assertion-wording|tokenized-assertion-wording`
+
+The generic wording allows for a fall-back presentation of the assertion in the event that an AT doesn't have the necessary values specified in `tests/support.json`.
 
 Token names are specified in curly braces. For example, the above assertion could be written as:
 
 ~~~
-AT switched from reading mode to interaction mode|{at} switched from {READING_MODE} to {INTERACTION_MODE}
+The screen reader switched from reading mode to interaction mode|{screenReader} switched from {readingMode} to {interactionMode}
 ~~~
 
-The token names and their screen text equivalence are defined in an array named `assertionTokens` that is defined for specific ATs in the `ats` array in the file `tests/support.json`. The build script looks up the AT using the AT key from the name of the `at_key-commands.csv` file. In the object for that AT, it looks for an array named `assertionTokens`.
+The token names and their replacement values are defined in an object named `assertionTokens` that is defined within each of the relevant objects in the `ats` array in the file `tests/support.json`.
 
-The `assertionTokens` array contains objects with properties `name` and `screenText`. The build script substitutes the token  in the assertion with the string in the `screenText` property. The build script can render the above example assertion for JAWS and NVDA as follows:
+When the build script is creating the table of assertions for a given AT and command, it locates the relevant `ats` array entry using the AT key from the name of the `at_key-commands.csv` file. Each token name, e.g. `readingMode`,  is a property name in the `assertionTokens` object within the `ats` array entry. The build script substitutes the token  and its surrounding braces with the value of that property.
+
+The build script would then render the above example assertion for any JAWS or NVDA command to which it applies as follows:
 
 >JAWS switched from virtual cursor active to PC cursor active
 >
@@ -194,25 +200,25 @@ To get that result, `support.json` would need to contain the following:
 
 ~~~
 "ats": [
-    {
-      "name": "JAWS",
-      "key": "jaws",
-      "assertionTokens": [
-        {"name": "AT", "screenText": "JAWS"},
-        {"name": "READING_MODE", "screenText": "virtual cursor active"},
-        {"name": "INTERACTION_MODE", "screenText": "PC cursor active"}
-      ]
-    },
-    {
-      "name": "NVDA",
-      "key": "nvda",
-      "assertionTokens": [
-        {"name": "AT", "screenText": "NVDA"},
-        {"name": "READING_MODE", "screenText": "browse mode"},
-        {"name": "INTERACTION_MODE", "screenText": "focus mode"}
-      ]
+  {
+    "name": "JAWS",
+    "key": "jaws",
+    "assertionTokens": {
+      "screenReader": "JAWS",
+      "readingMode": "virtual cursor active",
+      "interactionMode": "PC cursor active"
     }
-  ]
+  },
+  {
+    "name": "NVDA",
+    "key": "nvda",
+    "assertionTokens": {
+      "AT": "NVDA",
+      "readingMode": "browse mode",
+      "interactionMode": "focus mode"
+    }
+  }
+]
 ~~~
 
 If the build script cannot find the necessary entries in `support.json` for a specific AT, it will use the fallback generic wording of the assertion.
