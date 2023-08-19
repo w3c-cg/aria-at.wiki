@@ -442,12 +442,12 @@ modifier alias | A property name in the `modifierAliases` object in `commands.js
 To translate a value into HTML content:
 <ol>
   <li>For each command:
-    <ol style="list-style-type: upper-alpha">
-      <li>Replace any tokens that are key or modifier aliases with their values from `keyAliases` and `modifierAliases`.</li>
-      <li>Replace each modifier and key token with `"<kbd>" + tokenValue + "</kbd>"` where `tokenValue` is the value of the property for each token.</li>
+    <ol style="list-style-type: upper-latin">
+      <li>Replace any tokens that are key or modifier aliases with their values from <code>keyAliases</code> and <code>modifierAliases</code>.</li>
+      <li>Replace each modifier and key token with <code>"<kbd>" + tokenValue + "</kbd>"</code> where `tokenValue` is the value of the property for each token.</li>
     </ol>
   </li>
-  <li>Replace the space separating each command in a command sequence with the string `" then "`.</li>
+  <li>Replace the space separating each command in a command sequence with the string <code>" then "</code>.</li>
 </ol>
 
 For example, given the value `vo+shift+down down`, the above steps are as follows.
