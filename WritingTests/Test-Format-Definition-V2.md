@@ -213,7 +213,7 @@ To get that result, `support.json` would need to contain the following:
     "name": "NVDA",
     "key": "nvda",
     "assertionTokens": {
-      "AT": "NVDA",
+      "screenReader": "NVDA",
       "readingMode": "browse mode",
       "interactionMode": "focus mode"
     }
@@ -239,7 +239,7 @@ Value '128' is conveyed|convey value '128'
 Orientation 'horizontal' is conveyed|convey 'horizontal' orientation
 Minimum value '0' is conveyed|convey minimum value '0'
 Maximum value '255' is conveyed|convey maximum value '255'
-Screen reader switched from reading mode to interaction mode\|{screenReader} switch from {readingMode} to {interactionMode}|switch from reading mode to interaction mode\|switch from {readingMode} to {interactionMode}
+Screen reader switched from reading mode to interaction mode\|{screenReader} switched from {readingMode} to {interactionMode}|switch from reading mode to interaction mode\|switch from {readingMode} to {interactionMode}
 
 The assertion phrases:
 *  start with a lower case letter.
