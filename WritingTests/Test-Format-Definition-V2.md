@@ -36,7 +36,7 @@ Specifications for the information contained in each column are defined in the f
 
 ### `testId`
 
-Lowercase string that identifies the test.
+Camel case string that identifies the test.
 
 Allowed characters are `a-z`, `0-9`, and dash ("-").
 
