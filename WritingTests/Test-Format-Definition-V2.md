@@ -1,29 +1,43 @@
-# Proposal for New Test Format Definition
+# ARIA-AT Test Format V2: Definition and Processing
 
-**NOTE:** This page currently describes a proposal to be utilized in the resolution of [ARIA-AT issue 974](https://github.com/w3c/aria-at/issues/974). Once finalized, it will replace the current [[Test Format Definition]].
+## Usage notes
+
+**NOTE:**
+* This page provides specifications useful for both test writing and test file processing.
+Test Format V2 replaces [[Test Format V1 Definition]] for new versions of test plans starting September 2023.
+* The [ARIA-AT web site](https://aria-at.w3.org/) will continue to support the display of test plans and reports in the V1 format.
+* Development of V2 of the test format is documented in [ARIA-AT issue 974](https://github.com/w3c/aria-at/issues/974).
 
 ## Overview of test files
 
-Each test plan is defined by a set of files in its own directory inside of the "tests" directory. The name of the test plan subdirectory is named to reflect the test case, e.g, "alert" or "horizontal-slider". In the below list of files, the directory for each plan is represented by the string PLAN_DIRECTORY.
+Each test plan is defined by a set of files in its own directory inside the [tests directory in this repository](https://github.com/w3c/aria-at/tree/master/tests). The name of the test plan subdirectory is named to reflect the test case, e.g, "alert" or "horizontal-slider". In the below list of files, the directory for each plan is represented by the string PLAN_DIRECTORY.
 
-The test builder extracts and translates content from the following files:
+The test build scripts that generate files for the [ARIA-AT web site (App)](https://aria-at.w3.org/) extract and translate content from the following files:
 * `tests/PLAN_DIRECTORY/data/tests.csv`
 * `tests/PLAN_DIRECTORY/data/assertions.csv`
-* One file for each covered AT with a file name format of `tests/PLAN_DIRECTORY/data/AT_KEY-commands.csv`
+* One file for each covered AT with a file name format of `tests/PLAN_DIRECTORY/data/AT_KEY-commands.csv` where `AT_KEY` is the key for a specific AT. Example: `jaws-commands.csv`.
 * `tests/PLAN_DIRECTORY/data/scripts.csv`
 * `tests/PLAN_DIRECTORY/data/references.csv`
-* `tests/resources/keys.mjs`
+* `tests/commands.json`
 * `tests/support.json`
+
+Specifications for the content of each file are in the following sections.
 
 ## `tests.csv`
 
-This file specifies information about the tests included in a test plan, including their names, the order in which they are presented, which assertions apply to each test, and more. It is located in the directory `tests/PLAN_DIRECTORY/data`, and the columns contain the following information.
+This file specifies information about the tests included in a test plan, including their names, the order in which they are presented, and the assertions covered by each test.
+
+* It is located in the directory `tests/PLAN_DIRECTORY/data`.
+* The first row is assumed to contain column titles and will be ignored.
+* Otherwise, the order of rows in the file is inconsequential.
+
+Specifications for the information contained in each column are defined in the following sections.
 
 ### `testId`
 
-String that identifies the test.
+Lowercase string that identifies the test.
 
-The convention for the format of the string identifier is that often used for a constant name, i.e., all caps and underscore characters "_" separating words.
+Allowed characters are `a-z`, `0-9`, and dash ("-").
 
 ### `title`
 
@@ -31,6 +45,7 @@ String that names the test. This string appears in headings that title test page
 
 The title string should:
 * Be written with sentence capitalization, i.e., the first word is capitalized.
+* Should not have a period at the end.
 * describe the user task the test is evaluating in straightforward and brief terms that enable people reading reports to understand what users of this AT can and cannot do when they encounter an element represented by the test case.
 
 Examples:
@@ -41,9 +56,7 @@ Examples:
 
 ### `presentationNumber`
 
-An integer that controls the order of presentation of tests in the test runner and reports. By default, tests will be presented in ascending order using the values in this column.
-
-Note that the testId is not useful for controling presentation sequence because the testId is referenced by commands in other files. Thus, changing the testId of a test would require changing every reference to that test from other files.
+A positive integer that controls the order of presentation of tests in the test runner and reports. By default, tests will be presented in ascending order using the values in this column.
 
 The values in this column allow the test author to specify any order for the tests. Thus,  when a new test is added, it can be placed anywhere in the sequence.
 
@@ -92,13 +105,19 @@ More details about assertion priority syntax are provided below in the descripti
 
 ## `assertions.csv`
 
-This file provides wording, priority, and ARIA spec reference information  for the assertions included in the test plan. It is located in the directory `tests/PLAN_DIRECTORY/data`, and the columns contain the following information.
+This file provides wording, priority, and ARIA spec reference information  for the assertions included in the test plan.
+
+* It is located in the directory `tests/PLAN_DIRECTORY/data`.
+* The first row is assumed to contain column titles and will be ignored.
+* Otherwise, the order of rows in the file is inconsequential.
+
+Specifications for the information contained in each column are defined in the following sections.
 
 ### `assertionId`
 
-String that identifies the assertion.
+Lowercase string that identifies the assertion.
 
-The convention for the format of the string identifier is that often used for a constant name, i.e., all caps and underscore characters "_" separating words.
+Allowed characters are `a-z`, `0-9`, and dash ("-").
 
 ### `priority`
 
@@ -223,7 +242,11 @@ These files specify what commands are to be performed for each test in the test 
 * `nvda-commands.csv`
 * `voiceover_macos-commands.csv`.
 
-These files are located in the directory `tests/PLAN_DIRECTORY/data`, and the columns contain the following information.
+* These files are located in the directory `tests/PLAN_DIRECTORY/data`.
+* The first row is assumed to contain column titles and will be ignored.
+* Otherwise, the order of rows in the file is inconsequential.
+
+Specifications for the information contained in each column are defined in the following sections.
 
 #### `testId`
 
@@ -281,7 +304,11 @@ An integer specifying the presentation order of commands for a test. For example
 
 This file provides descriptions for the setup pscripts specified in the `setupScript` column in the `tests.csv` file.
 
-This file is located in the directory `tests/PLAN_DIRECTORY/data`, and the columns contain the following information.
+* It is located in the directory `tests/PLAN_DIRECTORY/data`.
+* The first row is assumed to contain column titles and will be ignored.
+* Otherwise, the order of rows in the file is inconsequential.
+
+Specifications for the information contained in each column are defined in the following sections.
 
 ### `setupScript`
 
@@ -305,11 +332,17 @@ This file provides values for various elements of reference information used whe
 * Metadata about the test plan, e.g., author, test case URI, etc.
 * URIs for specifications of ARIA attributes specified in the `refIds` column in the `assertions.csv` file.
 
-This file is located in the directory `tests/PLAN_DIRECTORY/data`, and the columns contain the following information.
+* It is located in the directory `tests/PLAN_DIRECTORY/data`.
+* The first row is assumed to contain column titles and will be ignored.
+* Otherwise, the order of rows in the file is inconsequential.
+
+Specifications for the information contained in each column are defined in the following sections.
 
 ### refId
 
 A string identifying the type of reference information.
+
+The string may include upper and lowercase letters, numbers, dash ("-") or underscore ("_").
 
 The following is a list of `refId`s that are often included:
 * `author`
