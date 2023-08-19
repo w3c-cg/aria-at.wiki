@@ -15,13 +15,13 @@ Each test plan is defined by a set of files in its own directory inside the [tes
 The test build scripts that generate files for the [ARIA-AT web site (App)](https://aria-at.w3.org/) extract and translate content from the following files:
 * `tests/PLAN_DIRECTORY/data/tests.csv`
 * `tests/PLAN_DIRECTORY/data/assertions.csv`
-* One file for each covered AT with a file name format of `tests/PLAN_DIRECTORY/data/AT_KEY-commands.csv` where `AT_KEY` is the key for a specific AT. Example: `jaws-commands.csv`.
+* One file for each covered AT with a file name format of `tests/PLAN_DIRECTORY/data/AT_KEY-commands.csv` where `AT_KEY` is the key for an  AT defined in `support.json`. Example: `jaws-commands.csv`.
 * `tests/PLAN_DIRECTORY/data/scripts.csv`
 * `tests/PLAN_DIRECTORY/data/references.csv`
 * `tests/commands.json`
 * `tests/support.json`
 
-Specifications for the content of each file are in the following sections.
+Specifications for the content of each CSV file are in the following sections. Usage of each JSON file is defined where applicable to the CSV file content.
 
 ## `tests.csv`
 
