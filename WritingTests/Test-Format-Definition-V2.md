@@ -409,6 +409,55 @@ ARIA role, state, or propertyname, e.g., `checkbox` | Unversioned URI of the ARI
 
 Specify when there is a URI in the value column. This is used when making a link from the URI in the value column.
 
+## `commands.json` processing: Building strings for command display
+
+The test plan build scripts use data in `tests/commands.csv` to process values in the `command` column of `AT_KEY-commands.csv` files to create HTML content used in test plan review and report pages.
+
+For example, if the `voiceover_macos-commands.csv` file contains the following values, the result of the processing described below would yield the following HTML content.
+
+command | HTML content
+--- | ---
+`ctrl+opt+right` | `<kbd>Control</kbd>+<kbd>Option</kbd>+<kbd>Right Arrow</kbd>`
+`vo+shift+down vo-down` | `<kbd>Control</kbd>+<kbd>Option</kbd>+<kbd>Shift</kbd>+<kbd>Down  Arrow</kbd> then <kbd>Control</kbd>+<kbd>Option</kbd>+<kbd>Down Arrow</kbd>`
+
+The following terms are used to refer to values in the `command` column of the CSV file and their constituent parts.
+
+Term | Description | Example
+--- | --- | ---
+token | A substring of the value that ends with a plus, space, or end of value. | `ctrl`, `opt`, and `down` are the 3 tokens in `ctrl+opt+down`
+command | One or more tokens joined by plus characters. | `ctrl+opt+right`
+command sequence | 2 or more commands separated by one or more elements of white space. | `vo+shift+down vo+down`
+
+Tokens are valid if they are aproperty name in one of the objects in `commands.json`. Some validation rules for commands are included in the validation section below.
+
+There are 4 possible types of tokens.
+
+Token Type | Description
+--- | ---
+key | A property name in the `keys` object in `commands.json`
+modifier | A property name in the `modifiers` object in `commands.json`
+key alias | A property name in the `keyAliases` object in `commands.json`
+modifier alias | A property name in the `modifierAliases` object in `commands.json`
+
+To translate a value into HTML content:
+<ol>
+  <li>For each command:
+    <ol style="list-style-type: upper-alpha">
+      <li>Replace any tokens that are key or modifier aliases with their values from `keyAliases` and `modifierAliases`.</li>
+      <li>Replace each modifier and key token with `"<kbd>" + tokenValue + "</kbd>"` where `tokenValue` is the value of the property for each token.</li>
+    </ol>
+  </li>
+  <li>Replace the space separating each command in a command sequence with the string `" then "`.</li>
+</ol>
+
+For example, given the value `vo+shift+down down`, the above steps are as follows.
+
+Step | Output
+--- | --- |
+Replace aliases in commands | `ctrl+opt+shift+down down`
+Replace key tokens with key values | `<kbd>Control</kbd>+<kbd>Option</kbd>+<kbd>Shift</kbd>+<kbd>Down Arrow</kbd> <kbd>Down Arrow</kbd>`
+Separate commands in a sequence with the word "then" | `<kbd>Control</kbd>+<kbd>Option</kbd>+<kbd>Shift</kbd>+<kbd>Down Arrow</kbd> then <kbd>Down Arrow</kbd>`
+
 ## Validation
 
 1. The following files must exist: `tests.csv`, `assertions.csv`, `scripts.csv`, and at least one `*-commands.csv`
