@@ -128,7 +128,7 @@ Specifications for the information contained in each column are defined in the f
 
 ### `assertionId`
 
-Lowercase string that identifies the assertion.
+Camel case string that identifies the assertion.
 
 Allowed characters are `a-z`, `0-9`, and dash ("-").
 
