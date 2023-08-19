@@ -245,6 +245,7 @@ These files specify what commands are to be performed for each test in the test 
 * `nvda-commands.csv`
 * `voiceover_macos-commands.csv`.
 
+Note that:
 * These files are located in the directory `tests/PLAN_DIRECTORY/data`.
 * The first row is assumed to contain column titles and will be ignored.
 * Otherwise, the order of rows in the file is inconsequential.
@@ -259,9 +260,37 @@ If a screen reader provides multiple commands for executing the task represented
 
 ### `command`
 
-This column contains the command the tester executes in order to perform the interaction being tested. If the command requires a sequence of key strokes, such as two consecutive presses of an arrow key, each key in the sequence is separated by a space.
+This column specifies the command or command sequence the tester executes in order to perform the interaction being tested.
 
-The strings that represent keys are defined as constants in [resources/keys.mjs](https://github.com/w3c/aria-at/blob/master/tests/resources/keys.mjs).
+Each command is a string composed of a set of one or more tokens defined in `tests/commands.json`. When a command includes simultaneous activation of multiple key board keys, multiple tokens are concatenated by the plus ("+") symbol.
+
+Examples:
+* down
+* ctrl+opt+right
+* ins+up
+
+If the interaction requires a sequence of commands, such as two consecutive presses of an arrow key, each command in the sequence is separated by a space.
+
+Examples:
+* down down
+* ctrl+opt+right ctrl+opt+right
+
+Some tokens or combinations of tokens have aliases. For example, "vo" is an alias for "ctrl+opt". So, shorthand for "ctrl+opt+right" is "vo+right".
+
+The build script uses the content of `commands.json` to translate the token strings into strings for display in test plans and reports. The translation algorithm is defined in a separate section below.
+
+There are 4 types of tokens defined in `commands.json`:
+* modifiers, e.g., `ctrl`, `ins`
+* modifier aliases, e.g., `vo`, `nvda`, `jaws`
+* keys, e.g., `a`, `b`, `c`, `0`, `1`, `2`, `dash`, `delete`
+* key aliases, e.g., `del`
+
+Each type of token has a dictionary in `commands.json`. The tokens are the `key` elements of the `key:value` pairs. The values are the display strings.
+
+The format of a command token string is:
+* The string starts with zero or more modifier alias tokens that are joined by a plus.
+* The next tokens in the string are zero or more modifier tokens that are joined by a plus.
+* The final token in the string is one key token or key alias token.
 
 ### `settings`
 
