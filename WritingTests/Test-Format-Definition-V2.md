@@ -55,6 +55,19 @@ Examples:
 * Request information about a slider
 * Increment a slider by one step
 
+Preferred verbs and objects for screen reader tests include the following.
+
+Phrase | Usage Notes
+--- | ---
+Navigate forwards | Use for tasks where users will move a reading cursor or application focus in a forwards direction.
+Navigate backwards | Use for tasks where users will move a reading cursor or application focus in a backwards direction.
+Request information | Use for tasks where users will acquire information about the current element. "Request" is preferrable to "Read" because "Read" could be interpreted as involving movement of a reading cursor.
+Activate | Use for tasks where the user will perform the default action on an element.
+Increment or Decrement | Use for tasks where users will increase or decrease the value of an element.
+Input value | Use for tasks where users will type a value.
+
+The above guidance is not intended to provide an exclusive or exhaustive list.
+
 ### `presentationNumber`
 
 A positive integer that controls the order of presentation of tests in the test runner and reports. By default, tests will be presented in ascending order using the values in this column.
@@ -69,10 +82,10 @@ This is the script that will run when the "Setup" button is pressed on the page 
 
 ### `instructions`
 
-This is a short sentence that describes  the user task that is being evaluated by the test. It is presented as the last item in the list of instructions for a test.
+This is a sentence that describes  the user task that is being evaluated by the test. It is presented as one of the elements in the list of instructions given to testers when executing a test.
 
 The sentence:
-* Includes a verb that is synonomous with the verb used in the test name.
+* Includes a verb that is synonymous with the verb used in the test name.
 * It may start with a prepositional phrase that provides information about the starting point of the task being performed.
 * Note: If a test will be performed with both reading cursor commands and application commands, be careful to avoid wording that infers a particular cursor or screen reader mode.
 
@@ -84,21 +97,19 @@ Examples:
 
 a space-separated list of assertionId values that specify which assertions to include in this test and in what order they should be presented. The assertionIds are specified in `assertions.csv`.
 
-Example: `ROLE NAME VALUE_128 ORIENTATION`
+Example: 
 
- This specifies that four assertions with `assertionId` values of `ROLE`, `NAME`, `VALUE_128`, and `ORIENTATION` should be included in this test, and that they should be presented in that order.
+`role name value128 orientation`
+
+This specifies that four assertions with `assertionId` values of `role`, `name`, `value128`, and `orientation` should be included in this test, and that they should be presented in that order.
 
 It is possible to override the assertion priority that is specified in `assertions.csv` with the syntax:
 
-~~~
-new_assertion_priority_integer:assertionId
-~~~
+`new_assertion_priority_integer:assertionId`
 
-For example, to specify that the `ORIENTATION` assertion in the above example should be reduced to a "MAY-have behavior" for a given test, it would be written as:
+For example, to specify that the `orientation` assertion in the above example should be reduced to a "MAY-have behavior" for a given test, it would be written as:
 
-```
-ROLE NAME VALUE_128 3:ORIENTATION
-```
+`role name value128 3:orientation`
 
 Generally speaking, the priority of an assertion should be the same for all tests, so overriding assertion priority in this file should be unusual. It is not common that an assertion should have a given priority in one test and a different priority in another test.
 
@@ -153,7 +164,7 @@ Assertions should be written such that:
 
 Example assertions:
 * Role 'menubar' is conveyed
-* Mmenubar name 'Text Formatting' is conveyed
+* Menubar name 'Text Formatting' is conveyed
 * Menu item name 'Font' is conveyed
 * Availability of a submenu is conveyed
 * Position '1' of the item in the menu is conveyed
@@ -336,7 +347,7 @@ An integer specifying the presentation order of commands for a test. For example
 
 ## `scripts.csv`
 
-This file provides descriptions for the setup pscripts specified in the `setupScript` column in the `tests.csv` file.
+This file provides descriptions for the setup scripts specified in the `setupScript` column in the `tests.csv` file.
 
 Note that:
 * It is located in the directory `tests/PLAN_DIRECTORY/data`.
@@ -403,7 +414,7 @@ refId | Value Description | Example Value
 `example` | URI of APG page containing the specific example implementation covered by the test plan | https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox/
 `designPattern` | URI of the APG design pattern related to the test plan example | https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/
 `developmentDocumentation` | URI of GitHub issue that documents development of the test plan | https://github.com/w3c/aria-at/issues/156
-ARIA role, state, or propertyname, e.g., `checkbox` | Unversioned URI of the ARIA specification for the role, state, or property | https://www.w3.org/TR/wai-aria/#checkbox
+ARIA role, state, or property name, e.g., `checkbox` | Unversioned URI of the ARIA specification for the role, state, or property | https://www.w3.org/TR/wai-aria/#checkbox
 
 ### `linkText`
 
@@ -428,7 +439,7 @@ token | A substring of the value that ends with a plus, space, or end of value. 
 command | One or more tokens joined by plus characters. | `ctrl+opt+right`
 command sequence | 2 or more commands separated by one or more elements of white space. | `vo+shift+down vo+down`
 
-Tokens are valid if they are aproperty name in one of the objects in `commands.json`. Some validation rules for commands are included in the validation section below.
+Tokens are valid if they are a property name in one of the objects in `commands.json`. Some validation rules for commands are included in the validation section below.
 
 There are 4 possible types of tokens.
 
