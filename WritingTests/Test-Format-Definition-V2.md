@@ -144,14 +144,15 @@ Each assertion is a human-readable string that describes a single expected behav
 
 Assertions should be written such that:
 * Each assertion can fail or pass independently of other assertions.
-* Most are written in the form "attribute-name attribute-value is conveyed". Some may be written in form "AT verb  action".
-* The first word is capitalized, the value is enclosed in single-quote characters, and there is no punctuation at the end.
-* It provides precise expectations in terms of the example test case. For example, if asserting the name of a checkbox is conveyed, and the accessible name of the checkbox is "Lettuce", then the assertion should be written as: "Name 'Lettuce' is conveyed".
+* Most are written in the form "attribute-name 'attribute-value' is conveyed". Some may be written in form "AT verb  action".
+* The first word is capitalized and there is no punctuation at the end.
+* If a value is specified, the value is enclosed in single-quote characters.
+* The assertion provides precise expectations using terms from the example test case. For example, if asserting the name of a checkbox is conveyed, and the accessible name of the checkbox is "Lettuce", then the assertion should be written as: "Name 'Lettuce' is conveyed".
 
 Example assertions:
 * Role 'menubar' is conveyed
 * Mmenubar name 'Text Formatting' is conveyed
-* Menu item name "Font" is conveyed
+* Menu item name 'Font' is conveyed
 * Availability of a submenu is conveyed
 * Position '1' of the item in the menu is conveyed
 * Menu contains a total of '3' items is conveyed
