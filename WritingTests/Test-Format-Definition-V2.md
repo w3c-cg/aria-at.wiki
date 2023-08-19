@@ -304,7 +304,7 @@ There are 4 types of tokens defined in `commands.json`:
 * keys, e.g., `a`, `b`, `c`, `0`, `1`, `2`, `dash`, `delete`
 * key aliases, e.g., `del`
 
-There as an object in `commands.json` for each type of token. The tokens need to be equivalent to a key name of one of the properties in one of those four objects. The values of those properties are the display strings for the command.
+There as an object in `commands.json` for each type of token. The tokens need to be equivalent to a key name of one of the properties in one of those four objects. The values of those properties are the display strings for the commands.
 
 The format of a command token string is:
 * The string starts with zero or more modifier alias tokens that are joined by a plus.
@@ -317,19 +317,30 @@ A space-separated list of setting  names.
 
 A value is specified in this column if it is necessary for the tester to ensure the screen reader is in a specific state before executing the command. Note, all tests assume a screen reader is in its default state.
 
-Settings specified in this column should be settings that screen reader users are expected to frequently change on the fly as they work. In some cases, they are changed automatically by the command being tested. The motivating use case for this parameter is to describe whether or not a screen reader reading cursor must be active before the command is executed.
+The only type of settings that should be specified in this column are settings where it is typical for users to frequently change them while working. In some cases, they are changed automatically by the command being tested. The motivating use case for this parameter is to describe whether or not a screen reader reading cursor must be active before the command is executed.
 
-The setting names must match the value of the `name` property of one of the objects in the `settings` array contained in the relevant object in the `ats` array in `tests/support.json`. For example, if a setting of "VIRTUAL_CURSOR" is specified in a file named `jaws-commands.csv`, then `tests/support.json` must contain:
+Each setting specified in this column must correspond to the name of a key in the `settings` object contained in the relevant object in the `ats` array in `tests/support.json`. For example, if the setting `virtualCursor` is specified in a file named `jaws-commands.csv`, then `tests/support.json` must contain:
 
 ~~~
-{
+    {
       "name": "JAWS",
       "key": "jaws",
-      "settings": [
-        "name": "VIRTUAL_CURSOR",
-        "screenText": "virtual cursor active",
-        "instructions": ["Press Alt+Delete to determine which cursor is active.", "If the PC cursor is active, press Escape to activate the virtual cursor."]
-      ]
+      "settings": {
+        "virtualCursor": {
+          "screenText": "virtual cursor active",
+          "instructions": [
+            "Press &lt;kbd&gt;Alt&lt;/kbd&gt;+&lt;kbd&gt;Delete &lt;/kbd&gt; to determine which cursor is active.",
+            "If the PC cursor is active, press &lt;kbd&gt;Escape&lt;/kbd&gt; to activate the virtual cursor."
+          ]
+        },
+        "pcCursor": {
+          "screenText": "PC cursor active",
+          "instructions": [
+            "Press &lt;kbd&gt;Alt&lt;/kbd&gt;+&lt;kbd&gt;Delete&lt;/kbd&gt; to determine which cursor is active.",
+            "If the virtual cursor is active, press &lt;kbd&gt;Insert&lt;/kbd&gt;+&lt;kbd&gt;z&lt;/kbd&gt; to disable the virtual cursor."
+          ]
+        }
+      }
     }
 ~~~
 
@@ -337,19 +348,21 @@ The setting names must match the value of the `name` property of one of the obje
 
 A space-separated list of assertion priority exceptions in the form `NEW_PRIORITY:assertionId`. An assertion can be removed from a command by setting its priority to 0.
 
-For example, to specify that the priority of an assertion with assertionId `ROLE` should be set to `2` and that assertion with assertionId `INTERACTION_ON` should not be evaluated for a command, the value in this column for that command would be:
+For example, to specify that the priority of an assertion with assertionId `role` should be set to `2` and that assertion with assertionId `interactionOn` should not be evaluated for a command, the value in this column for that command would be:
 
->2:ROLE 0:INTERACTION_ON
+`2:role 0:interactionOn`
 
 This is particularly useful for testing automatic switching from reading to interaction for JAWS and NVDA. They are expected to automatically switch settings when certain navigation and interaction commands are executed and not switch settings when other commands are used. Similarly, VoiceOver does not automatically change settings while navigating, so such assertions do not apply to voiceOver commands.
 
-If assertion `INTERACTION_ON` stated that the screen reader switched mode from reading to interaction, this column would need to include the value `0:INTERACTION_ON` in the rows for tests that include that assertion with commands that would not be expected to cause the change in screen reader state.
+If assertion `interactionOn` stated that the screen reader switched mode from reading to interaction, this column would need to include the value `0:interactionOn` in the rows for tests that include that assertion with commands that would not be expected to cause the change in screen reader state.
 
 ### `presentationNumber`
 
-An integer specifying the presentation order of commands for a test. For example:
-* This controls the order in which commands are presented in the test plan and reports where under each test, there is a heading for each command within that test.
-* This controls the order of commands in the test runner when manually running a test.
+An integer specifying the presentation order of commands for a test.
+
+This value controls:
+* The order in which commands are presented in the test plan and reports where under each test, there is a heading for each command within that test.
+* The order of commands in the test runner when manually running a test.
 
 ## `scripts.csv`
 
