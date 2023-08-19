@@ -208,14 +208,16 @@ If the build script cannot find the necessary entries in `support.json` for a sp
 
 This column specifies a shorter phrase form of the assertion wording to be used in reports.
 
-The format is "convey attribute-name attribute-value". Some examples are:
+The format is typically "convey attribute-name 'attribute-value'" or "convey 'attribute-value' attribute-name".
+
+Some examples are:
 
 assertionStatement|assertionPhrase
 --- | ---
 Role 'slider' is conveyed|convey role 'slider'
 Name 'Red' is conveyed|convey name 'Red'
 Value '128' is conveyed|convey value '128'
-Orientation 'horizontal' is conveyed|convey orientation 'horizontal'
+Orientation 'horizontal' is conveyed|convey 'horizontal' orientation
 Minimum value '0' is conveyed|convey minimum value '0'
 Maximum value '255' is conveyed|convey maximum value '255'
 AT switched from reading mode to interaction mode\|{AT} switched from {READING_MODE} to {INTERACTION_MODE}|switch from reading mode to interaction mode\|switch from {READING_MODE} to {INTERACTION_MODE}
