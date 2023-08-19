@@ -304,12 +304,12 @@ There are 4 types of tokens defined in `commands.json`:
 * keys, e.g., `a`, `b`, `c`, `0`, `1`, `2`, `dash`, `delete`
 * key aliases, e.g., `del`
 
-Each type of token has a dictionary in `commands.json`. The tokens are the `key` elements of the `key:value` pairs. The values are the display strings.
+There as an object in `commands.json` for each type of token. The tokens need to be equivalent to a key name of one of the properties in one of those four objects. The values of those properties are the display strings for the command.
 
 The format of a command token string is:
 * The string starts with zero or more modifier alias tokens that are joined by a plus.
 * The next tokens in the string are zero or more modifier tokens that are joined by a plus.
-* The final token in the string is one key token or key alias token.
+* The final token in the string is one key token or key alias token that is preceded by a plus if it is not the first token.
 
 ### `settings`
 
