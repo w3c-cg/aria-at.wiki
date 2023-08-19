@@ -355,8 +355,8 @@ A short description of what the setup script does. This is presented in the test
 Because this description will be embedded inside of a sentence, it should not start with a capital letter, and it should not have punctuation at the end.
 
 Examples:
-* "sets focus on the 'Font' menu item"
-* "sets focus on a link just before the menubar"
+* sets focus on the 'Font' menu item
+* sets focus on a link just before the menubar
 
 ## `references.csv`
 
