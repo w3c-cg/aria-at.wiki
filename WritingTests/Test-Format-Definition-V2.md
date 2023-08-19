@@ -61,7 +61,7 @@ Phrase | Usage Notes
 --- | ---
 Navigate forwards | Use for tasks where users will move a reading cursor or application focus in a forwards direction.
 Navigate backwards | Use for tasks where users will move a reading cursor or application focus in a backwards direction.
-Request information | Use for tasks where users will acquire information about the current element. "Request" is preferrable to "Read" because "Read" could be interpreted as involving movement of a reading cursor.
+Request information | Use for tasks where users will acquire information about the current element. "Request" is preferable to "Read" because "Read" could be interpreted as involving movement of a reading cursor.
 Activate | Use for tasks where the user will perform the default action on an element.
 Increment or Decrement | Use for tasks where users will increase or decrease the value of an element.
 Input value | Use for tasks where users will type a value.
