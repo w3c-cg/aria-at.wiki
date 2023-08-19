@@ -149,12 +149,12 @@ Assertions should be written such that:
 * It provides precise expectations in terms of the example test case. For example, if asserting the name of a checkbox is conveyed, and the accessible name of the checkbox is "Lettuce", then the assertion should be written as: "Name 'Lettuce' is conveyed".
 
 Example assertions:
-* "Role 'menubar' is conveyed"
-* Mmenubar name 'Text Formatting' is conveyed"
-* "Menu item name "Font" is conveyed"
-* "Availability of a submenu is conveyed"
-* "Position '1' of the item in the menu is conveyed"
-* "Menu contains a total of '3' items is conveyed"
+* Role 'menubar' is conveyed
+* Mmenubar name 'Text Formatting' is conveyed
+* Menu item name "Font" is conveyed
+* Availability of a submenu is conveyed
+* Position '1' of the item in the menu is conveyed
+* Menu contains a total of '3' items is conveyed
 
 It is possible to write assertions that are rendered with AT-specific language. This reduces how often people reading reports need to learn ARIA-AT terms that are used to describe AT features in a generic way, e.g., "reading cursor" or "application focus". It also helps avoid misunderstandings when communicating with AT developers.
 
