@@ -271,7 +271,7 @@ Note that:
 
 Specifications for the information contained in each column are defined in the following sections.
 
-#### `testId`
+### `testId`
 
 A string that matches a value in the `testId` column in the `tests.csv` file. The testId indicates a test in which the command on this line of the file will be used.
 
@@ -419,21 +419,29 @@ The following is a list of `refId`s that are often included:
 * `developmentDocumentation`: used for the GitHub issue that documents development of a test plan.
 * Names of ARIA roles, states, and properties: Each `refId` in `assertions.csv` must have a corresponding row in this file. Examples: `button` or `aria-pressed`
 
+### `type`
+
+A string indicating the type of reference. It may have one of two values:
+* `metadata`: Indicates the `refId` is for information that applies to all tests in the plan.
+* `specification`: Indicates that the refId is for a W3C specification, e.g. ARIA spec. Could be HTML spec in the future as well.
+
+This column controls where the reference information is displayed in the test plan review page. It is also used for validating data.
+
 ### value
 
 The value for the corresponding `refId`. 
 
 Following are the values that should be specified for the commonly used refIds listed above.
 
-refId | Value Description | Example Value
---- | --- | ---
-`author` | Name of the author of the test plan | `John Doe`
-`authorEmail` | Email address for the test plan author | `john.doe@example.com`
-`reference` | URI of the test case html contained in the reference subdirectory of the test plan directory. Skeleton HTML for this reference can be generated from the `example` using the `update-reference` script. The reference HTML file should be placed in a subdirectory of the `reference` directory that is named with the date of creation using format `YYYY-MM-DD_HHmmss`. When anything in this reference file needs to change in a way that could effect test results (i.e not just fixing a typo), a new reference subdirectory should be created and this file should be updated. | `reference/2020-11-23_175030/checkbox-1/checkbox-1.html`
-`example` | URI of APG page containing the specific example implementation covered by the test plan | https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox/
-`designPattern` | URI of the APG design pattern related to the test plan example | https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/
-`developmentDocumentation` | URI of GitHub issue that documents development of the test plan | https://github.com/w3c/aria-at/issues/156
-ARIA role, state, or property name, e.g., `checkbox` | Unversioned URI of the ARIA specification for the role, state, or property | https://www.w3.org/TR/wai-aria/#checkbox
+refId | type | Value Description | Example Value
+--- | --- | --- | ---
+`author` | `metadata` | Name of the author of the test plan | `John Doe`
+`authorEmail` | `metadata` | Email address for the test plan author | `john.doe@example.com`
+`reference` | `metadata` | URI of the test case html contained in the reference subdirectory of the test plan directory. Skeleton HTML for this reference can be generated from the `example` using the `update-reference` script. The reference HTML file should be placed in a subdirectory of the `reference` directory that is named with the date of creation using format `YYYY-MM-DD_HHmmss`. When anything in this reference file needs to change in a way that could effect test results (i.e not just fixing a typo), a new reference subdirectory should be created and this file should be updated. | `reference/2020-11-23_175030/checkbox-1/checkbox-1.html`
+`example` | `metadata` | URI of APG page containing the specific example implementation covered by the test plan | https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox/
+`designPattern` | `metadata` | URI of the APG design pattern related to the test plan example | https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/
+`developmentDocumentation` | `metadata` | URI of GitHub issue that documents development of the test plan | https://github.com/w3c/aria-at/issues/156
+ARIA attribute name e.g., `checkbox` | `specification` | Unversioned URI of the ARIA specification for the role, state, or property | https://www.w3.org/TR/wai-aria/#checkbox
 
 ### `linkText`
 
@@ -448,7 +456,7 @@ For example, if the `voiceover_macos-commands.csv` file contains the following v
 command | HTML content
 --- | ---
 `ctrl+opt+right` | `<kbd>Control</kbd>+<kbd>Option</kbd>+<kbd>Right Arrow</kbd>`
-`vo+shift+down vo-down` | `<kbd>Control</kbd>+<kbd>Option</kbd>+<kbd>Shift</kbd>+<kbd>Down  Arrow</kbd> then <kbd>Control</kbd>+<kbd>Option</kbd>+<kbd>Down Arrow</kbd>`
+`vo+shift+down down` | `<kbd>Control</kbd>+<kbd>Option</kbd>+<kbd>Shift</kbd>+<kbd>Down  Arrow</kbd> then <kbd>Down Arrow</kbd>`
 
 The following terms are used to refer to values in the `command` column of the CSV file and their constituent parts.
 
@@ -470,11 +478,13 @@ key alias | A property name in the `keyAliases` object in `commands.json`
 modifier alias | A property name in the `modifierAliases` object in `commands.json`
 
 To translate a value into HTML content:
+
 <ol>
   <li>For each command:
-    <ol style="list-style-type: upper-latin">
+    <ol style="list-style-type: upper-alpha">
       <li>Replace any tokens that are key or modifier aliases with their values from <code>keyAliases</code> and <code>modifierAliases</code>.</li>
       <li>Replace each modifier and key token with <code>"<kbd>" + tokenValue + "</kbd>"</code> where `tokenValue` is the value of the property for each token.</li>
+      <li>Throw an error for any token that does not have a matching key name in any object.</li>
     </ol>
   </li>
   <li>Replace the space separating each command in a command sequence with the string <code>" then "</code>.</li>
@@ -490,19 +500,83 @@ Separate commands in a sequence with the word "then" | `<kbd>Control</kbd>+<kbd>
 
 ## Validation
 
+Here are some examples of conditions for potential validation checks to ensure that the CSV file content in a test plan is well formed.
+
 1. The following files must exist: `tests.csv`, `assertions.csv`, `scripts.csv`, and at least one `*-commands.csv`
 1. The portion of the file name before the `-` in any `*-commands.csv` file must be a valid `key` value in the `ats` array in `support.json`.
-1. Allow `assertionId`, and `testId` values to include characters that are in the set `[A-Za-z0-9_]`.
-1. Allow `refId` values to include characters in the set `[A-Za-z0-9_-]`.
-1. The `assertionId` column of `assertions.csv` provides the list of valid values; they must be unique. All assertionId values in other files must exist in this column.
-1. The `testId` column of `tests.csv` provides the list of valid values; they must be unique. All testId values in other files must exist in this column.
-1. The `refId` column of `references.csv` provides the list of valid values; they must be unique. All refId values in other files must exist in this column.
-1. Values in the `setupScript` column in `scripts.csv` must be unique and each must be equivalent to the name of a `.js` file in the `./js` directory.
-1. Values in the `title` column in `tests.csv` must be unique after converting to lowercase and removing white space.
-1. Values in the `presentationNumber` column in `tests.csv` must be unique integers.
+1. Values in the `testId` column of `tests.csv`:
+    * Must contain only characters that are in the set `[A-Za-z0-9-]`.
+    * Must contain at least one alphanumeric character.
+    * Must not start or end with punctuation.
+    * Must be unique. 
+    * Provide the list of valid values; all `testId` values in other files must exist in this column.
+1. Values in the `title` column in `tests.csv`:
+    * Must contain at least 3 words.
+    * Must start with an uppercase letter.
+    * Must end with a period.
+    * Must be unique after converting to lowercase and removing white space.
+1. Values in the `presentationNumber` column in `tests.csv` must be unique integers that are `>=0`.
 1. The `setupScript` values in `tests.csv` must be present in the `setupScript` column of `scripts.csv`.
-1. `assertionId` values with priority prefixes in the list of assertions  in the `assertions` column in `tests.csv` must match the pattern `[0-4]:\w+`.
-1. The list of assertions in a given cell of the `assertions` column in `tests.csv` must be unique. Comparison must be made after stripping away any priority prefixes, e.g., `1:role 2:role` is an error.
-1. Values in the `priority` column of assertions.csv` must be in the set `[0-3]`.
-1. Values in the `assertionStatement` and `assertionPhrase`columns of assertions.csv` must be unique after converting to lowercase and removing white space.
-
+1. The values in the `assertions` column in `tests.csv`:
+    * Must not be empty after removing white space.
+    * Each space-separated string must match the pattern `([0-3]:)?(\w+)`. The first capturing group represents an optional priority prefix.
+    * Each space-separated token must exist in the `assertionId` column of `assertions.csv`. Comparison must be made after stripping away any priority prefixes.
+    * Each space-separated token must be unique. Comparison must be made after stripping away any priority prefixes, e.g., `1:role 2:role` is an error.
+1. Values in the `assertionId` column of `assertions.csv`:
+    * Must contain only characters that are in the set `[A-Za-z0-9-]`.
+    * Must contain at least one alphanumeric character.
+    * Must not start or end with punctuation.
+    * Must be unique. 
+    * Provide the list of valid values; all `assertionId` values in other files must exist in this column.
+1. Values in the `priority` column of assertions.csv` must be in the set `[1-3]`.
+1. Values in the `assertionStatement` column of `assertions.csv`:
+    * Must contain at least 3 words.
+    * Must be unique after converting to lowercase and removing white space.
+    * Must start with an uppercase letter.
+    * Must **NOT** end with any punctuation character except apostrophe.
+1. Values in the `assertionPhrase` column of `assertions.csv`:
+    * Must contain at least 3 words.
+    * Must be unique after converting to lowercase and removing white space.
+    * Must start with a lowercase letter.
+    * Must **NOT** end with any punctuation character except apostrophe.
+1. Values in the `testId` column of `*-commands.sv` files:
+    * Must exist in the `testId` column of `tests.csv`.
+    * Must contain at least one instance of every `testId` in `tests.csv`. If not, throw an error stating that the file must contain at least one command for every test and provide `testId` values for the missing tests.
+1. Values in the `command` column
+    * Must contain only characters in the set `[A-Za-z0-9\+ ]`.
+    * Must contain at least one alphanumeric character
+    * Plus characters must have an alphanumeric character on both sides.
+1. Each space-separated Value in the `settings` column of `*-commands.csv` files:
+    * Must contain only characters in the set `[A-Za-z0-9-]`.
+    * Must match a key name in the corresponding `settings` object in `support.json`.
+1. Values in the `assertionExceptions` column of `*-commands.csv` files:
+    * May be NULL after removing white space.
+    * If not NULL, each space-separated string must match the pattern `([0-3]:)?(\w+)`. The first capturing group represents an optional priority prefix.
+    * Each space-separated token must exist in the `assertionId` column of `assertions.csv`. Comparison must be made after stripping away any priority prefixes.
+    * Each space-separated token must be unique. Comparison must be made after stripping away any priority prefixes, e.g., `1:role 2:role` is an error.
+1. Values in the `presentationNumber` column of `*-commands.csv` files:
+    * Must be an integer that is `>=0`.
+    * Values do not have to be unique. Ideally, values are unique within a set of rows that all start with the same `testId`.
+1. Values in the `setupScript` column in `scripts.csv`:
+    * Must be unique.
+    * Must be equivalent to the name of a `.js` file in the `./js` directory.
+1. Values in the `setupScriptDescription` column in `scripts.csv`:
+    * Must contain at least 3 words.
+    * Must start with a lowercase letter.
+    * Must **NOT** end with any punctuation character except apostrophe.
+1. The values in the `refId` column of `references.csv`:
+    * Must contain only characters that are in the set `[A-Za-z0-9-]`.
+    * Must contain at least one alphanumeric character.
+    * Must not start or end with punctuation.
+    * Must be unique. 
+    * Provide the list of valid values; all `refId`` values in other files must exist in this column.
+    * Two of the values must be `reference` and `example`. Throw an error if either are missing.
+1. The values in the `type` column of `references.csv`:
+    * Must not be null.
+    * Must be either `metadata` or `specification`.
+1. The values in the `value` column of `references.csv`:
+    * Must not be null.
+    * If the `type` is `specification`, then the value must be a valid URI that starts with `https://www.w3.org/TR/`.`
+1. The values in the `linkText` column of `references.csv`:
+    * Must not be null if the value column contains a URI.
+    * May otherwise be null.
