@@ -275,7 +275,7 @@ Specifications for the information contained in each column are defined in the f
 
 A string that matches a value in the `testId` column in the `tests.csv` file. The testId indicates a test in which the command on this line of the file will be used.
 
-If a screen reader provides multiple commands for executing the task represented by a test, this file will have multiple rows with the same testId value -- one for each command.
+There must be at least one row for every `testId` in `tests.csv`. If a screen reader provides multiple commands for executing the task represented by a test, there will be multiple rows with the same testId value -- one for each command.
 
 ### `command`
 
