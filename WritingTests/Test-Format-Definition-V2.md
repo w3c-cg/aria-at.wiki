@@ -576,7 +576,7 @@ Here are some examples of conditions for potential validation checks to ensure t
     * Must be either `metadata` or `specification`.
 1. The values in the `value` column of `references.csv`:
     * Must not be null.
-    * If the `type` is `specification`, then the value must be a valid URI that starts with `https://www.w3.org/TR/`.`
+    * If the `type` is `specification`, then the value must be a valid URI that starts with `https://www.w3.org/TR/`.
 1. The values in the `linkText` column of `references.csv`:
     * Must not be null if the value column contains a URI.
-    * May otherwise be null.
+    * If not null, must not start or end with punctuation characters.
