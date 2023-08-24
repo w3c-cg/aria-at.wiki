@@ -29,6 +29,11 @@ Discussion:
 * The [MVP App Project Board](https://github.com/orgs/w3c/projects/21/views/1) provides status and outlook.
 * The [Refactor Project Board](https://github.com/orgs/w3c/projects/42/views/1) provides project status and outlook.
 
+### New assertion priorities
+
+[ARIA-AT App issue 737](https://github.com/w3c/aria-at-app/issues/737)
+
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2023/08/24-aria-at-minutes.html)
