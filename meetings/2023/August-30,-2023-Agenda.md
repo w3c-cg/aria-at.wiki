@@ -41,6 +41,6 @@ Discussion:
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2023/08/24-aria-at-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2023/08/30-aria-at-minutes.html)
 * [Calendar for ARIA-AT Community Group](https://www.w3.org/groups/cg/aria-at/calendar)
 * [[All Meetings|Meetings]]
