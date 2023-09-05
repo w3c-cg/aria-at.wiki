@@ -482,7 +482,7 @@ Conventions for metadata link text are:
 * For APG design patterns, the link text format is "APG pattern: PATTERN_TITLE" where PATTERN_TITLE is the text of the link to the pattern on the [APG patterns page](https://www.w3.org/WAI/ARIA/apg/patterns/).
 * For APG Examples, the link text format is "APG Example: EXAMPLE_TITLE" where EXAMPLE_TITLE is the text of the link to the example on the [APG Index page](https://www.w3.org/WAI/ARIA/apg/example-index/).
 * For `refId` of `reference`, the link text format is "Test Case Page for PLAN_TITLE" where PLAN_TITLE is the text in the `value` column for the `title` `refId`.
-* For refId` of `developmentDocumentation`, the link text format is "Development documentation for PLAN_TITLE test plan" where PLAN_TITLE is the text in the `value` column for the `title` `refId`.
+* For `refId` of `developmentDocumentation`, the link text format is "Development documentation for PLAN_TITLE test plan" where PLAN_TITLE is the text in the `value` column for the `title` `refId`.
 
 The convention for `aria` type references is to repeat the `refId` in the `linkText` column. Because the `tests/support.json` file specifies `ARIA Specification` for the second part of the link text, the complete link text will be, for example, `checkbox ARIA Specification`.
 
@@ -581,17 +581,11 @@ key alias | A property name in the `keyAliases` object in `commands.json`
 modifier alias | A property name in the `modifierAliases` object in `commands.json`
 
 To translate a value into HTML content:
-
-<ol>
-  <li>For each command:
-    <ol style="list-style-type: upper-alpha">
-      <li>Replace any tokens that are key or modifier aliases with their values from <code>keyAliases</code> and <code>modifierAliases</code>.</li>
-      <li>Replace each modifier and key token with <code>"<kbd>" + tokenValue + "</kbd>"</code> where `tokenValue` is the value of the property for each token.</li>
-      <li>Throw an error for any token that does not have a matching key name in any object.</li>
-    </ol>
-  </li>
-  <li>Replace the space separating each command in a command sequence with the string <code>" then "</code>.</li>
-</ol>
+1. For each command:
+    1. Replace any tokens that are key or modifier aliases with their values from <code>keyAliases</code> and <code>modifierAliases</code>.
+    1. Replace each modifier and key token with `<kbd> + tokenValue + </kbd>` where tokenValue is the value of the property for each token.
+    1. Throw an error for any token that does not have a matching key name in any object.
+1. Replace the space separating each command in a command sequence with the string `" then "`.
 
 For example, given the value `vo+shift+down down`, the above steps are as follows.
 
@@ -631,7 +625,7 @@ Here are some examples of conditions for potential validation checks to ensure t
     * Must not start or end with punctuation.
     * Must be unique. 
     * Provide the list of valid values; all `assertionId` values in other files must exist in this column.
-1. Values in the `priority` column of assertions.csv` must be in the set `[1-3]`.
+1. Values in the `priority` column of `assertions.csv` must be in the set `[1-3]`.
 1. Values in the `assertionStatement` column of `assertions.csv`:
     * Must contain at least 3 words.
     * Must be unique after converting to lowercase and removing white space.
