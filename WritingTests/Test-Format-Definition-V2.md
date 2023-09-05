@@ -481,8 +481,8 @@ If the type is `metadata`, the text in this column is the complete link text for
 Conventions for metadata link text are:
 * For APG design patterns, the link text format is "APG pattern: PATTERN_TITLE" where PATTERN_TITLE is the text of the link to the pattern on the [APG patterns page](https://www.w3.org/WAI/ARIA/apg/patterns/).
 * For APG Examples, the link text format is "APG Example: EXAMPLE_TITLE" where EXAMPLE_TITLE is the text of the link to the example on the [APG Index page](https://www.w3.org/WAI/ARIA/apg/example-index/).
-* For `refId` of `reference`, the link text format is "Test Case Page for PLAN_TITLE" where PLAN_TITLE is the text in the `value`` column for the `title` `refId`.
-* For refId` of `developmentDocumentation`, the link text format is "Development documentation for PLAN_TITLE test plan" where PLAN_TITLE is the text in the `value`` column for the `title` `refId`.
+* For `refId` of `reference`, the link text format is "Test Case Page for PLAN_TITLE" where PLAN_TITLE is the text in the `value` column for the `title` `refId`.
+* For refId` of `developmentDocumentation`, the link text format is "Development documentation for PLAN_TITLE test plan" where PLAN_TITLE is the text in the `value` column for the `title` `refId`.
 
 The convention for `aria` type references is to repeat the `refId` in the `linkText` column. Because the `tests/support.json` file specifies `ARIA Specification` for the second part of the link text, the complete link text will be, for example, `checkbox ARIA Specification`.
 
