@@ -38,7 +38,15 @@ Specifications for the information contained in each column are defined in the f
 
 Camel case string that identifies the test.
 
-Allowed characters are `a-z`, `0-9`, and dash ("-").
+The testId should:
+* Only include characters `a-z`, `0-9`, and dash ("-").
+* Be generated from the `testTitle` by removing extraneous words, shortening some common words (e.g., navigate to nav), converting to lowercase, capitalizing the first letter of the second and subsequent words, and removing spaces and punctuation.
+
+Examples:
+* navForwardsToSlider
+* navBackToSlider
+* reqInfoAboutSlider
+* incrementSliderOneStep
 
 ### `title`
 
@@ -70,7 +78,7 @@ The above guidance is not intended to provide an exclusive or exhaustive list.
 
 ### `presentationNumber`
 
-A positive integer that controls the order of presentation of tests in the test runner and reports. By default, tests will be presented in ascending order using the values in this column.
+A positive number that controls the order of presentation of tests in the test runner and reports. By default, tests will be presented in numerical ascending order using the values in this column, i.e., the values are `Number`, not `String`, primatives when sorted.
 
 The values in this column allow the test author to specify any order for the tests. Thus,  when a new test is added, it can be placed anywhere in the sequence.
 
@@ -99,9 +107,9 @@ a space-separated list of assertionId values that specify which assertions to in
 
 Example: 
 
-`role name value128 orientation`
+`roleSlider nameRed value128 horizontalOrientation`
 
-This specifies that four assertions with `assertionId` values of `role`, `name`, `value128`, and `orientation` should be included in this test, and that they should be presented in that order.
+This specifies that four assertions with `assertionId` values of `roleSlider`,` `nameRed`,` `value128`,` and `horizontalOrientation` should be included in this test, and that they should be presented in the test runner and reports in that order.
 
 It is possible to override the assertion priority that is specified in `assertions.csv` with the syntax:
 
@@ -109,7 +117,7 @@ It is possible to override the assertion priority that is specified in `assertio
 
 For example, to specify that the `orientation` assertion in the above example should be reduced to a "MAY-have behavior" for a given test, it would be written as:
 
-`role name value128 3:orientation`
+`roleSlider nameRed value128 3:horizontalOrientation`
 
 Generally speaking, the priority of an assertion should be the same for all tests, so overriding assertion priority in this file should be unusual. It is not common that an assertion should have a given priority in one test and a different priority in another test.
 
@@ -130,7 +138,17 @@ Specifications for the information contained in each column are defined in the f
 
 Camel case string that identifies the assertion.
 
-Allowed characters are `a-z`, `0-9`, and dash ("-").
+the assertionId should:
+* Only include characters `a-z`, `0-9`, and dash ("-").
+* Be generated from the `assertionStatement` by removing extraneous words (e.g., 'conveyed'), shortening some common words, converting to lowercase, capitalizing the first letter of the second and subsequent words, and removing spaces and punctuation.
+
+Examples:
+* roleMenubar
+* menubarNameTextFormatting
+* menuItemNameFont
+* availabilityOfSubmenu
+* position1InMenu
+* menuContains3Items
 
 ### `priority`
 
@@ -159,10 +177,10 @@ Assertions should be written such that:
 * Each assertion can fail or pass independently of other assertions.
 * Most are written in the form "attribute-name 'attribute-value' is conveyed". Some may be written in form "AT verb  action".
 * The first word is capitalized and there is no punctuation at the end.
-* If a value is specified, the value is enclosed in single-quote characters.
+* If a value is specified, the value is enclosed in single-quote characters, e.g., name 'Red', position '1'.
 * The assertion provides precise expectations using terms from the example test case. For example, if asserting the name of a checkbox is conveyed, and the accessible name of the checkbox is "Lettuce", then the assertion should be written as: "Name 'Lettuce' is conveyed".
 
-Example assertions:
+Example assertion statements:
 * Role 'menubar' is conveyed
 * Menubar name 'Text Formatting' is conveyed
 * Menu item name 'Font' is conveyed
@@ -255,7 +273,11 @@ For example:
 
 ### `refIds`
 
-A space-separated list of the names of ARIA roles, states, or properties covered by the assertion. Typically, an assertion should cover only one ARIA attribute. Some assertions will not have a value in this column, e.g, an assertion related to screen readers automatically switching from reading mode to interaction mode.
+A space-separated list of refId values defined in `references.csv`.
+
+The refId values designate references to the ARIA or HTML-AAM specification covered by the assertion. Typically, an assertion should cover only one ARIA or HTML feature. Some assertions will cover a behavior that is not described by any specification, so this cell will be blank in those rows.
+
+The convention for ARIA attributes is that the `refId` is equivalent to the ARIA attribute, e.g., `slider` or `aria-orientation`. For HTML-AAM mappings, it is a good idea to avoid ambiguity by using a `refId` that includes the string `html`, e.g., `htmlButton`, or `htmlLink`.
 
 ## `AT_KEY-commands.csv` (Example: `voiceover_macos-commands.csv`)
 
@@ -304,7 +326,7 @@ There are 4 types of tokens defined in `commands.json`:
 * keys, e.g., `a`, `b`, `c`, `0`, `1`, `2`, `dash`, `delete`
 * key aliases, e.g., `del`
 
-There as an object in `commands.json` for each type of token. The tokens need to be equivalent to a key name of one of the properties in one of those four objects. The values of those properties are the display strings for the commands.
+There as an object in `commands.json` for each type of token. The tokens need to be equivalent to a property name of one of the properties in one of those four objects. The values of those properties are the display strings for the commands.
 
 The format of a command token string is:
 * The string starts with zero or more modifier alias tokens that are joined by a plus.
@@ -319,7 +341,7 @@ A value is specified in this column if it is necessary for the tester to ensure 
 
 The only type of settings that should be specified in this column are settings where it is typical for users to frequently change them while working. In some cases, they are changed automatically by the command being tested. The motivating use case for this parameter is to describe whether or not a screen reader reading cursor must be active before the command is executed.
 
-Each setting specified in this column must correspond to the name of a key in the `settings` object contained in the relevant object in the `ats` array in `tests/support.json`. For example, if the setting `virtualCursor` is specified in a file named `jaws-commands.csv`, then `tests/support.json` must contain:
+Each setting specified in this column must correspond to the name of a property in the `settings` object contained in the relevant object in the `ats` array in `tests/support.json`. For example, if the setting `virtualCursor` is specified in a file named `jaws-commands.csv`, then `tests/support.json` must contain:
 
 ~~~
     {
@@ -348,9 +370,9 @@ Each setting specified in this column must correspond to the name of a key in th
 
 A space-separated list of assertion priority exceptions in the form `NEW_PRIORITY:assertionId`. An assertion can be removed from a command by setting its priority to 0.
 
-For example, to specify that the priority of an assertion with assertionId `role` should be set to `2` and that assertion with assertionId `interactionOn` should not be evaluated for a command, the value in this column for that command would be:
+For example, to specify that the priority of an assertion with assertionId `roleSlider` should be set to `2` and that assertion with assertionId `interactionOn` should not be evaluated for a command, the value in this column for that command would be:
 
-`2:role 0:interactionOn`
+`2:roleSlider 0:interactionOn`
 
 This is particularly useful for testing automatic switching from reading to interaction for JAWS and NVDA. They are expected to automatically switch settings when certain navigation and interaction commands are executed and not switch settings when other commands are used. Similarly, VoiceOver does not automatically change settings while navigating, so such assertions do not apply to voiceOver commands.
 
@@ -358,7 +380,7 @@ If assertion `interactionOn` stated that the screen reader switched mode from re
 
 ### `presentationNumber`
 
-An integer specifying the presentation order of commands for a test.
+A positive number that controls the order of presentation of commands in the test runner and reports. By default, commands within a test will be presented in numerical ascending order using the values in this column, i.e., the values are `Number`, not `String`, primatives when sorted.
 
 This value controls:
 * The order in which commands are presented in the test plan and reports where under each test, there is a heading for each command within that test.
@@ -395,7 +417,7 @@ Examples:
 
 This file provides values for various elements of reference information used when building the test. It contains two kinds of information:
 * Metadata about the test plan, e.g., author, test case URI, etc.
-* URIs for specifications of ARIA attributes specified in the `refIds` column in the `assertions.csv` file.
+* URIs for specifications of ARIA attributes and HTML API accessibility mappings specified in the `refIds` column in the `assertions.csv` file.
 
 Note that:
 * It is located in the directory `tests/PLAN_DIRECTORY/data`.
@@ -418,14 +440,20 @@ The following is a list of `refId`s that are often included:
 * `designPattern`: Refers to an APG design pattern if relevant.
 * `developmentDocumentation`: used for the GitHub issue that documents development of a test plan.
 * Names of ARIA roles, states, and properties: Each `refId` in `assertions.csv` must have a corresponding row in this file. Examples: `button` or `aria-pressed`
+* `htmlElement` where `Element` is the name of an HTML element that has an HTML-AAM specification covered by an assertion, `htmlButton`, `htmlLink`. Note: `Link` is used instead of `A` for eadability in this example. The refId does not need to specify the exact name. The `value` and `linkText` columns control the lookup of the specification URL and presentation of the link.
 
 ### `type`
 
-A string indicating the type of reference. It may have one of two values:
+A string indicating the type of reference. It may have one of three values:
 * `metadata`: Indicates the `refId` is for information that applies to all tests in the plan.
-* `specification`: Indicates that the refId is for a W3C specification, e.g. ARIA spec. Could be HTML spec in the future as well.
+* `aria`: Indicates that the refId is for an ARIA attribute specification.
+* `htmlAam`: Indicates the refId is for an HTML element mapping specification.
 
-This column controls where the reference information is displayed in the test plan review page. It is also used for validating data.
+This column controls:
+* Where the reference information is displayed in the test plan review page.
+* Where the test plan builder will look for the URL to a specification.
+
+Specification URL values are defined in the `references` object in `tests/support.json` for the `aria` and `htmlAam` types. Requirements are described below in the description of the `value` column.
 
 ### value
 
@@ -441,11 +469,86 @@ refId | type | Value Description | Example Value
 `example` | `metadata` | URI of APG page containing the specific example implementation covered by the test plan | https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox/
 `designPattern` | `metadata` | URI of the APG design pattern related to the test plan example | https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/
 `developmentDocumentation` | `metadata` | URI of GitHub issue that documents development of the test plan | https://github.com/w3c/aria-at/issues/156
-ARIA attribute name e.g., `checkbox` | `specification` | Unversioned URI of the ARIA specification for the role, state, or property | https://www.w3.org/TR/wai-aria/#checkbox
+ARIA attribute reference, e.g., `checkbox` | `aria` | Property name in the `fragmentIds` object in the `aria` object in the `references` object in `tests/support.json` | `checkbox`
+HTML-AAM specification reference, e.g., htmlButton | htmlAam | Property name in the `fragmentIds` object in the `htmlAam` object in the `references` object in `tests/support.json` | `button`
 
 ### `linkText`
 
-Specify when there is a URI in the value column. This is used when making a link from the URI in the value column.
+Text used in the calculation of link text for references that generate links, e.g., example, designPattern, developmentDocumentation, and specifications.
+
+If the type is `metadata`, the text in this column is the complete link text for the link. If the type is `aria` or `htmlAam` the link text is a combination of text from this column and the corresponding `linkText` property in `support.json`. Calculation of link text and `href` values for links is specified in the following section.
+
+Conventions for metadata link text are:
+* For APG design patterns, the link text format is "APG pattern: PATTERN_TITLE" where PATTERN_TITLE is the text of the link to the pattern on the [APG patterns page](https://www.w3.org/WAI/ARIA/apg/patterns/).
+* For APG Examples, the link text format is "APG Example: EXAMPLE_TITLE" where EXAMPLE_TITLE is the text of the link to the example on the [APG Index page](https://www.w3.org/WAI/ARIA/apg/example-index/).
+* For `refId` of `reference`, the link text format is "Test Case Page for PLAN_TITLE" where PLAN_TITLE is the text in the `value`` column for the `title` `refId`.
+* For refId` of `developmentDocumentation`, the link text format is "Development documentation for PLAN_TITLE test plan" where PLAN_TITLE is the text in the `value`` column for the `title` `refId`.
+
+The convention for `aria` type references is to repeat the `refId` in the `linkText` column. Because the `tests/support.json` file specifies `ARIA Specification` for the second part of the link text, the complete link text will be, for example, `checkbox ARIA Specification`.
+
+The convention for `htmlAam` type references is to specify `linkText` of "HTML ELEMENT_NAME", e.g., "HTML button". Because `tests/support.json` specifies "Accessibility API Mapping" for the second portion of the link text, the complete link text would be, for example, "HTML button Accessibility API Mapping".
+
+## Reference link calculation
+
+The way the `href` values and text for links to references is derived from the `references.csv` data depends on the reference type.
+
+If the type is `metadata`, the `value` column provides the  `href` value and the `linkText` column provides the complete text. Note that for `refId` = `reference`, the `value` is a a partial relative URL to content that wil be hosted by the app, but for all other `metadata` references, the `value` is a complete URL.
+
+Example:
+* `refId` = `example`
+* `type` = `metadata`
+* `value` = `https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox/`
+* `linkText` = `APG Example: Checkbox (Two State)`
+
+Result:
+
+`<a href="https://www.w3.org/WAI/ARIA/apg/patterns/checkbox/examples/checkbox/">APG Example: Checkbox (Two State)</a>`
+
+If the reference type is `aria`:
+
+~~~
+href = supportJSON.references.aria.baseUrl + supportJSON.references.aria.fragmentIds[referencesValue]
+
+text = `${referenceLinkText} ${supportJSON.references.aria.linkText}`
+~~~
+
+Where:
+* `supportJSON` refers to the object in `tests/support.json`.
+* `referenceValue` refers to the value in the `value` column of the `references.csv` file.
+* `referenceLinkText` refers to the value in the `linkText` column of the `references.csv` file.
+
+Example:
+* `refId` = `checkbox`
+* `type` = `aria`
+* `value` = `checkbox`
+* `linkText` = `checkbox`
+
+Result:
+
+`<a href="https://www.w3.org/TR/wai-aria/#checkbox">checkbox ARIA Specification</a>`
+
+If the reference type is `htmlAam`:
+
+~~~
+href = supportJSON.references.htmlAam.baseUrl + supportJSON.references.htmlAam.fragmentIds[referencesValue]
+
+text = `${referenceLinkText} ${supportJSON.references.htmlAam.linkText}`
+~~~
+
+Where:
+* `supportJSON` refers to the object in `tests/support.json`.
+* `referenceValue` refers to the value in the `value` column of the `references.csv` file.
+* `referenceLinkText` refers to the value in the `linkText` column of the `references.csv` file.
+
+Example:
+* `refId` = `htmlLink`
+* `type` = `htmlAam`
+* `value` = `a`
+* `linkText` = `HTML Hyperlink`
+
+Result:
+
+`<a href="https://www.w3.org/TR/html-aam-1.0/#el-a">HTML Hyperlink Accessibility API Mapping</a>`
 
 ## `commands.json` processing: Building strings for command display
 
@@ -515,7 +618,7 @@ Here are some examples of conditions for potential validation checks to ensure t
     * Must start with an uppercase letter.
     * Must end with a period.
     * Must be unique after converting to lowercase and removing white space.
-1. Values in the `presentationNumber` column in `tests.csv` must be unique integers that are `>=0`.
+1. Values in the `presentationNumber` column in `tests.csv` must be unique numbers that are `>=0`.
 1. The `setupScript` values in `tests.csv` must be present in the `setupScript` column of `scripts.csv`.
 1. The values in the `assertions` column in `tests.csv`:
     * Must not be empty after removing white space.
@@ -548,14 +651,14 @@ Here are some examples of conditions for potential validation checks to ensure t
     * Plus characters must have an alphanumeric character on both sides.
 1. Each space-separated Value in the `settings` column of `*-commands.csv` files:
     * Must contain only characters in the set `[A-Za-z0-9-]`.
-    * Must match a key name in the corresponding `settings` object in `support.json`.
+    * Must match a property name in the corresponding `settings` object in `support.json`.
 1. Values in the `assertionExceptions` column of `*-commands.csv` files:
     * May be NULL after removing white space.
     * If not NULL, each space-separated string must match the pattern `([0-3]:)?(\w+)`. The first capturing group represents an optional priority prefix.
     * Each space-separated token must exist in the `assertionId` column of `assertions.csv`. Comparison must be made after stripping away any priority prefixes.
     * Each space-separated token must be unique. Comparison must be made after stripping away any priority prefixes, e.g., `1:role 2:role` is an error.
 1. Values in the `presentationNumber` column of `*-commands.csv` files:
-    * Must be an integer that is `>=0`.
+    * Must be a number that is `>=0`.
     * Values do not have to be unique. Ideally, values are unique within a set of rows that all start with the same `testId`.
 1. Values in the `setupScript` column in `scripts.csv`:
     * Must be unique.
@@ -569,14 +672,16 @@ Here are some examples of conditions for potential validation checks to ensure t
     * Must contain at least one alphanumeric character.
     * Must not start or end with punctuation.
     * Must be unique. 
-    * Provide the list of valid values; all `refId`` values in other files must exist in this column.
+    * Provide the list of valid values; all `refId` values in other files must exist in this column.
     * Two of the values must be `reference` and `example`. Throw an error if either are missing.
 1. The values in the `type` column of `references.csv`:
     * Must not be null.
-    * Must be either `metadata` or `specification`.
+    * Must be one of `metadata`, `aria` or `htmlAam`.
 1. The values in the `value` column of `references.csv`:
     * Must not be null.
-    * If the `type` is `specification`, then the value must be a valid URI that starts with `https://www.w3.org/TR/`.
+    * If the `type` is `aria`, then the value must be a property name in the fragmentIds object in the aria object in the references object in support.json.
+    * If the `type` is `htmlAam`, then the value must be a property name in the fragmentIds object in the htmlAam object in the references object in support.json.
 1. The values in the `linkText` column of `references.csv`:
-    * Must not be null if the value column contains a URI.
+    * Must not be null if the type is `metadata` and the value column contains a URI.
+    * Must not be null if the type is `aria` or `htmlAam`.
     * If not null, must not start or end with punctuation characters.
