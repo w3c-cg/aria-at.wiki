@@ -109,7 +109,7 @@ Example:
 
 `roleSlider nameRed value128 horizontalOrientation`
 
-This specifies that four assertions with `assertionId` values of `roleSlider`,` `nameRed`,` `value128`,` and `horizontalOrientation` should be included in this test, and that they should be presented in the test runner and reports in that order.
+This specifies that four assertions with `assertionId` values of `roleSlider`,`nameRed`, `value128`, and `horizontalOrientation` should be included in this test, and that they should be presented in the test runner and reports in that order.
 
 It is possible to override the assertion priority that is specified in `assertions.csv` with the syntax:
 
