@@ -1,4 +1,4 @@
-## Agenda for August 24, 2023 Community Group Meeting
+## Agenda for August 30, 2023 Community Group Meeting
 
 ### Review agenda and next meeting dates
 
