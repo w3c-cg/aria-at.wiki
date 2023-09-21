@@ -3,8 +3,8 @@
 ### Review agenda and next meeting dates
 
 * Requests for changes to agenda?
-* Next AT Driver subgroup meeting on Monday ...
 * Next CG Meeting: Thursday October 5
+* Next AT Driver subgroup meeting on Monday October 9
 
 ### Changes to unexpected behavior data collection and reporting
 
