@@ -14,6 +14,10 @@
 
 [Data Integrity Strategy for Reports · Issue #689 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/689)
 
+### Generating reports for specific AT/Browser versions
+
+[Update test queue to support generating reports that require a specific AT or browser version · Issue #791 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/791)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2023/09/27-aria-at-minutes.html)
