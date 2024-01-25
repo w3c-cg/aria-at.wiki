@@ -10,9 +10,10 @@
 * Last meeting with Vispero on January 24.
 * Share updates from that meeting.
 
-### Toggle button role issue
+### Toggle button test issues
 
-[placeholder]
+* [Issue 1031: Toggle Button Test plan, V23.12.14: Shouldn't role be 'Toggle Button' instead of 'button'](https://github.com/w3c/aria-at/issues/1031)
+* [Issue 1030: Feedback: "Navigate backwards to a pressed toggle button" (Toggle Button, Test 12, V23.12.14)](https://github.com/w3c/aria-at/issues/1030)
 
 ### Test queue planning
 
