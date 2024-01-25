@@ -21,6 +21,7 @@
 * Thank you! Refactored alert, button, and link in candidate review!
 * Plan radio testing
 * [Preview of draft: Radio Group Example Using aria-activedescendant Test Plan | For Pattern: radiogroup-aria-activedescendant](https://deploy-preview-1015--aria-at.netlify.app/review/radiogroup-aria-activedescendant)
+* [Refactor Radio Group Using aria-activedescendant test plan to V2 test format by IsaDC · Pull Request #1015 · w3c/aria-at](https://github.com/w3c/aria-at/pull/1015)
 
 ### NVDA automation in production
 
