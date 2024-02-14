@@ -5,8 +5,7 @@
 * Next meeting: February 22
 * Requests for changes to agenda?
 
-##
-# Automation subgroup meeting planning
+### Automation subgroup meeting planning
 
 * Discuss schedule for automation meetings
 * Decision: use pole?
