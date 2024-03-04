@@ -26,6 +26,8 @@ Resource | Description
 --- | ---
 [ARIA-AT App](https://aria-at.w3.org) | Review and run AT tests and access the resulting AT interoperability reports.
 [Running a Test Plan](Running-a-Test-Plan) | Guide for running manual tests
+[Test Format V1 Definition](https://github.com/w3c/aria-at/wiki/Test-Format-V1-Definition) | Rules for writing content for v1 test format files
+[Test Format V2 Definition](https://github.com/w3c/aria-at/wiki/Test-Format-Definition-V2) | Rules for writing content for v2 test format files
 [aria-at repository (this repository)](https://github.com/w3c/aria-at/) | Source of AT tests
 [Public Mailing List](https://lists.w3.org/Archives/Public/public-aria-at/) | W3C list serve list for the ARIA-ATcommunity group
 [at-driver repository](https://github.com/w3c/at-driver) | Source for drafts of the AT Driver specification
