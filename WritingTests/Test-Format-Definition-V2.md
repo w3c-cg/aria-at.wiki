@@ -1,12 +1,13 @@
 # ARIA-AT Test Format V2: Definition and Processing
 
-## Usage notes
+## Usage notes and change history
 
 **NOTE:**
 * This page provides specifications useful for both test writing and test file processing.
-Test Format V2 replaces [[Test Format V1 Definition]] for new versions of test plans starting September 2023.
+* Test Format V2 replaces [[Test Format V1 Definition]] for new versions of test plans starting September 2023.
 * The [ARIA-AT web site](https://aria-at.w3.org/) will continue to support the display of test plans and reports in the V1 format.
 * Development of V2 of the test format is documented in [ARIA-AT issue 974](https://github.com/w3c/aria-at/issues/974).
+* Mar 10, 2024: This page has been updated to document the enhancement described in [issue 1039](https://github.com/w3c/aria-at/issues/1039) and implemented in [pull request 1042](https://github.com/w3c/aria-at/pull/1042).
 
 ## Overview of test files
 
@@ -119,6 +120,20 @@ For example, to specify that the `orientation` assertion in the above example sh
 
 `roleSlider nameRed value128 3:horizontalOrientation`
 
+It is possible to set an assertion priority to 0 for a test, which means that the assertion will not be listed as an assertion for this test unless a commands file overrides the 0 priority.
+
+`roleSlider nameRed value128 0:horizontalOrientation`
+
+In this scenario, the `horizontalOrientation` assertion will not be included for any commands unless there is a command in a commands file that as an assertion exception that sets priority of 1, 2, or 3 for that command.
+
+Specifying a 0-priority for an assertion in `tests.csv` is most useful in scenarios where nearly all commands are expected to provide behavior `A1` but there is one command where behavior`A2` is expected.
+For example, when navigating backward into a radio group where none of the radio buttons are checked with a screen reader, most commands are expected to move the reading cursor to the last radio. However, `Shift+Tab` is expected to move the reading cursor to the first radio. In this case, we could have:
+
+1. The  `assertions` column in `tests.csv` with: `roleGroup nameGroupPizzaCrust roleRadio nameThinCrust 0:nameRegularCrust stateRadioUnchecked positionRadio3 0:positionRadio1 numberRadioButtonsGroup3 0:interactionModeEnabled`
+2. The `assertionExceptions` column in `*-commands.csv` for the `Shift+Tab` command with: `0:nameThinCrust 1:nameRegularCrust 0:positionRadio3 2:positionRadio1`
+
+This enables the `Shift+Tab` command to have assertions in the same order as other commands but to have different values for the name and position assertions. The behaviors that are unique to `Shift+Tab` are specified as 0-priority in the tests.csv file. This puts them in the correct sequence when they are overridden in commands.csv. Then, in commands.csv, for the `Shift+Tab` command, the behaviors that are not expected for `Shift+Tab` are set to 0 priority and the behaviors that are expected are given a non-0 priority.
+
 Generally speaking, the priority of an assertion should be the same for all tests, so overriding assertion priority in this file should be unusual. It is not common that an assertion should have a given priority in one test and a different priority in another test.
 
 More details about assertion priority syntax are provided below in the description of `assertions.csv`.
@@ -178,15 +193,15 @@ Assertions should be written such that:
 * Most are written in the form "attribute-name 'attribute-value' is conveyed". Some may be written in form "AT verb  action".
 * The first word is capitalized and there is no punctuation at the end.
 * If a value is specified, the value is enclosed in single-quote characters, e.g., name 'Red', position '1'.
-* The assertion provides precise expectations using terms from the example test case. For example, if asserting the name of a checkbox is conveyed, and the accessible name of the checkbox is "Lettuce", then the assertion should be written as: "Name 'Lettuce' is conveyed".
+* The assertion provides precise expectations using terms from the example test case. For example, if asserting the name of a checkbox is conveyed, and the accessible name of the checkbox is "Lettuce", then the assertion should be written as: "Name of the checkbox, 'Lettuce', is conveyed".
 
 Example assertion statements:
-* Role 'menubar' is conveyed
-* Menubar name 'Text Formatting' is conveyed
-* Menu item name 'Font' is conveyed
+* Role, 'menubar', is conveyed
+* Name of the menubar, 'Text Formatting', is conveyed
+* Menu item name, 'Font', is conveyed
 * Availability of a submenu is conveyed
-* Position '1' of the item in the menu is conveyed
-* Menu contains a total of '3' items is conveyed
+* Position of the item in the menu, '1' is conveyed
+* Number of items in the menu, '3', is conveyed
 
 It is possible to write assertions that are rendered with AT-specific language. This reduces how often people reading reports need to learn ARIA-AT terms that are used to describe AT features in a generic way, e.g., "reading cursor" or "application focus". It also helps avoid misunderstandings when communicating with AT developers.
 
@@ -251,13 +266,11 @@ Some examples are:
 
 assertionStatement|assertionPhrase
 --- | ---
-Role 'slider' is conveyed|convey role 'slider'
-Name 'Red' is conveyed|convey name 'Red'
-Value '128' is conveyed|convey value '128'
-Orientation 'horizontal' is conveyed|convey 'horizontal' orientation
-Minimum value '0' is conveyed|convey minimum value '0'
-Maximum value '255' is conveyed|convey maximum value '255'
-Screen reader switched from reading mode to interaction mode\|{screenReader} switched from {readingMode} to {interactionMode}|switch from reading mode to interaction mode\|switch from {readingMode} to {interactionMode}
+Role 'radio button' is conveyed | convey role 'radio button'
+Name of the radio button, 'Deep dish', is conveyed | convey name of the radio button, 'Deep dish'
+Number of radio buttons in the group, 3, is conveyed | convey number of radio buttons in the group, 3
+Position of the radio button, 1, is conveyed | convey position of the radio button, 1
+Change in state of the radio button to 'checked' is conveyed | convey change in state of the radio button to 'checked'
 
 The assertion phrases:
 *  start with a lower case letter.
@@ -275,7 +288,7 @@ For example:
 
 A space-separated list of refId values defined in `references.csv`.
 
-The refId values designate references to the ARIA or HTML-AAM specification covered by the assertion. Typically, an assertion should cover only one ARIA or HTML feature. Some assertions will cover a behavior that is not described by any specification, so this cell will be blank in those rows.
+The refId values designate references to the ARIA or HTML-AAM specifications that are related to the asserted behavior. Some assertions will cover a behavior that is not described by any specification, so this cell will be blank in those rows.
 
 The convention for ARIA attributes is that the `refId` is equivalent to the ARIA attribute, e.g., `slider` or `aria-orientation`. For HTML-AAM mappings, it is a good idea to avoid ambiguity by using a `refId` that includes the string `html`, e.g., `htmlButton`, or `htmlLink`.
 
@@ -370,13 +383,13 @@ Each setting specified in this column must correspond to the name of a property 
 
 A space-separated list of assertion priority exceptions in the form `NEW_PRIORITY:assertionId`. An assertion can be removed from a command by setting its priority to 0.
 
-For example, to specify that the priority of an assertion with assertionId `roleSlider` should be set to `2` and that assertion with assertionId `interactionOn` should not be evaluated for a command, the value in this column for that command would be:
+For example, to specify that the priority of an assertion with assertionId `groupBoundary` should be reduced to `3` for a particular command, the value in this column for that command would be:
 
-`2:roleSlider 0:interactionOn`
+`3:groupBoundary`
 
 This is particularly useful for testing automatic switching from reading to interaction for JAWS and NVDA. They are expected to automatically switch settings when certain navigation and interaction commands are executed and not switch settings when other commands are used. Similarly, VoiceOver does not automatically change settings while navigating, so such assertions do not apply to voiceOver commands.
 
-If assertion `interactionOn` stated that the screen reader switched mode from reading to interaction, this column would need to include the value `0:interactionOn` in the rows for tests that include that assertion with commands that would not be expected to cause the change in screen reader state.
+To specify that an assertion with id `interactionModeEnabled` should have a priority of `2` for a given command, the command could have an `assertionException` of `2:interactionModeEnabled`. If the priority of the `interactionModeEnabled` assertion is set to `0` in tests.csv, then this assertion will only be listed for commands that override the `0` priority.
 
 ### `presentationNumber`
 
