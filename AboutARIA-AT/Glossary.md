@@ -31,11 +31,18 @@ An assertion specifies an assistive technology behavior that is expected when a 
 
 ### Assertion Priority
 
-Specifies whether an assertion is “Required” or “optional”.
+Specifies the requirement level of an assertion (MUST, SHOULD, or MAY).
 
-The ARIA--AT project attempts to define  assistive technology behaviors necessary for an accessibility semantic to provide the perceivability, operability, or understandability intended for that semantic by the ARIA specification. Assertions that describe necessary behaviors are given a priority of "Required." The ARIA-AT community group seeks consensus on required assertions from all effected assistive technology  developers as well as community group members.
+The ARIA-AT assertion priority indicates which one of the following three levels of requirements is expressed by an assertion. While ARIA-AT tests are not directly associated with a normative specification, the requirement levels are modeled after [Key words defined by RFC 2119 for indicating requirement levels](https://www.rfc-editor.org/rfc/rfc2119.txt). This alignment could thus be used as the basis for developing a specification in the future.
 
-In addition, the project intends to promote assistive technology support for additional behaviors  that the community recognizes as very helpful ways of improving perceivability, understandability, oroperability when a specific accessibility semantic is present in the context defined by a specific test case. Assertions that describe behaviors that may be helpful but may not be recognized as necessary by all assistive technology developers are given a priority of "Optional."
+1. MUST: The assertion is an absolute requirement. The command or event being tested MUST result in the behavior described by the assertion. Failure to do so could **block** users of the command from perceiving, understanding, or operating the type of content represented by the test case.
+1. SHOULD: The assertion is a strongly recommended requirement. The command or event being tested SHOULD result in the behavior described by the assertion. Failure to do so is likely to impede users of the command from perceiving, understanding, or operating the type of content represented by the test case. There may exist valid reasons in particular circumstances to ignore this assertion, but the full implications must be understood and carefully weighed before choosing a different course.
+1. MAY: The assertion is truly optional. The command or event being tested MAY result in the behavior described by the assertion. Failure to do so is not likely to impede users of the command from perceiving, understanding, or operating the type of content represented by the test case. One assistive technology (AT) vendor may choose to provide the asserted behavior because a particular marketplace requires it or because the vendor feels that it enhances the product while another vendor may omit the same behavior.
+
+**NOTE:** Assessment of impact on users is generally based on the following assumptions:
+1. The AT user does not possess a specific skill level, i.e., may be a novice user of the AT.
+1. Default AT configuration is being used unless otherwise specified by the test.
+1. AT may provide configuration options that enable users to change any of the behaviors asserted by  a test.
 
 ### Expected User Setting
 
