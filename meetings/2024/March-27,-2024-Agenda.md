@@ -25,6 +25,10 @@ Set schedule and make assignments for missing draft review runs.
 
 [Update test queue to support generating reports that require a specific AT or browser version · Issue #791 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/791)
 
+### Define assertion verdicts
+
+[Define assertion verdicts in glossary · Issue #1050 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1050)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2024/03/27-aria-at-minutes.html)
