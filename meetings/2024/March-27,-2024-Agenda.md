@@ -11,11 +11,11 @@ Plan to deploy fixes on Monday April 1:
 1. [Issue 973: Candidate review start date is errantly reset when a test plan advances to candidate](https://github.com/w3c/aria-at-app/issues/973)
 1. [Issue 799: Cannot view reports for draft test plans](https://github.com/w3c/aria-at-app/issues/799): See comment about incorrect status calculation.
 
-### First 4 refactored test plans in candidate review!
+### Resolve conflicts in toggle button results
 
-Important milestone! Thank you!
-
-Alert, command button, link, and toggle button have been successfully refactored into the new test format and advanced to candidate review.
+For NVDA, we have conflicts in results for the tests:
+* Test 5: Request information about a not pressed toggle button
+* Test 6: Request information about a pressed toggle button
 
 ### Radio test plan
 
