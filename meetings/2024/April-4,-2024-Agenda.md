@@ -20,12 +20,9 @@ Progress:
 
 ### Radio test plan
 
+* Target completion: April 10
 * Check in on testing progress.
 * How to unstall bot run with two tests in queue.
-
-### Define assertion verdicts
-
-[Define assertion verdicts in glossary · Issue #1050 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1050)
 
 ## Meeting Resources
 
