@@ -9,15 +9,9 @@
 
 Goal: 6 recommended plans by June 30
 
-4 plans in candidate review: alert, command button, link, toggle button
-
-Radio test plan in draft review.
+5 plans in candidate review: alert, command button, link, toggle button, radio group
 
 Modal dialog is next.
-
-### Radio test plan
-
-Resolve conflicts in NVDA testing.
 
 ### Enhancements to APG support tables
 
