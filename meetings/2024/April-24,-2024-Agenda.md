@@ -11,6 +11,9 @@ Goal: 6 recommended plans by June 30
 
 5 plans in candidate review: alert, command button, link, toggle button, radio group
 
+PR to close issue 1032 (alert role priority):
+[Alert Test Plan: Change alert role assertion priority from "SHOULD to MAY by mcking65 · Pull Request #1054 · w3c/aria-at](https://github.com/w3c/aria-at/pull/1054)
+
 Modal dialog is next.
 
 ### Enhancements to APG support tables
