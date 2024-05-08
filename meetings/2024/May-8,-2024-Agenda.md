@@ -20,6 +20,16 @@ Goal: 6 recommended plans by June 30
 * Any questions?
 * Is May 17 completion possible?
 
+### Menu button feedback
+
+Discuss incorporating changes into action menu button test plan based on
+[Feedback: "Navigate to the first item in a menu" (Action Menu Button Example Using aria-activedescendant, Test 18, V22.03.17) · Issue #1060 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1060)
+where James Craig wrote:
+
+>1. "position of focused item" expectation filed separately as #1058
+>2. number of items in menu is never conveyed while switching between items in a menu. 
+>3. menu item role is never repeated while switching between items in a menu, native or web. It would be redundant. 
+
 ### Enhancements to APG support tables
 
 1. All but 1 request from feedback is implemented.
