@@ -34,6 +34,11 @@ Goal: 6 recommended plans by June 30
 
 Update on status of project to include VoiceOver bot in the test queue.
 
+### APIs to support stakeholder use cases
+
+1. Problem: We don't offer a robust way for AT vendors to integrate and maintain aria-at tests in their CI.
+1. [Technical proposal for solving some aspects of this problem](https://docs.google.com/document/d/1utBv7LiYtF_9ztk-1LgcxQniYHI3g3lVXB_JTv82Qp4/edit)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2024/05/22-aria-at-minutes.html)
