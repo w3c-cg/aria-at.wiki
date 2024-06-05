@@ -19,6 +19,7 @@ AT Driver subgroup | Focused on development of a specification for an automation
 
 ## 2024 Meetings
 
+* [[June 5, 2024 Agenda]]
 * [[May 22, 2024 Agenda]]
 * [[May 8, 2024 Agenda]]
 * [[May 2, 2024 Agenda]]
