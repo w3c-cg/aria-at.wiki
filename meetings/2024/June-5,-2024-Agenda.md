@@ -10,19 +10,23 @@
 
 Goal: 6 recommended plans by June 30
 
-1. 5 plans in candidate review: alert, command button, link, toggle button, radio group
+1. 5 plans in candidate review: 
+    * alert, command button, link: Approved by Vispero
+    * toggle button, radio group:Review in-progress
 1. 1 plan in draft review: Modal dialog
 1. Next up: slider (menu button plans postponed).
 
-### NVDA Bot response collection issue
+### NVDA Bot issues
 
-1. [Incorrect NVDA Bot responses: "Navigate to the bottom of a modal dialog" (Modal Dialog Example, Test 14.1, V24.05.09) · Issue #1070 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1070)
-1. [Outdated NVDA Bot responses: "Open a modal dialog" (Modal Dialog Example, Test 1, V24.05.02) · Issue #1062 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1062)
+1. Thank you for fix! [Incorrect NVDA Bot responses: "Navigate to the bottom of a modal dialog" (Modal Dialog Example, Test 14.1, V24.05.09) · Issue #1070 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1070)
+1. Can we close: [Outdated NVDA Bot responses: "Open a modal dialog" (Modal Dialog Example, Test 1, V24.05.02) · Issue #1062 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1062)
 
 ### Check in on dialog testing
 
-1. [Conflicting VoiceOver test results: "Close a modal dialog" (Modal Dialog Example, Test 6, V24.05.09) · Issue #1071 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1071)
-1. [Conflicting VoiceOver test results: "Navigate to the top of a modal dialog" (Modal Dialog Example, Test 14, V24.05.09) · Issue #1072 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1072)
+1. New issue: [Feedback: "Bump into the top edge of a modal dialog" (Modal Dialog Example, Test 8, V24.05.09) · Issue #1079 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1079)
+1. [Conflicting JAWS results: "Close a modal dialog" Test 2 in V24.05.09 · Issue #1078 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1078)
+1. Ready to close? [Conflicting VoiceOver test results: "Close a modal dialog" (Modal Dialog Example, Test 6, V24.05.09) · Issue #1071 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1071)
+1. Ready to close? [Conflicting VoiceOver test results: "Navigate to the top of a modal dialog" (Modal Dialog Example, Test 14, V24.05.09) · Issue #1072 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1072)
 
 ### Review upcoming test queue and report page changes
 
