@@ -30,8 +30,8 @@ Goal: 6 recommended plans by June 30
 ### Website changes
 
 1. VoiceOver bot now available in [ARIA-AT App version 1.3.1](https://github.com/w3c/aria-at-app/blob/development/CHANGELOG.md#131-2024-06-12), which also includes  3 bug fixes.
-1. New date for test queue changes?
-
+1. Target date for [Update \`update-reference.js\` script to support APG site migration by howard-e · Pull Request #1076 · w3c/aria-at](https://github.com/w3c/aria-at/pull/1076)
+1. New target date for test queue changes?
 
 ### APIs to support stakeholder use cases
 
