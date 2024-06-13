@@ -4,7 +4,7 @@
 
 * Requests for changes to agenda?
 * No meeting Wednesday June 19 (US Holiday)
-* Next community group meeting: Thursday June 20
+* Next community group meeting: Thursday June 27
 * Next AT Driver Subgroup meeting: Monday July 8
 * No meeting Thursday July 11
 
