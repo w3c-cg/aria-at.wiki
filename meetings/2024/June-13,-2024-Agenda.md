@@ -4,7 +4,7 @@
 
 * Requests for changes to agenda?
 * No meeting Wednesday June 19 (US Holiday)
-* Next community group meeting: Thursday June 20
+* Next community group meeting: Thursday June 27
 * Next AT Driver Subgroup meeting: Monday July 8
 * No meeting Thursday July 11
 
@@ -36,7 +36,7 @@ Goal: 6 recommended plans by June 30
 ### APIs to support stakeholder use cases
 
 1. Problem: We don't offer a robust way for AT vendors to integrate and maintain aria-at tests in their CI.
-1. [Technical proposal for solving some aspects of this problem](https://docs.google.com/document/d/1utBv7LiYtF_9ztk-1LgcxQniYHI3g3lVXB_JTv82Qp4/edit)
+1. [Technical proposal for solving some aspects of this problem](https://docs.google.com/document/d/1v1KZE4wdm_IpWMOFmyh_PyETzL9-40CaXXWQB4RbgNc/edit)
 
 ## Meeting Resources
 
