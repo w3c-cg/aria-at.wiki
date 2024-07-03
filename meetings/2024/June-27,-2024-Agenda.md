@@ -1,4 +1,4 @@
-## Agenda for June 20, 2024 Community Group Meeting
+## Agenda for June 27, 2024 Community Group Meeting
 
 **Today's meeting will be 30 minutes instead of 60.**
 
