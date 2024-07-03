@@ -27,7 +27,20 @@ Goals:
 
 ### Testing of Color Viewer Slider
 
-Assign testers to the new slider test plan.
+* Check in on slider progress.
+* Any questions?
+
+### Disclosure plan draft
+
+* Draft complete, in final review before merge
+* Feedback welcome
+* [Preview Disclosure Navigation Menu Example Test Plan | For Pattern: disclosure-navigation](https://deploy-preview-1083--aria-at.netlify.app/review/disclosure-navigation)
+* [Refactor Disclosure Navigation Test Plan to V2 Test Format by IsaDC · Pull Request #1083 · w3c/aria-at](https://github.com/w3c/aria-at/pull/1083)
+
+### How reports express assertion verdicts
+
+* Do we have consensus on decision to move forward with changes to assertion verdict language changes?
+* [Documentation of proposed changes](https://github.com/w3c/aria-at/issues/1050#issuecomment-2206564252)
 
 ## Meeting Resources
 
