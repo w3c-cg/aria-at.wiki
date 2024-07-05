@@ -44,6 +44,24 @@ The ARIA-AT assertion priority indicates which one of the following three levels
 1. Default AT configuration is being used unless otherwise specified by the test.
 1. AT may provide configuration options that enable users to change any of the behaviors asserted by  a test.
 
+#### Assertion Verdict
+
+A judgement of whether an assistive technology exhibits the expected behavior defined by an
+[assertion](https://github.com/w3c/aria-at/wiki/Glossary#assertion)
+when a
+[test](https://github.com/w3c/aria-at/wiki/Glossary#test)
+that includes the assertion is performed.
+
+The term used to express an assertion verdict in an interoperability report depends on the
+[assertion priority](https://github.com/w3c/aria-at/wiki/Glossary#assertion-priority)
+as follows:
+
+Assertion Priority | Behavior is Exhibited | Behavior is Not Exhibited
+--- | --- | ---
+Must | Passed | Failed
+Should | Passed | Failed
+May | Supported | Unsupported
+
 ### Expected User Setting
 
 Specifies a non-default user setting that needs to be set in an assistive technology  in order to perform a test, i.e., to perform a given user task. The default assumption for all assertions is that the assertion should be met when the assistive technology is configured with its defaults. If a test requires a deviation from the default configuration, the expected user setting must be specified.
