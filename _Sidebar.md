@@ -5,6 +5,7 @@
 * [[Home]]  
 * [[Meetings]]
 * [[About ARIA AT]]
+* [[Glossary]]
 
 #### Getting Started
 * [[Contributing to the ARIA and Assistive Technologies Project]]
