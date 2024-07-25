@@ -4,7 +4,7 @@
 
 * Requests for changes to agenda?
 * Next community group meeting: Wednesday, July 31
-* Next AT Driver Subgroup meeting: Monday August 8
+* Next AT Driver Subgroup meeting: Monday August 12
 
 ### Current status
 
