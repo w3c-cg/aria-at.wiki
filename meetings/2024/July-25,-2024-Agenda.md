@@ -37,6 +37,18 @@ Goals:
 * [Preview Disclosure Navigation Menu Example Test Plan | For Pattern: disclosure-navigation](https://deploy-preview-1083--aria-at.netlify.app/review/disclosure-navigation)
 * [Refactor Disclosure Navigation Test Plan to V2 Test Format by IsaDC · Pull Request #1083 · w3c/aria-at](https://github.com/w3c/aria-at/pull/1083)
 
+### Improving conflict resolution experience
+
+[Enhanced conflict review · Issue #975 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/975)
+
+### Verdict API
+
+[ARIA-AT Assertion Verdict Service · Issue #1084 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1084)
+
+### What are next plans
+
+Lola: feedback from state of HTML 2023 (survey)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2024/07/25-aria-at-minutes.html)
