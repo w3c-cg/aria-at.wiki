@@ -26,17 +26,17 @@ Goals:
 
 Assign testers.
 
-### Home page proposal
+### What are next plans
 
-Boaz
+Lola: feedback from state of HTML 2023 (survey)
 
 ### Verdict API
 
 [ARIA-AT Assertion Verdict Service · Issue #1084 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1084)
 
-### What are next plans
+### Home page proposal
 
-Lola: feedback from state of HTML 2023 (survey)
+Boaz
 
 ## Meeting Resources
 
