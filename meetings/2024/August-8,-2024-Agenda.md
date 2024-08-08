@@ -21,8 +21,8 @@ Goals:
     * [Disclosure Navigation Menu Example](https://aria-at.w3.org/data-management/disclosure-navigation)
     * [Action Menu Button Example Using aria-activedescendant](https://aria-at.w3.org/data-management/menu-button-actions-active-descendant)
 1. Next up:
-   * [Action Menu Button Example Using element.focus](https://aria-at.w3.org/data-management/menu-button-actions)
    * [Navigation Menu Button](https://aria-at.w3.org/data-management/menu-button-navigation)
+   * [Action Menu Button Example Using element.focus](https://aria-at.w3.org/data-management/menu-button-actions)
    * [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)
 
 ### Testing of disclosure navigation menu
