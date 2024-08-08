@@ -15,12 +15,15 @@ Goals:
 1. 7 refactored plans in candidate review: 
     * alert, command button, link: Approved by Vispero
     * toggle button, radio group:Review in-progress
-    * [Modal Dialog Example Test Plan Versions](https://aria-at.w3.org/data-management/modal-dialog): New version just advanced and ready for review.
-    * [Color Viewer Slider Test Plan Versions](https://aria-at.w3.org/data-management/horizontal-slider)
+    * [Modal Dialog Example](https://aria-at.w3.org/data-management/modal-dialog): New version just advanced and ready for review.
+    * [Color Viewer Slider](https://aria-at.w3.org/data-management/horizontal-slider)
 1. Two plans in draft review:
-    * [Disclosure Navigation Menu Example Test Plan Versions](https://aria-at.w3.org/data-management/disclosure-navigation)
-    * [Action Menu Button Example Using aria-activedescendant Test Plan Versions](https://aria-at.w3.org/data-management/menu-button-actions-active-descendant)
+    * [Disclosure Navigation Menu Example](https://aria-at.w3.org/data-management/disclosure-navigation)
+    * [Action Menu Button Example Using aria-activedescendant](https://aria-at.w3.org/data-management/menu-button-actions-active-descendant)
 1. Next up:
+   * [Action Menu Button Example Using element.focus](https://aria-at.w3.org/data-management/menu-button-actions)
+   * [Navigation Menu Button](https://aria-at.w3.org/data-management/menu-button-navigation)
+   * [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)
 
 ### Testing of disclosure navigation menu
 
