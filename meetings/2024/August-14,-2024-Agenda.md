@@ -3,8 +3,8 @@
 ### Review agenda and next meeting dates
 
 * Requests for changes to agenda?
-* Next community group meeting: Thursday August 21
-* Next AT Driver Subgroup meeting: Monday August 12
+* Next community group meeting: Thursday August 22
+* Next AT Driver Subgroup meeting: Monday September 9
 
 ### Current status
 
@@ -27,16 +27,13 @@ Goals:
 
 ### Testing of disclosure navigation menu
 
-Check-in on testing progress.
+* [Feedback: "Activate a link in a dropdown" (Disclosure Navigation Menu Example, Test 15, V24.07.31) · Issue #1101 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1101)
+* [Feedback: "Navigate to an expanded disclosure button from a link in the associated dropdown" (Disclosure Navigation Menu Example, Test 11, V24.07.31) · Issue #1100 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1100)
+* [Feedback: "Navigate backwards to a collapsed disclosure button" (Disclosure Navigation Menu Example, Test 2, V24.07.31) · Issue #1099 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1099)
 
 ### Testing action menu button with activeDescendant
 
-Assign testers.
-
-### Request for change to radio test plan
-
-* [JAWS Feedback: "Request information about an unchecked radio button" (Radio Group Example Using aria-activedescendant, Test 14, V24.03.13) · Issue #1094 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1094)
-* Potential to impact testing of any composite where there are focusable elements inside of a container
+[Feedback: "Navigate to an item in a menu by typing a character" (Action Menu Button Example Using aria-activedescendant, Test 9, V24.08.08) · Issue #1104 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1104)
 
 ### Verdict API
 
