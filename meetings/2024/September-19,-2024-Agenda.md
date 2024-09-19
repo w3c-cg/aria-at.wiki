@@ -15,18 +15,17 @@ Goals:
 
 1. 7 refactored plans in candidate review: 
     * alert, command button, link: Approved by Vispero
-    * toggle button approved by Vispero this week
+    * [Modal Dialog Example](https://aria-at.w3.org/data-management/modal-dialog) approved by Vispero this week.in review.
+    * toggle button approved by Vispero this week.
     * [Color Viewer Slider](https://aria-at.w3.org/data-management/horizontal-slider) in review
-    * [Modal Dialog Example](https://aria-at.w3.org/data-management/modal-dialog) in review.
     * radio group:Review in-progress (investigating app issue related to reporting priority 3 as a fail)
 1. Three plans in draft review:
     * [Action Menu Button Example Using aria-activedescendant](https://aria-at.w3.org/data-management/menu-button-actions-active-descendant)
-   * [Navigation Menu Button](https://aria-at.w3.org/data-management/menu-button-navigation)
+    * [Navigation Menu Button](https://aria-at.w3.org/data-management/menu-button-navigation)
     * On hold: [Disclosure Navigation Menu Example](https://aria-at.w3.org/data-management/disclosure-navigation)
 1. Next up:
    * [Action Menu Button Example Using element.focus](https://aria-at.w3.org/data-management/menu-button-actions)
    * [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)
-
 
 ### Testing action menu button with activeDescendant
 
@@ -39,18 +38,18 @@ Check-in on status.
 ### TPAC
 
 * Discussing ARIA-AT in the ARIA meetings
-* Possibility of breakout session?
-* ARIA-AT could shape WCAG "Accessibility Supported" Perhaps a breakout that includes that as a discussion topic?
+* Breakout session scheduled and planned.
+* Remote participation welcome. It is at our normal meeting time.
 
 ### CSUN
 
 * Presentation submission deadline is September 24
-* Discuss options
+* Matt drafting proposal; will include Michael.
+* Vispero may participate; will not be designated speaker.
 
 ### New conflict resolution experience
 
-* Check-in on status of changes based on last discussion
-* [Sandbox](https://aria-at-app-sandbox.bocoup.com/)
+* Check-in on deployment.
 
 ## Meeting Resources
 
