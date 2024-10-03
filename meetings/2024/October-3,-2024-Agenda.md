@@ -52,11 +52,12 @@ Check-in on status.
 
 ### TPAC Debrief
 
-ARIA actions and screen reader support:
-* [ARIA WG - TPAC - Day 2 – 25 September 2024](https://www.w3.org/2024/09/24-aria-minutes.html#18b2)
-* [Guidelines for aria-actions implementation in screen readers](https://gist.github.com/smhigley/37180c2ba6ba86bd2e1dba6e1a4de464)
+Tuesday ARIA WG discussion of ARIA-AT, aria-actions, and screen reader support:
+* [Minutes: ARIA WG - TPAC - Day 2 – 25 September 2024](https://www.w3.org/2024/09/24-aria-minutes.html#18b2)
+* [Gist by Sarah: Guidelines for aria-actions implementation in screen readers](https://gist.github.com/smhigley/37180c2ba6ba86bd2e1dba6e1a4de464)
 
-* [Presentation: ARIA AT at TPAC 2024ARI - Google Slides](https://docs.google.com/presentation/d/1gyz37dYtd9IznzAjxIXYVHqtNw-quWKuBcfegU7tL80/edit#slide=id.g3042961006a_0_0)
+Wednesday Break out session on ARIA-AT:
+* [Presentation by Boaz: ARIA AT at TPAC 2024ARI - Google Slides](https://docs.google.com/presentation/d/1gyz37dYtd9IznzAjxIXYVHqtNw-quWKuBcfegU7tL80/edit#slide=id.g3042961006a_0_0)
 * [Minutes: Assistive Technology Interop through ARIA-AT – 25 September 2024](https://www.w3.org/2024/09/25-aria-at-minutes.html#18b2)
 
 ## Meeting Resources
