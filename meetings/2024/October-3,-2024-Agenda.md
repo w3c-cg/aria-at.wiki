@@ -45,17 +45,19 @@ Check-in on status.
 
 [Navigation Menu Button](https://aria-at.w3.org/data-management/menu-button-navigation)
 
-### TPAC
+### CSUN Update
 
-* Discussing ARIA-AT in the ARIA meetings
-* Breakout session scheduled and planned.
-* Remote participation welcome. It is at our normal meeting time.
+* Presentation submission deadline was September 24
+* Matt didn't make it in time (sad face)
 
-### CSUN
+### TPAC Debrief
 
-* Presentation submission deadline is September 24
-* Matt drafting proposal; will include Michael.
-* Vispero may participate; will not be designated speaker.
+ARIA actions and screen reader support:
+* [ARIA WG - TPAC - Day 2 – 25 September 2024](https://www.w3.org/2024/09/24-aria-minutes.html#18b2)
+* [Guidelines for aria-actions implementation in screen readers](https://gist.github.com/smhigley/37180c2ba6ba86bd2e1dba6e1a4de464)
+
+* [Presentation: ARIA AT at TPAC 2024ARI - Google Slides](https://docs.google.com/presentation/d/1gyz37dYtd9IznzAjxIXYVHqtNw-quWKuBcfegU7tL80/edit#slide=id.g3042961006a_0_0)
+* [Minutes: Assistive Technology Interop through ARIA-AT – 25 September 2024](https://www.w3.org/2024/09/25-aria-at-minutes.html#18b2)
 
 ## Meeting Resources
 
