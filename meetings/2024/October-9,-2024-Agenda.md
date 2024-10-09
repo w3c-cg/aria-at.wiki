@@ -45,6 +45,10 @@ Check-in on status.
 
 [Navigation Menu Button](https://aria-at.w3.org/data-management/menu-button-navigation)
 
+### Disclosure Navigation Menu Plan Update
+
+[Preview of Disclosure Navigation Menu Example Test Plan | For Pattern: disclosure-navigation](https://deploy-preview-1134--aria-at.netlify.app/review/disclosure-navigation)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2024/10/09-aria-at-minutes.html)
