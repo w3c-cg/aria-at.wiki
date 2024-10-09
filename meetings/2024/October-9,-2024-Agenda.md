@@ -14,7 +14,7 @@ Goals:
 
 Status: Behind schedule
 
-### 7 refactored plans in candidate review
+#### 7 refactored plans in candidate review
 
 Plan | Vispero | Apple
 --- | --- | ---
@@ -26,13 +26,13 @@ toggle button | approved | In review
 radio group | in-progress (investigating app issue related to reporting priority 3 as a fail) | Not started
 [Color Viewer Slider](https://aria-at.w3.org/data-management/horizontal-slider) | in review | Not started
 
-### Three refactored plans in draft review
+#### Three refactored plans in draft review
 
 1. [Action Menu Button Example Using aria-activedescendant](https://aria-at.w3.org/data-management/menu-button-actions-active-descendant)
 1. [Navigation Menu Button](https://aria-at.w3.org/data-management/menu-button-navigation)
 1. [Disclosure Navigation Menu Example](https://aria-at.w3.org/data-management/disclosure-navigation)
 
-### Refactor in progress
+#### Refactor in progress
 
 1. [Action Menu Button Example Using element.focus](https://aria-at.w3.org/data-management/menu-button-actions)
 1. [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)
