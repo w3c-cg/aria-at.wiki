@@ -43,11 +43,11 @@ Check-in on status.
 
 ### Testing navigation menu button
 
-[Navigation Menu Button](https://aria-at.w3.org/data-management/menu-button-navigation)
+Check-in on status.
 
 ### Disclosure Navigation Menu Plan Update
 
-[Preview of Disclosure Navigation Menu Example Test Plan | For Pattern: disclosure-navigation](https://deploy-preview-1134--aria-at.netlify.app/review/disclosure-navigation)
+Check-in on status.
 
 ## Meeting Resources
 

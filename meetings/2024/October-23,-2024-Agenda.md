@@ -18,12 +18,12 @@ Status: Behind schedule
 
 Plan | Vispero | Apple
 --- | --- | ---
-alert | Approved | In Review
-command button | Approved | In review
-link | Approved | In review
-toggle button | approved | In review
-[Modal Dialog Example](https://aria-at.w3.org/data-management/modal-dialog) | Approved | Not started
-radio group | in-progress | Not started
+[Alert](https://aria-at.w3.org/data-management/alert)| Approved | In Review
+[Command Button](https://aria-at.w3.org/data-management/command-button)| Approved | In review
+[Link Example 1 (span element with text content)](https://aria-at.w3.org/data-management/link-span-text)| Approved | In review
+[Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
+[Modal Dialog](https://aria-at.w3.org/data-management/modal-dialog) | Approved | Not started
+[Radio Group Example Using aria-activedescendant](https://aria-at.w3.org/data-management/radiogroup-aria-activedescendant)| in Review| Not started
 [Color Viewer Slider](https://aria-at.w3.org/data-management/horizontal-slider) | in review | Not started
 
 #### Three refactored plans in draft review
@@ -39,15 +39,32 @@ radio group | in-progress | Not started
 
 ### Testing action menu button with activeDescendant
 
-Check-in on status.
+[Test plan for Action Menu Button Example Using aria-activedescendant](https://aria-at.w3.org/data-management/menu-button-actions-active-descendant)
 
-### Testing navigation menu button
-
-[Navigation Menu Button](https://aria-at.w3.org/data-management/menu-button-navigation)
+Issues to resolve:
+* [Issue 1144: Priority of posinset and setsize assertions in test 5 "Open a menu to the last item" (Action Menu Button Example Using aria-activedescendant, V24.09.18)](https://github.com/w3c/aria-at/issues/1144)
+* [Conflicting results for test 6 "Request information about a menu item" (Action Menu Button Example Using aria-activedescendant, V24.08.12) · Issue #1109 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1109)
 
 ### Testing Disclosure Navigation Menu
 
-* [Conflicting VoiceOver results for test "Navigate from a collapsed disclosure button to a link in a dropdown" (Disclosure Navigation Menu Example, Test 12, V24.08.12) · Issue #1116 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1116)
+[Test plan for Disclosure Navigation Menu Example](https://aria-at.w3.org/data-management/disclosure-navigation)
+
+Issues to resolve:
+* [Conflicting results for test 2 "Navigate backwards to a collapsed disclosure button" (Disclosure Navigation Menu Example, V24.07.31) · Issue #1099 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1099)
+* [Conflicting results for test 5 "Request information about a collapsed disclosure button" (Disclosure Navigation Menu Example, V24.08.12) · Issue #1113 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1113)
+* [Conflicting VoiceOver results for test 5 "Request information about a collapsed disclosure button" (Disclosure Navigation Menu Example, V24.08.12) · Issue #1114 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1114)
+* [Conflicting results for test 6 "Request information about an expanded disclosure button" (Disclosure Navigation Menu Example, V24.08.12) · Issue #1115 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1115)
+* [Conflicting results for test 11 "Navigate to an expanded disclosure button from a link in the associated dropdown" (Disclosure Navigation Menu Example, V24.07.31) · Issue #1100 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1100)
+* [Conflicting VoiceOver results for test 12 "Navigate from a collapsed disclosure button to a link in a dropdown" (Disclosure Navigation Menu Example, V24.08.12) · Issue #1116 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1116)
+* [Conflicting results for test 15 "Activate a link in a dropdown" (Disclosure Navigation Menu Example, V24.07.31) · Issue #1101 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1101)
+
+### Testing navigation menu button
+
+[Test Plan for Navigation Menu Button](https://aria-at.w3.org/data-management/menu-button-navigation)
+
+Issues to resolve:
+* [Conflicting VoiceOver results for test 3 "Request information about a menu button" (Navigation Menu Button, V24.10.12) · Issue #1136 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1136)
+* [Conflicting VoiceOver results for test 5 "Open a menu to the last item" (Navigation Menu Button, V24.10.12) · Issue #1137 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1137)
 
 ## Meeting Resources
 
