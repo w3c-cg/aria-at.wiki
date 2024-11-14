@@ -82,6 +82,8 @@ Issues to resolve:
 
 Issues to resolve:
 * [Conflicting VoiceOver results for test 5 "Open a menu to the last item" (Navigation Menu Button, V24.10.12) · Issue #1137 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1137)
+* [VoiceOver test result Conflicts Navigation Menu Button V24.10.12 | ARIA-AT](https://aria-at.w3.org/test-queue/306/conflicts)
+* [JAWS test result Conflicts Navigation Menu Button V24.10.12 | ARIA-AT](https://aria-at.w3.org/test-queue/304/conflicts)
 
 ## Meeting Resources
 
