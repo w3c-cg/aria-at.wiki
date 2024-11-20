@@ -53,19 +53,17 @@ Plan | Vispero | Apple
 [Test plan for Disclosure Navigation Menu Example](https://aria-at.w3.org/data-management/disclosure-navigation)
 
 Issues to resolve:
-* [Conflicts in Disclosure Navigation Menu Example V24.10.10 | ARIA-AT](https://aria-at.w3.org/test-queue/300/conflicts)
-* [Conflicting results for test 11 "Navigate to an expanded disclosure button from a link in the associated dropdown" (Disclosure Navigation Menu Example, V24.07.31) · Issue #1100 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1100)
-* [Conflicting VoiceOver results for test 12 "Navigate from a collapsed disclosure button to a link in a dropdown" (Disclosure Navigation Menu Example, V24.08.12) · Issue #1116 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1116)
-* [Conflicting results for test 15 "Activate a link in a dropdown" (Disclosure Navigation Menu Example, V24.07.31) · Issue #1101 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1101)
+* [Conflicts in VoiceOver Test Results for Disclosure Navigation Menu Example V24.10.10 | ARIA-AT](https://aria-at.w3.org/test-queue/301/conflicts)
+* [Conflicting results for test 14 "Activate a link in a dropdown" (Disclosure Navigation Menu Example, V24.07.31) · Issue #1101 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1101)
 
 ### Testing navigation menu button
 
 [Test Plan for Navigation Menu Button](https://aria-at.w3.org/data-management/menu-button-navigation)
 
 Issues to resolve:
-* [Conflicting VoiceOver results for test 5 "Open a menu to the last item" (Navigation Menu Button, V24.10.12) · Issue #1137 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1137)
 * [VoiceOver test result Conflicts Navigation Menu Button V24.10.12 | ARIA-AT](https://aria-at.w3.org/test-queue/306/conflicts)
 * [JAWS test result Conflicts Navigation Menu Button V24.10.12 | ARIA-AT](https://aria-at.w3.org/test-queue/304/conflicts)
+* [Conflicting VoiceOver results for test 5 "Open a menu to the last item" (Navigation Menu Button, V24.10.12) · Issue #1137 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1137)
 
 ## Meeting Resources
 
