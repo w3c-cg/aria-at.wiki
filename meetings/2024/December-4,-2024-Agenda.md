@@ -8,9 +8,7 @@
 
 ### Current status
 
-Goals:
-* 6 recommended plans by September 30.
-* Total of 10 Recommended + 10 in Candidate Review by December 31.
+Goal: 10 Recommended + 10 in Candidate Review by December 31.
 
 Status: Behind schedule
 
