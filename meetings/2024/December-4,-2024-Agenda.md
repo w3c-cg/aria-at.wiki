@@ -42,11 +42,6 @@ Plan | Vispero | Apple
 
 [Test Plan for Navigation Menu Button](https://aria-at.w3.org/data-management/menu-button-navigation)
 
-Issues to resolve:
-* [VoiceOver test result Conflicts Navigation Menu Button V24.10.12 | ARIA-AT](https://aria-at.w3.org/test-queue/306/conflicts)
-* [JAWS test result Conflicts Navigation Menu Button V24.10.12 | ARIA-AT](https://aria-at.w3.org/test-queue/304/conflicts)
-* [Conflicting VoiceOver results for test 5 "Open a menu to the last item" (Navigation Menu Button, V24.10.12) · Issue #1137 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1137)
-
 ### Testing for remaining link and radio plans
 
 1. [Link Example 2 (img element with alt attribute)](https://aria-at.w3.org/data-management/link-img-alt)
