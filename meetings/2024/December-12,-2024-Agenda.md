@@ -27,7 +27,7 @@ Plan | Vispero | Apple
 [Radio Group Example Using aria-activedescendant](https://aria-at.w3.org/data-management/radiogroup-aria-activedescendant)| in Review| Not started
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
 
-#### Four refactored plans in draft review
+#### Three refactored plans in draft review
 
 1. [Navigation Menu Button](https://aria-at.w3.org/data-management/menu-button-navigation)
 1. [Link Example 2 (img element with alt attribute)](https://aria-at.w3.org/data-management/link-img-alt)
@@ -44,11 +44,10 @@ Plan | Vispero | Apple
 
 [JAWS result Conflicts Navigation Menu Button V24.10.12 | ARIA-AT](https://aria-at.w3.org/test-queue/304/conflicts)
 
-### Testing for remaining link and radio plans
+### Testing for remaining link plans
 
 1. [Link Example 2 (img element with alt attribute)](https://aria-at.w3.org/data-management/link-img-alt)
 1. [Link Example 3 (CSS :before content property on a span element)](https://aria-at.w3.org/data-management/link-css)
-1. [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)
 
 ## Meeting Resources
 
