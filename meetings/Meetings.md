@@ -17,6 +17,10 @@ AT Driver subgroup | Focused on development of a specification for an automation
 * Agendas and minutes for mmeetings from January 2019 through February 2023 are posted on the [public ARIA-AT mailing list](https://lists.w3.org/Archives/Public/public-aria-at/).
 * Some meeting agendas are also available as wiki pages (listed below).
 
+## 2025 Meetings
+
+* [[January 9, 2025 Agenda]]
+
 ## 2024 Meetings
 
 * [[December 12, 2024 Agenda]]
