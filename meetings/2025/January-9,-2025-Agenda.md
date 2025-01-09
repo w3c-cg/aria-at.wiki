@@ -46,6 +46,14 @@ Plan | Vispero | Apple
 1. [Link Example 2 (img element with alt attribute)](https://aria-at.w3.org/data-management/link-img-alt)
 1. [Link Example 3 (CSS :before content property on a span element)](https://aria-at.w3.org/data-management/link-css)
 
+### Testing for radio group
+
+[Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)
+
+### Issue 1171 - VO Bot output has extra spaces
+
+[VO Bot Feedback: Extra spaces in output - "Navigate forwards into a radio group where no radio buttons are checked" (Radio Group Example Using Roving tabindex, Test 1, V24.12.12) · Issue #1171 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1171)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2025/01/09-aria-at-minutes.html)
