@@ -38,10 +38,15 @@ Plan | Vispero | Apple
 
 ### Testing for radio group
 
-[Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)
+On hold until we resolve: [Radio group test plan changes · Issue #1176 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1176)
+
+Reference: [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)
 
 ### Testing for remaining link plans
 
+Results are incorrect due to: [Draft review Conflict feedback: Setup modifications needed for "Link Example 2 (img element with alt attribute) and "Link Example 3 (CSS :before content property on a span element)" · Issue #1177 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1177)
+
+References:
 1. [Link Example 2 (img element with alt attribute)](https://aria-at.w3.org/data-management/link-img-alt)
 1. [Link Example 3 (CSS :before content property on a span element)](https://aria-at.w3.org/data-management/link-css)
 
