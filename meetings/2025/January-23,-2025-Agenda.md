@@ -4,7 +4,7 @@
 
 * Requests for changes to agenda?
 * Next Community Group Meeting: Wednesday January 29
-* Next AT Driver Subgroup meeting: Monday January 13
+* Next AT Driver Subgroup meeting: Monday February 10
 
 ### Current status
 
@@ -49,6 +49,11 @@ Results are incorrect due to: [Draft review Conflict feedback: Setup modificatio
 References:
 1. [Link Example 2 (img element with alt attribute)](https://aria-at.w3.org/data-management/link-img-alt)
 1. [Link Example 3 (CSS :before content property on a span element)](https://aria-at.w3.org/data-management/link-css)
+
+### System behavior after adding new AT versions
+
+* What should the app do when a new AT version is added to the bot library?
+* What should the process for generating reports for that version be?
 
 ## Meeting Resources
 
