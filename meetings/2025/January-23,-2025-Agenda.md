@@ -50,6 +50,10 @@ References:
 1. [Link Example 2 (img element with alt attribute)](https://aria-at.w3.org/data-management/link-img-alt)
 1. [Link Example 3 (CSS :before content property on a span element)](https://aria-at.w3.org/data-management/link-css)
 
+### issue 1174 on disclosure nav testing
+
+[Candidate Results for Disclosure Navigation Menu for macOS and VoiceOver stale as of macOS 15.1.1 · Issue #1174 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1174)
+
 ### System behavior after adding new AT versions
 
 * What should the app do when a new AT version is added to the bot library?
