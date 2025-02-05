@@ -8,7 +8,7 @@
 
 ### Current status
 
-Goalfor June 30, 2025: TBD
+Goal for June 30, 2025: TBD
 
 #### 11 refactored plans in candidate review
 
