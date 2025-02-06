@@ -39,10 +39,6 @@ Plan | Vispero | Apple
 1. [Media Seek Slider](https://aria-at.w3.org/data-management/seek-slider)
 1. [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)
 
-### Automatic updates of reports for new AT versions
-
-Discuss plans for features related to automatically updating reports when we add a new AT version to the bots.
-
 ### Testing status
 
 * Review the test queue.
