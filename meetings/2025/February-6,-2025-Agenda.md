@@ -8,7 +8,8 @@
 
 ### Current status
 
-Goal for June 30, 2025: TBD
+* Goal for June 30, 2025: TBD
+* Isabel is working on a scheduling spreadsheet for test plan refactors and draft review.
 
 #### 11 refactored plans in candidate review
 
@@ -34,6 +35,8 @@ Plan | Vispero | Apple
 
 #### Refactor in progress
 
+1. [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)
+1. [Media Seek Slider](https://aria-at.w3.org/data-management/seek-slider)
 1. [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)
 
 ### Automatic updates of reports for new AT versions
