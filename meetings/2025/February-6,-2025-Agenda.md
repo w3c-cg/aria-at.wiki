@@ -36,26 +36,22 @@ Plan | Vispero | Apple
 
 1. [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)
 
+### Automatic updates of reports for new AT versions
+
+Discuss plans for features related to automatically updating reports when we add a new AT version to the bots.
+
 ### Testing status
 
-* We will review the test queue, which could change by meeting time.
-* Goal is to determine priorities and assign testers where needed.
+* Review the test queue.
+* Set priorities and assign testers where needed.
+* Resolve testing result conflicts if needed.
 
 ### Issue 1194 - Same-page link assertions
 
 [Test Feedback: Redefine assertions for "Activate a link in a dropdown" (Disclosure Navigation Menu Example, Test 14, V24.10.10) · Issue #1194 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1194)
 
-### New slider assertions
-
-What should we assert about min and max values when aria-valuetext is used?
-
-References:
-* [Draft test plan for Vertical Temperature Slider Test Plan | For Pattern: vertical-temperature-slider](https://deploy-preview-1159--aria-at.netlify.app/review/vertical-temperature-slider)
-* [Vertical Temperature Slider Example | APG | WAI | W3C](https://www.w3.org/WAI/ARIA/apg/patterns/slider/examples/slider-temperature/)
-* [Media Seek Slider Example | APG | WAI | W3C](https://www.w3.org/WAI/ARIA/apg/patterns/slider/examples/slider-seek/)
-
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2025/01/29-aria-at-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2025/02/06-aria-at-minutes.html)
 * [Calendar for ARIA-AT Community Group](https://www.w3.org/groups/cg/aria-at/calendar)
 * [[All Meetings|Meetings]]
