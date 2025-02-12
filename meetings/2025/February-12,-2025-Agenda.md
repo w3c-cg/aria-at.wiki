@@ -45,6 +45,10 @@ Plan | Vispero | Apple
 * Set priorities and assign testers where needed.
 * Resolve testing result conflicts if needed.
 
+### App issue 1162 - Generating updated reports for new AT releases
+
+[UI for automatically starting automation runs with results for previous AT version · Issue #1162 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1162)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2025/02/12-aria-at-minutes.html)
