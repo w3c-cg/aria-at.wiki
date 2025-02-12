@@ -27,7 +27,7 @@ Plan | Vispero | Apple
 [Radio Group Example Using aria-activedescendant](https://aria-at.w3.org/data-management/radiogroup-aria-activedescendant)| in Review| Not started
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
 
-#### Three refactored plans in draft review
+#### Four refactored plans in draft review
 
 1. [Link Example 2 (img element with alt attribute)](https://aria-at.w3.org/data-management/link-img-alt)
 1. [Link Example 3 (CSS :before content property on a span element)](https://aria-at.w3.org/data-management/link-css)
