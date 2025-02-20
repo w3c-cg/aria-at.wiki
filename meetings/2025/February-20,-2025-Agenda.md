@@ -39,11 +39,15 @@ Plan | Vispero | Apple
 1. [Media Seek Slider](https://aria-at.w3.org/data-management/seek-slider)
 1. [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)
 
-### Testing status
+### Disclosure nav menu testing
 
-* Review the test queue.
-* Set priorities and assign testers where needed.
-* Resolve testing result conflicts if needed.
+* Still have conflicting results in three tests
+* [Feedback: Conflicts for Disclosure Navigation Menu Example V24.10.10 with VoiceOver and Safari · Issue #1195 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1195)
+
+### Radio group testing
+
+* Bot runs appear incomplete, 8 of 15 tests
+* [Test setup feedback: Group label hidden for "Radio Group Example Using Roving tabindex "V24.12.12) · Issue #1170 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1170)
 
 ## Meeting Resources
 
