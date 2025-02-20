@@ -3,8 +3,8 @@
 ### Review agenda and next meeting dates
 
 * Requests for changes to agenda?
-* Next AT Driver Subgroup meeting: Monday February 10
-* Next Community Group Meeting: Wednesday February 12
+* Next Community Group Meeting: Thursday February 20
+* Next AT Driver Subgroup meeting: Monday March 10
 
 ### Current status
 
