@@ -46,7 +46,7 @@ Plan | Vispero | Apple
 
 ### Radio group testing
 
-* Discuss source of conflicts
+* Discuss source of conflicting results
 * [Test setup feedback: Group label hidden for "Radio Group Example Using Roving tabindex "V24.12.12) · Issue #1170 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1170)
 
 ## Meeting Resources
