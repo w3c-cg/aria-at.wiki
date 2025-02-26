@@ -41,16 +41,16 @@ Plan | Vispero | Apple
 
 ### Disclosure nav menu testing
 
-* Still have conflicting results in three tests
+* Check in on progress resolving conflicting results.
 * [Feedback: Conflicts for Disclosure Navigation Menu Example V24.10.10 with VoiceOver and Safari · Issue #1195 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1195)
 
 ### Radio group testing
 
-* Bot runs appear incomplete, 8 of 15 tests
+* Discuss source of conflicts
 * [Test setup feedback: Group label hidden for "Radio Group Example Using Roving tabindex "V24.12.12) · Issue #1170 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1170)
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2025/02/20-aria-at-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2025/02/26-aria-at-minutes.html)
 * [Calendar for ARIA-AT Community Group](https://www.w3.org/groups/cg/aria-at/calendar)
 * [[All Meetings|Meetings]]
