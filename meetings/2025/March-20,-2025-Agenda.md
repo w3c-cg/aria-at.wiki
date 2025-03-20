@@ -65,6 +65,12 @@ Plan | Vispero | Apple
   * [Issue 1205 - Feedback: "Decrement a slider by one step" (Media Seek Slider, Test 5, V25.03.06) VoiceOver](https://github.com/w3c/aria-at/issues/1205)
   * [Issue #1206 - Media Seek Slider, Test 5, V25.03.06 not rendering](https://github.com/w3c/aria-at/issues/1206)
   * [Issue #1209 - Feedback: "Navigate forwards to a slider" (Media Seek Slider, Test 1, Command "'f' (virtual cursor active)", V25.03.14)](https://github.com/w3c/aria-at/issues/1209)
+### Screen reader versions
+
+* Recroding version used
+* NVDA versions in use
+
+
 
 ### Issue 1211 - Reliability of app support for advancing new test plan versions
 
