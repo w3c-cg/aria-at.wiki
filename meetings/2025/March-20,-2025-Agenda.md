@@ -41,23 +41,31 @@ Plan | Vispero | Apple
 
 ### Testing radio group with active descendant
 
-* Status of JAWS and NVDA testing
-* [Conflicting results in VoiceOver results](https://aria-at.w3.org/test-queue/352/conflicts)
+* NVDA and VoiceOver complete!
+* Zero open linked issues!
+* Make decision on next steps for JAWS testing.
 
 ### Testing Radio group with roving tab index
 
-* NVDA complete!
-* Status of JAWS testing
-* [Conflicting results in VoiceOver results](https://aria-at.w3.org/test-queue/355/conflicts)
+* NVDA and VoiceOver complete!
+* Make decision on next steps for JAWS testing.
+* Disposition two remaining linked issues:
+  * [VO Bot Feedback: Extra spaces in output - "Navigate forwards into a radio group where no radio buttons are checked" (Radio Group Example Using Roving tabindex, Test 1, V24.12.12) · Issue #1171 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1171#issue-2743730594)
+  * [VO Bot Feedback: "Navigate forwards into a radio group where no radio buttons are checked" (Radio Group Example Using Roving tabindex, Test 1, V24.12.12) · Issue #1172 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1172#issue-2743731905)
 
-### Testing updated disclosure nav menu plan
+### Testing Media Seek Slider
 
-* Assign testers to new version of test plan
-* Expected to resolve issue 1194: [Test Feedback: Redefine assertions for "Activate a link in a dropdown"](https://github.com/w3c/aria-at/issues/1194)
+* Check-in on status.
+* Resolve any open questions.
 
-### Testing media seek slider
 
-Assign testers.
+### Issue 1211 - Reliability of app support for advancing new test plan versions
+
+[Consistency of app feature to merge test run results · Issue #1211 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1211)
+
+### Issue 1212 - Sandbox testing of test plan changes
+
+[Non-production testing for test plan changes · Issue #1212 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1212)
 
 ## Meeting Resources
 
