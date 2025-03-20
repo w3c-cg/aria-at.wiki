@@ -5,6 +5,7 @@
 * Requests for changes to agenda?
 * Next AT Driver Subgroup meeting: Monday March 24
 * Next Community Group Meeting: Wednesday March 26
+* No meeting Thursday April 3
 
 ### Current status
 
