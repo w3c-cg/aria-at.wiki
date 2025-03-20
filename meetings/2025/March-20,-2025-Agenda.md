@@ -20,7 +20,7 @@ Plan | Vispero | Apple
 [Alert](https://aria-at.w3.org/data-management/alert)| Approved | In Review
 [Color Viewer Slider](https://aria-at.w3.org/data-management/horizontal-slider) | in review | Not started
 [Command Button](https://aria-at.w3.org/data-management/command-button)| Approved | In review
-[Disclosure Navigation Menu Example](https://aria-at.w3.org/data-management/disclosure-navigation) | Not Started | Not Started
+[Disclosure Navigation Menu Example](https://aria-at.w3.org/data-management/disclosure-navigation) | In Review | Not Started
 [Link Example 1 (span element with text content)](https://aria-at.w3.org/data-management/link-span-text)| Approved | In review
 [Link Example 2 (img element with alt attribute)](https://aria-at.w3.org/data-management/link-img-alt) | Not started | Not started
 [Link Example 3 (CSS :before content property on a span element)](https://aria-at.w3.org/data-management/link-css) | Not started | Not started
@@ -35,9 +35,13 @@ Plan | Vispero | Apple
 1. [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)
 1. [Media Seek Slider](https://aria-at.w3.org/data-management/seek-slider)
 
-#### Refactor in progress
+#### Test plan updates in progress
 
 1. [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)
+
+#### Testing on hold
+
+* [Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641): We will re-run after JAWS same-page link changes are released(expected in May).
 
 ### Testing radio group with active descendant
 
@@ -56,8 +60,10 @@ Plan | Vispero | Apple
 ### Testing Media Seek Slider
 
 * Check-in on status.
-* Resolve any open questions.
-
+* Next step for issues:
+  * [Issue 1205 - Feedback: "Decrement a slider by one step" (Media Seek Slider, Test 5, V25.03.06) VoiceOver](https://github.com/w3c/aria-at/issues/1205)
+  * [Issue #1206 - Media Seek Slider, Test 5, V25.03.06 not rendering](https://github.com/w3c/aria-at/issues/1206)
+  * [Issue #1209 - Feedback: "Navigate forwards to a slider" (Media Seek Slider, Test 1, Command "'f' (virtual cursor active)", V25.03.14)](https://github.com/w3c/aria-at/issues/1209)
 
 ### Issue 1211 - Reliability of app support for advancing new test plan versions
 
