@@ -51,6 +51,7 @@ Celebrate! V25.02.12 is now in candidate phase with zero open linked issues!
 ### Testing Radio group with roving tab index
 
 * NVDA and VoiceOver complete!
+* [Feedback: "Navigate forwards to a checked radio button within a radio group" (Radio Group Example Using Roving tabindex, Test 9, V25.02.12) · Issue #1221 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1221)
 * [JAWS results Conflicts Radio Group Example Using Roving tabindex V25.02.12 | ARIA-AT](https://aria-at.w3.org/test-queue/357/conflicts)
 * Disposition two remaining linked issues:
   * [VO Bot Feedback: Extra spaces in output - "Navigate forwards into a radio group where no radio buttons are checked" (Radio Group Example Using Roving tabindex, Test 1, V24.12.12) · Issue #1171 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1171#issue-2743730594)
