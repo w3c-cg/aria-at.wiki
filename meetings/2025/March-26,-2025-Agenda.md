@@ -53,18 +53,11 @@ Celebrate! V25.02.12 is now in candidate phase with zero open linked issues!
 * NVDA and VoiceOver complete!
 * [Feedback: "Navigate forwards to a checked radio button within a radio group" (Radio Group Example Using Roving tabindex, Test 9, V25.02.12) · Issue #1221 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1221)
 * [JAWS results Conflicts Radio Group Example Using Roving tabindex V25.02.12 | ARIA-AT](https://aria-at.w3.org/test-queue/357/conflicts)
-* Disposition two remaining linked issues:
-  * [VO Bot Feedback: Extra spaces in output - "Navigate forwards into a radio group where no radio buttons are checked" (Radio Group Example Using Roving tabindex, Test 1, V24.12.12) · Issue #1171 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1171#issue-2743730594)
-  * [VO Bot Feedback: "Navigate forwards into a radio group where no radio buttons are checked" (Radio Group Example Using Roving tabindex, Test 1, V24.12.12) · Issue #1172 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1172#issue-2743731905)
 
 ### Testing Media Seek Slider
 
 * [Inconsistent Assertion Results: Negative Assertions and "left right" Interpretation · Issue #1215 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1215)
 * [Conflicts Media Seek Slider V25.03.14 | ARIA-AT](https://aria-at.w3.org/test-queue/375/conflicts)
-* Next step for issues:
-  * [Issue 1205 - Feedback: "Decrement a slider by one step" (Media Seek Slider, Test 5, V25.03.06) VoiceOver](https://github.com/w3c/aria-at/issues/1205)
-  * [Issue #1206 - Media Seek Slider, Test 5, V25.03.06 not rendering](https://github.com/w3c/aria-at/issues/1206)
-  * [Issue #1209 - Feedback: "Navigate forwards to a slider" (Media Seek Slider, Test 1, Command "'f' (virtual cursor active)", V25.03.14)](https://github.com/w3c/aria-at/issues/1209)
 
 ### Issue 1216 - How to handle failures that invalidate assertions
 
