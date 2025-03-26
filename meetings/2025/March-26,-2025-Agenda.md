@@ -4,8 +4,8 @@
 
 * Requests for changes to agenda?
 * No meeting Thursday April 3
-* Next Community Group Meeting: Wednesday April 12
-* Next AT Driver Subgroup meeting: Monday April 10
+* Next Community Group Meeting: Wednesday April 9
+* Next AT Driver Subgroup meeting: Monday April 14
 
 ### Current status
 
@@ -44,31 +44,26 @@ Plan | Vispero | Apple
 
 * [Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641): We will re-run after JAWS same-page link changes are released(expected in May).
 
-### Testing radio group with active descendant
+### Radio group with active descendant
 
-* NVDA and VoiceOver complete!
-* Zero open linked issues!
-* Make decision on next steps for JAWS testing.
+Celebrate! V25.02.12 is now in candidate phase with zero open linked issues!
 
 ### Testing Radio group with roving tab index
 
 * NVDA and VoiceOver complete!
-* Make decision on next steps for JAWS testing.
+* [JAWS results Conflicts Radio Group Example Using Roving tabindex V25.02.12 | ARIA-AT](https://aria-at.w3.org/test-queue/357/conflicts)
 * Disposition two remaining linked issues:
   * [VO Bot Feedback: Extra spaces in output - "Navigate forwards into a radio group where no radio buttons are checked" (Radio Group Example Using Roving tabindex, Test 1, V24.12.12) · Issue #1171 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1171#issue-2743730594)
   * [VO Bot Feedback: "Navigate forwards into a radio group where no radio buttons are checked" (Radio Group Example Using Roving tabindex, Test 1, V24.12.12) · Issue #1172 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1172#issue-2743731905)
 
 ### Testing Media Seek Slider
 
-* Check-in on status.
+* [Inconsistent Assertion Results: Negative Assertions and "left right" Interpretation · Issue #1215 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1215)
+* [Conflicts Media Seek Slider V25.03.14 | ARIA-AT](https://aria-at.w3.org/test-queue/375/conflicts)
 * Next step for issues:
   * [Issue 1205 - Feedback: "Decrement a slider by one step" (Media Seek Slider, Test 5, V25.03.06) VoiceOver](https://github.com/w3c/aria-at/issues/1205)
   * [Issue #1206 - Media Seek Slider, Test 5, V25.03.06 not rendering](https://github.com/w3c/aria-at/issues/1206)
   * [Issue #1209 - Feedback: "Navigate forwards to a slider" (Media Seek Slider, Test 1, Command "'f' (virtual cursor active)", V25.03.14)](https://github.com/w3c/aria-at/issues/1209)
-### Screen reader versions
-
-* Recroding version used
-* NVDA versions in use
 
 
 ### Issue 1211 - Reliability of app support for advancing new test plan versions
