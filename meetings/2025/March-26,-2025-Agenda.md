@@ -70,6 +70,10 @@ Celebrate! V25.02.12 is now in candidate phase with zero open linked issues!
 
 [Failing negative assertions when a screen reader exhibits 100 percent unexpected behaviour · Issue #1216 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1216)
 
+### Issue 1213 - Minimum version requirements
+
+[Policy for minimum AT versions when adding plans to Test Queue · Issue #1213 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1213)
+
 ### Issue 1211 - Reliability of app support for advancing new test plan versions
 
 [Consistency of app feature to merge test run results · Issue #1211 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1211)
