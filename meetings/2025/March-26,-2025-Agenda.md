@@ -66,6 +66,9 @@ Celebrate! V25.02.12 is now in candidate phase with zero open linked issues!
   * [Issue #1206 - Media Seek Slider, Test 5, V25.03.06 not rendering](https://github.com/w3c/aria-at/issues/1206)
   * [Issue #1209 - Feedback: "Navigate forwards to a slider" (Media Seek Slider, Test 1, Command "'f' (virtual cursor active)", V25.03.14)](https://github.com/w3c/aria-at/issues/1209)
 
+### Issue 1216 - How to handle failures that invalidate assertions
+
+[Failing negative assertions when a screen reader exhibits 100 percent unexpected behaviour · Issue #1216 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1216)
 
 ### Issue 1211 - Reliability of app support for advancing new test plan versions
 
