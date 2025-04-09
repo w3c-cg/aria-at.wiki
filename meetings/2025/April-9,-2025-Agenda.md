@@ -51,6 +51,11 @@ Plan | Vispero | Apple
 * [JAWS results conflicts](https://aria-at.w3.org/test-queue/380/conflicts#main)
 * [NVDA results conflicts](https://aria-at.w3.org/test-queue/379/conflicts#main)
 
+### Re-run of JAWS for color viewer slider
+
+* JAWS bugs have been fixed
+* If testers available, goal: update report for test plan currently in candidate review
+
 ### App issue 1352 - Changes for negative side effects and untestable assertions
 
 [Change unexpected behaviors to negative side effects and add a "is test blocked" question to test runner · Issue #1352 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1352)
