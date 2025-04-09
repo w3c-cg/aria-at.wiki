@@ -9,7 +9,7 @@
 ### Current status
 
 * Goal for June 30, 2025: TBD
-* Isabel is working on a scheduling spreadsheet for test plan refactors and draft review.
+* [Test plan update tracker in Google Sheets](https://docs.google.com/spreadsheets/d/14QIhQB9ufdUdZNhb3TNZzoZkGBq0oHawft-S5pm0ioY/edit?gid=0#gid=0)
 
 #### 14 refactored plans in candidate review
 
@@ -38,7 +38,7 @@ Plan | Vispero | Apple
 
 #### Test plan updates in progress
 
-* Refactor of ratings radio group in progress
+* April 18 target: [Rating Radio Group Example](https://www.w3.org/WAI/ARIA/apg/patterns/radio/examples/radio-rating/)
 
 ### Testing Radio group with roving tab index
 
