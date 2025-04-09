@@ -46,6 +46,11 @@ Plan | Vispero | Apple
 * [Feedback: "Navigate forwards to a checked radio button within a radio group" (Radio Group Example Using Roving tabindex, Test 9, V25.02.12) · Issue #1221 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1221)
 * [JAWS results Conflicts Radio Group Example Using Roving tabindex V25.02.12 | ARIA-AT](https://aria-at.w3.org/test-queue/357/conflicts)
 
+### Testing vertical temperature slider
+
+* [JAWS results conflicts](https://aria-at.w3.org/test-queue/380/conflicts#main)
+* [NVDA results conflicts](https://aria-at.w3.org/test-queue/379/conflicts#main)
+
 ### App issue 1352 - Changes for negative side effects and untestable assertions
 
 [Change unexpected behaviors to negative side effects and add a "is test blocked" question to test runner · Issue #1352 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1352)
