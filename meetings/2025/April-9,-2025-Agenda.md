@@ -11,7 +11,7 @@
 * Goal for June 30, 2025: TBD
 * Isabel is working on a scheduling spreadsheet for test plan refactors and draft review.
 
-#### 13 refactored plans in candidate review
+#### 14 refactored plans in candidate review
 
 Plan | Vispero | Apple
 --- | --- | ---
@@ -24,24 +24,21 @@ Plan | Vispero | Apple
 [Link Example 1 (span element with text content)](https://aria-at.w3.org/data-management/link-span-text)| Approved | In review
 [Link Example 2 (img element with alt attribute)](https://aria-at.w3.org/data-management/link-img-alt) | Not started | Not started
 [Link Example 3 (CSS :before content property on a span element)](https://aria-at.w3.org/data-management/link-css) | Not started | Not started
+[Media Seek Slider](https://aria-at.w3.org/data-management/seek-slider) | Not started | Not started
 [Modal Dialog](https://aria-at.w3.org/data-management/modal-dialog) | Approved | Not started
 [Navigation Menu Button](https://aria-at.w3.org/data-management/menu-button-navigation) | Not Started | Not started
 [Radio Group Example Using aria-activedescendant](https://aria-at.w3.org/data-management/radiogroup-aria-activedescendant)| in Review| Not started
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
 
-#### 3 refactored plans in draft review
+#### Three refactored plans in draft review
 
 1. [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)
-1. [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)
-1. [Media Seek Slider](https://aria-at.w3.org/data-management/seek-slider)
+1. Blocked by app issue 1352: [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)
+1. On hold until next JAWS update: [Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641): We will re-run after JAWS same-page link changes are released(expected in May).
 
 #### Test plan updates in progress
 
-1. [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)
-
-#### Testing on hold
-
-* [Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641): We will re-run after JAWS same-page link changes are released(expected in May).
+* Refactor of ratings radio group in progress
 
 ### Testing Radio group with roving tab index
 
@@ -49,14 +46,9 @@ Plan | Vispero | Apple
 * [Feedback: "Navigate forwards to a checked radio button within a radio group" (Radio Group Example Using Roving tabindex, Test 9, V25.02.12) · Issue #1221 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1221)
 * [JAWS results Conflicts Radio Group Example Using Roving tabindex V25.02.12 | ARIA-AT](https://aria-at.w3.org/test-queue/357/conflicts)
 
-### Testing Media Seek Slider
-
-* [Inconsistent Assertion Results: Negative Assertions and "left right" Interpretation · Issue #1215 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1215)
-* [Conflicts Media Seek Slider V25.03.14 | ARIA-AT](https://aria-at.w3.org/test-queue/375/conflicts)
-
 ### App issue 1352 - Changes for negative side effects and untestable assertions
 
-* [Change unexpected behaviors to negative side effects and add a "is test blocked" question to test runner · Issue #1352 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1352)
+[Change unexpected behaviors to negative side effects and add a "is test blocked" question to test runner · Issue #1352 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1352)
 
 ### Issue 1213 - Minimum version requirements
 
