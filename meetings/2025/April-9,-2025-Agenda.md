@@ -55,6 +55,10 @@ Plan | Vispero | Apple
 
 [Change unexpected behaviors to negative side effects and add a "is test blocked" question to test runner · Issue #1352 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1352)
 
+### App issue 1162 - Automated updating of reports for new AT releases
+
+[UI for automatically starting automation runs with results for previous AT version · Issue #1162 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1162)
+
 ### Issue 1213 - Minimum version requirements
 
 [Policy for minimum AT versions when adding plans to Test Queue · Issue #1213 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1213)
@@ -62,6 +66,15 @@ Plan | Vispero | Apple
 ### Issue 1211 - Reliability of app support for advancing new test plan versions
 
 [Consistency of app feature to merge test run results · Issue #1211 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1211)
+
+### App issue 1365 - Bot reliability reporting
+
+* [Consistency report for ARIA AT App bots · Issue #1365 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1365)
+* [20250403.consistency report · bocoup/aria-at-gh-actions-helper Wiki](https://github.com/bocoup/aria-at-gh-actions-helper/wiki/20250403.consistency-report)
+
+### App issue 1367 - Prototyping decisions for manual testing on mobile
+
+[Questions on Mobile ATs Screen Reader Capture approach · Issue #1367 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1367)
 
 ### Issue 1212 - Sandbox testing of test plan changes
 
