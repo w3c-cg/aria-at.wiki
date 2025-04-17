@@ -22,9 +22,9 @@ Plan | Vispero | Apple
 [Command Button](https://aria-at.w3.org/data-management/command-button)| Approved | In review
 [Disclosure Navigation Menu Example](https://aria-at.w3.org/data-management/disclosure-navigation) | In Review | Not Started
 [Link Example 1 (span element with text content)](https://aria-at.w3.org/data-management/link-span-text)| Approved | In review
-[Link Example 2 (img element with alt attribute)](https://aria-at.w3.org/data-management/link-img-alt) | Not started | Not started
-[Link Example 3 (CSS :before content property on a span element)](https://aria-at.w3.org/data-management/link-css) | Not started | Not started
-[Media Seek Slider](https://aria-at.w3.org/data-management/seek-slider) | Not started | Not started
+[Link Example 2 (img element with alt attribute)](https://aria-at.w3.org/data-management/link-img-alt) | In Review | Not started
+[Link Example 3 (CSS :before content property on a span element)](https://aria-at.w3.org/data-management/link-css) | In Review | Not started
+[Media Seek Slider](https://aria-at.w3.org/data-management/seek-slider) | In Review | Not started
 [Modal Dialog](https://aria-at.w3.org/data-management/modal-dialog) | Approved | Not started
 [Navigation Menu Button](https://aria-at.w3.org/data-management/menu-button-navigation) | Not Started | Not started
 [Radio Group Example Using aria-activedescendant](https://aria-at.w3.org/data-management/radiogroup-aria-activedescendant)| in Review| Not started
@@ -32,43 +32,47 @@ Plan | Vispero | Apple
 
 #### Four refactored plans in draft review
 
-1. [Rating Radio Group Example](https://www.w3.org/WAI/ARIA/apg/patterns/radio/examples/radio-rating/)
-1. [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)
-1. Blocked by app issue 1352: [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)
-1. On hold until next JAWS update so we can collect accurate output: [Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641): We will re-run after JAWS same-page link changes are released(expected in May).
+1. In-progress: [Rating Radio Group Example](https://www.w3.org/WAI/ARIA/apg/patterns/radio/examples/radio-rating/)
+1. Blocked by JAWS setsize/posinset result conflicts: [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)
+1. Blocked: [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider):
+    * NVDA results blocked by [app issue 1352](https://github.com/w3c/aria-at-app/issues/1352)
+    * Test plan will need to be revised after resolution of [APG issue 3257](https://github.com/w3c/aria-practices/issues/3257)
+1. On hold: [Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641): We will re-run after JAWS same-page link changes are released(expected in May).
+    * Completed revisions to assertions for activate link test.
+    * Re-run with JAWS after JAWS May update is released to capture accurate output.
 
 #### Test plan updates in progress
 
 * April 25 target: [Example Disclosure Navigation Menu with Top-Level Links | APG | WAI | W3C](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-navigation-hybrid/)
 
-### Testing Radio group with roving tab index
+### Testing of Rating Radio Group
 
-* NVDA and VoiceOver complete!
-* [Feedback: "Navigate forwards to a checked radio button within a radio group" (Radio Group Example Using Roving tabindex, Test 9, V25.02.12) · Issue #1221 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1221)
-* [JAWS results Conflicts Radio Group Example Using Roving tabindex V25.02.12 | ARIA-AT](https://aria-at.w3.org/test-queue/357/conflicts)
-
-### Testing vertical temperature slider
-
-* [JAWS results conflicts](https://aria-at.w3.org/test-queue/380/conflicts#main)
-* [NVDA results conflicts](https://aria-at.w3.org/test-queue/379/conflicts#main)
+* Assign testers
 
 ### Re-run of JAWS for color viewer slider
 
-* JAWS bugs have been fixed
-* If testers available, goal: update report for test plan currently in candidate review
-
-### Issue 1355 - Version of Bot used for a run
-
-[Improvement to AtVersion and AT minimum version · Issue #1355 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1355)
-
-### App issue 1162 - Automated updating of reports for new AT releases
-
-[UI for automatically starting automation runs with results for previous AT version · Issue #1162 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1162)
-
+* Check in on testing
+* Why are there duplicate rows in test queue table?
 
 ### App issue 1367 - Prototyping decisions for manual testing on mobile
 
 [Questions on Mobile ATs Screen Reader Capture approach · Issue #1367 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1367)
+
+### Capturing lessons learned from JAWS AT driver experience
+
+* Vispero faced significant getting started challenges.
+* Discuss plan for capturing lessons learned.
+
+### Issue 1355 - Version of Bot used for a run
+
+* Issue: [Improvement to AtVersion and AT minimum version · Issue #1355 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1355)
+* PR: [fix: \`releasedAt\` attribute-related fixes by howard-e · Pull Request #1356 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/pull/1356)
+* Review expected behaviors
+
+### App issue 1162 - Automated updating of reports for new AT releases
+
+* [UI for automatically starting automation runs with results for previous AT version · Issue #1162 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1162)
+* Review feedback provided by Isabel and matt
 
 ### Issue 1212 - Sandbox testing of test plan changes
 
