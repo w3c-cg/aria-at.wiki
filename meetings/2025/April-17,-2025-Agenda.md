@@ -71,8 +71,8 @@ Plan | Vispero | Apple
 
 ### App issue 1162 - Automated updating of reports for new AT releases
 
-* [UI for automatically starting automation runs with results for previous AT version · Issue #1162 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1162)
-* Review feedback provided by Isabel and matt
+* [Issue 1162 - UI for automatically starting automation runs with results for previous AT version](https://github.com/w3c/aria-at-app/issues/1162)
+* Review [feedback provided by Isabel and matt](https://docs.google.com/document/d/1eGhwq3cqryaAikvIKnLgaAA6iTLZ_MWa28ZxmmtC3pA/edit?tab=t.0#heading=h.kghksqgdkv63)
 
 ### Issue 1212 - Sandbox testing of test plan changes
 
