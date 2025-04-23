@@ -8,10 +8,28 @@
 
 ### Current status
 
-* Goal for June 30, 2025: TBD
+* Goal for June 30, 2025: 25 total candidate and recommended plans
 * [Test plan update tracker in Google Sheets](https://docs.google.com/spreadsheets/d/14QIhQB9ufdUdZNhb3TNZzoZkGBq0oHawft-S5pm0ioY/edit?gid=0#gid=0)
 
-#### 14 refactored plans in candidate review
+#### Four plans in draft review
+
+1. In-progress: [Rating Radio Group Example](https://www.w3.org/WAI/ARIA/apg/patterns/radio/examples/radio-rating/)
+1. Blocked by JAWS setsize/posinset result conflicts: [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)
+1. Blocked: [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider):
+    * NVDA results blocked by [app issue 1352](https://github.com/w3c/aria-at-app/issues/1352)
+    * Test plan will need to be revised after resolution of [APG issue 3257](https://github.com/w3c/aria-practices/issues/3257)
+1. On hold: [Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641): We will re-run after JAWS same-page link changes are released(expected in May).
+    * Completed revisions to assertions for activate link test.
+    * Re-run with JAWS after JAWS May update is released to capture accurate output.
+
+#### Coming next to draft review
+
+* April 25 target: [Disclosure (Show/Hide) of Answers to Frequently Asked Questions](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-faq/)
+* May 2 target: [Disclosure (Show/Hide) of Image Description](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-image-description/)
+* May 9 target: [Accordion]()https://www.w3.org/WAI/ARIA/apg/patterns/accordion/examples/accordion/)
+* May 16 target: [Disclosure (Show/Hide) Navigation Menu with Top-Level Links](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-navigation-hybrid/)
+
+#### 14 plans in candidate review
 
 Plan | Vispero | Apple
 --- | --- | ---
@@ -30,29 +48,17 @@ Plan | Vispero | Apple
 [Radio Group Example Using aria-activedescendant](https://aria-at.w3.org/data-management/radiogroup-aria-activedescendant)| in Review| Not started
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
 
-#### Four refactored plans in draft review
-
-1. In-progress: [Rating Radio Group Example](https://www.w3.org/WAI/ARIA/apg/patterns/radio/examples/radio-rating/)
-1. Blocked by JAWS setsize/posinset result conflicts: [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)
-1. Blocked: [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider):
-    * NVDA results blocked by [app issue 1352](https://github.com/w3c/aria-at-app/issues/1352)
-    * Test plan will need to be revised after resolution of [APG issue 3257](https://github.com/w3c/aria-practices/issues/3257)
-1. On hold: [Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641): We will re-run after JAWS same-page link changes are released(expected in May).
-    * Completed revisions to assertions for activate link test.
-    * Re-run with JAWS after JAWS May update is released to capture accurate output.
-
-#### Test plan updates in progress
-
-* April 25 target: [Example Disclosure Navigation Menu with Top-Level Links | APG | WAI | W3C](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-navigation-hybrid/)
-
 ### Testing of Rating Radio Group
 
-* Assign testers
+* Check-in on progress
 
 ### Re-run of JAWS for color viewer slider
 
-* Check in on testing
-* Why are there duplicate rows in test queue table?
+* Check in on progress
+
+### Issue 1221 - Conflicting JAWS results in radio group tests
+
+[Conflicting JAWS results for tests 9, 10, and 15 when testing Radio Group Example Using Roving tabindex, test plan V25.02.12 · Issue #1221 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1221#issue-2948183453)
 
 ### Issue 1212 - Sandbox testing of test plan changes
 
