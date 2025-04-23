@@ -68,6 +68,10 @@ Plan | Vispero | Apple
 
 [Candidate review page - Sort by target date and omit approved plans from AT-specific tables · Issue #1382 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1382)
 
+### Issue 1214 - AT version recorded for reports where bots collected some of the responses
+
+[Updating bot run AT/browser version info · Issue #1214 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1214)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2025/04/23-aria-at-minutes.html)
