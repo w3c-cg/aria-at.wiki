@@ -18,7 +18,7 @@
 1. Blocked: [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider):
     * NVDA results blocked by [app issue 1352](https://github.com/w3c/aria-at-app/issues/1352)
     * Test plan will need to be revised after resolution of [APG issue 3257](https://github.com/w3c/aria-practices/issues/3257)
-1. On hold: [Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641): We will re-run after JAWS same-page link changes are released(expected in May).
+1. On hold: [Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641):
     * Completed revisions to assertions for activate link test.
     * Re-run with JAWS after JAWS May update is released to capture accurate output.
 
@@ -26,7 +26,7 @@
 
 * April 25 target: [Disclosure (Show/Hide) of Answers to Frequently Asked Questions](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-faq/)
 * May 2 target: [Disclosure (Show/Hide) of Image Description](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-image-description/)
-* May 9 target: [Accordion]()https://www.w3.org/WAI/ARIA/apg/patterns/accordion/examples/accordion/)
+* May 9 target: [Accordion](https://www.w3.org/WAI/ARIA/apg/patterns/accordion/examples/accordion/)
 * May 16 target: [Disclosure (Show/Hide) Navigation Menu with Top-Level Links](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-navigation-hybrid/)
 
 #### 14 plans in candidate review
