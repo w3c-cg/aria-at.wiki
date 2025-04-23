@@ -64,6 +64,10 @@ Plan | Vispero | Apple
 
 [Non-production testing for test plan changes · Issue #1212 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1212)
 
+### App issue 1382 - Candidate review improvement
+
+[Candidate review page - Sort by target date and omit approved plans from AT-specific tables · Issue #1382 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1382)
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2025/04/23-aria-at-minutes.html)
