@@ -29,7 +29,7 @@
 * May 9 target: [Accordion](https://www.w3.org/WAI/ARIA/apg/patterns/accordion/examples/accordion/)
 * May 16 target: [Disclosure (Show/Hide) Navigation Menu with Top-Level Links](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-navigation-hybrid/)
 
-#### 14 plans in candidate review
+#### 15 plans in candidate review
 
 Plan | Vispero | Apple
 --- | --- | ---
@@ -58,13 +58,14 @@ Plan | Vispero | Apple
 
 [4 conflicts in JAWS results for Color Viewer Slider V24.12.04](https://aria-at.w3.org/test-queue/383/conflicts)
 
-### Issue 1221 - Conflicting JAWS results in radio group tests
-
-[Conflicting JAWS results for tests 9, 10, and 15 when testing Radio Group Example Using Roving tabindex, test plan V25.02.12 · Issue #1221 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1221#issue-2948183453)
-
 ### Issue 1214 - AT version recorded for reports where bots collected some of the responses
 
-[Updating bot run AT/browser version info · Issue #1214 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1214)
+* Continue discussion from last week
+* [Updating bot run AT/browser version info · Issue #1214 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1214)
+
+### Issue 1240 - Reporting feedback on bot output and performance
+
+[Clarification Needed: Process for Handling VoiceOver/NVDA Bot Speech Output Feedback · Issue #1240 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1240)
 
 ## Meeting Resources
 
