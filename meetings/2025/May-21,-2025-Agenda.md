@@ -70,9 +70,9 @@ Plan | Vispero | Apple
 
 Next step for [Review/update NVDA browse mode arrow commands in all radio test plans · Issue #1246 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1246).
 
-### Issue 1298
+### Issue 1298 - Inconsistent VO behavior
 
-
+[Issue #1298 - VoiceOver Bot / any browser - Expected button states are inconsistent in Disclosure Nav tests](https://github.com/w3c/aria-at-app/issues/1298)
 
 ## Meeting Resources
 
