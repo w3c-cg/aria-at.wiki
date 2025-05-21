@@ -40,34 +40,35 @@ Plan | Vispero | Apple
 [Command Button](https://aria-at.w3.org/data-management/command-button)| Approved | In review
 [Disclosure Navigation Menu Example](https://aria-at.w3.org/data-management/disclosure-navigation) | In Review | Not Started
 [Link Example 1 (span element with text content)](https://aria-at.w3.org/data-management/link-span-text)| Approved | In review
-[Link Example 2 (img element with alt attribute)](https://aria-at.w3.org/data-management/link-img-alt) | In Review | Not started
+[Link Example 2 (img element with alt attribute)](https://aria-at.w3.org/data-management/link-img-alt) | Approved | Not started
 [Link Example 3 (CSS :before content property on a span element)](https://aria-at.w3.org/data-management/link-css) | In Review | Not started
 [Media Seek Slider](https://aria-at.w3.org/data-management/seek-slider) | In Review | Not started
 [Modal Dialog](https://aria-at.w3.org/data-management/modal-dialog) | Approved | Not started
 [Navigation Menu Button](https://aria-at.w3.org/data-management/menu-button-navigation) | Not Started | Not started
-[Radio Group Example Using aria-activedescendant](https://aria-at.w3.org/data-management/radiogroup-aria-activedescendant)| in Review| Not started
-[Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)|Not Started|Not started
+[Radio Group Example Using aria-activedescendant](https://aria-at.w3.org/data-management/radiogroup-aria-activedescendant)| Approved | Not started
+[Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)|In Review|Not started
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
 
 ### Re-run of JAWS for color viewer slider
 
+* Check-in on progress
 * [4 conflicts in JAWS results for Color Viewer Slider V24.12.04](https://aria-at.w3.org/test-queue/383/conflicts)
 * Related to min and max announcement.
 * Need to validate Hadi's results.
 
-### Arrow keys in NVDA test plans
+### PR 1245 - Accordion test plan
 
-* [Issue 1242: NVDA Feedback: missing arrow key commands in tests 7 through 10 in Radio Group Example Using Roving tabindex, V25.02.12](https://github.com/w3c/aria-at/issues/1242)
-* [Issue 1243: NVDA Feedback: Missing arrow key commands in test 7 through 10 in Radio Group Example Using aria-activedescendant, V25.02.12](https://github.com/w3c/aria-at/issues/1243)
+* Need to make decisions about some assertion priorities
+* [See comment on PR](https://github.com/w3c/aria-at/pull/1245#issuecomment-2898179753)
 
-Consider: [Conflicts in NVDA results for Rating Radio Group V25.04.22](https://aria-at.w3.org/test-queue/393/conflicts#main):
-* Should we keep insert+up in the plan?
-* NVDA behavior in rating radio group is inconsistent with how NVDA behaves in other semantically equivalent scenarios.
-* Should we consider adding arrow keys to tests 7 through 10 like in other radio test plans?
+### Issue 1389 - Recording AT/Browser versions for runs started with bots
 
-### App issue 1298 about VO bot inconsistencies
+[Updating bot run AT/browser version info · Issue #1389 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1389#issuecomment-2881677859)
 
-[VoiceOver Bot / any browser - Expected button states are inconsistent in Disclosure Nav tests · Issue #1298 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1298)
+### Issue 1246 - Arrow keys in NVDA test plans
+
+Next step for [Review/update NVDA browse mode arrow commands in all radio test plans · Issue #1246 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1246).
+
 
 ## Meeting Resources
 
