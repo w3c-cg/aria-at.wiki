@@ -60,6 +60,7 @@ Plan | Vispero | Apple
 
 * Need to make decisions about some assertion priorities
 * [See comment on PR](https://github.com/w3c/aria-at/pull/1245#issuecomment-2898179753)
+* [Preview of accordion test plan](https://deploy-preview-1245--aria-at.netlify.app/review/accordion)
 
 ### Issue 1389 - Recording AT/Browser versions for runs started with bots
 
