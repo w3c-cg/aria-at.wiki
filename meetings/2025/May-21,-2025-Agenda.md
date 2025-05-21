@@ -70,6 +70,9 @@ Plan | Vispero | Apple
 
 Next step for [Review/update NVDA browse mode arrow commands in all radio test plans · Issue #1246 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1246).
 
+### Issue 1298
+
+
 
 ## Meeting Resources
 
