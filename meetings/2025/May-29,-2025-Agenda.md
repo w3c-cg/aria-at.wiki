@@ -47,18 +47,6 @@ Plan | Vispero | Apple
 [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)|In Review|Not started
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
 
-### Re-run of JAWS for color viewer slider
-
-* Check-in on progress
-* [4 conflicts in JAWS results for Color Viewer Slider V24.12.04](https://aria-at.w3.org/test-queue/383/conflicts)
-* Related to min and max announcement.
-* Need to validate Hadi's results.
-
-### PR 1245 - Accordion test plan
-
-* [Preview of accordion test plan](https://deploy-preview-1245--aria-at.netlify.app/review/accordion)
-
-
 ### App release 1.15.0
 
 * [Change log](https://github.com/w3c/aria-at-app/blob/development/CHANGELOG.md)
@@ -66,17 +54,34 @@ Plan | Vispero | Apple
     * Automated updating of reports for new screen reader releases
     * Improvements to candidate review for screen reader developers
 
-### Issue 1389 - Recording AT/Browser versions for runs started with bots
-
-[Updating bot run AT/browser version info · Issue #1389 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1389#issuecomment-2881677859)
-
-### Issue 1246 - Arrow keys in NVDA test plans
-
-Next step for [Review/update NVDA browse mode arrow commands in all radio test plans · Issue #1246 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1246).
-
 ### Issue 1298 - Inconsistent VO behavior
 
 [Issue #1298 - VoiceOver Bot / any browser - Expected button states are inconsistent in Disclosure Nav tests](https://github.com/w3c/aria-at-app/issues/1298)
+
+### Re-run JAWS report for color viewer slider
+
+* Check-in on progress
+* [4 conflicts in JAWS results for Color Viewer Slider V24.12.04](https://aria-at.w3.org/test-queue/383/conflicts)
+* Related to min and max announcement.
+* Need to validate Hadi's results.
+
+### Issue 1246 - Arrow keys in NVDA test plans
+
+* [Review/update NVDA browse mode arrow commands in all radio test plans · Issue #1246 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1246).
+* Check-in on re-running NVDA report for Radio Group Example Using aria-activedescendant
+
+### Re-run of JAWS report for Radio Group Example Using Roving tabindex
+
+* Discovered that previously recorded failures are no longer reproduceable.
+* Assign testers
+
+### Run of accordion test plan
+
+* Assign testers
+
+### Issue 1389 - Recording AT/Browser versions for runs started with bots
+
+[Updating bot run AT/browser version info · Issue #1389 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1389#issuecomment-2881677859)
 
 ## Meeting Resources
 
