@@ -25,9 +25,7 @@
 #### Coming next to draft review
 
 * May 16 target: [Accordion](https://www.w3.org/WAI/ARIA/apg/patterns/accordion/examples/accordion/)
-* Delayed to July (previously April 25 target): [Disclosure (Show/Hide) of Answers to Frequently Asked Questions](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-faq/)
-* Delayed to July (previously May 2 target): [Disclosure (Show/Hide) of Image Description](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-image-description/)
-* Delayed to July (previously May 16 target): [Disclosure (Show/Hide) Navigation Menu with Top-Level Links](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/examples/disclosure-navigation-hybrid/)
+* May 26 target: [Date Picker Spin Button Example](https://www.w3.org/WAI/ARIA/apg/patterns/spinbutton/examples/datepicker-spinbuttons/)
 
 #### 15 plans in candidate review
 
@@ -59,6 +57,14 @@ Plan | Vispero | Apple
 ### PR 1245 - Accordion test plan
 
 * [Preview of accordion test plan](https://deploy-preview-1245--aria-at.netlify.app/review/accordion)
+
+
+### App release 1.15.0
+
+* [Change log](https://github.com/w3c/aria-at-app/blob/development/CHANGELOG.md)
+* Highlights:
+    * Automated updating of reports for new screen reader releases
+    * Improvements to candidate review for screen reader developers
 
 ### Issue 1389 - Recording AT/Browser versions for runs started with bots
 
