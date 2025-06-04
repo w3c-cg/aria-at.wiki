@@ -12,20 +12,21 @@
 * Current status: 15 candidate plans
 * [Test plan update tracker in Google Sheets](https://docs.google.com/spreadsheets/d/14QIhQB9ufdUdZNhb3TNZzoZkGBq0oHawft-S5pm0ioY/edit?gid=0#gid=0)
 
-#### 3 plans in draft review
-
-1. In progress: [Rating Radio Group Example](https://www.w3.org/WAI/ARIA/apg/patterns/radio/examples/radio-rating/)
+#### 4 plans in draft review
+1. In progress: [Accordion Test Plan](https://aria-at.w3.org/data-management/accordion)
+1. On hold: [Rating Radio Group Example](https://www.w3.org/WAI/ARIA/apg/patterns/radio/examples/radio-rating/)
+    * NVDA reports blocked by potential test plan revisions of arrow key commands (issue 1246)
 1. On hold: [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider):
+    * Needed test plan revisions blocked by [APG issue 3257](https://github.com/w3c/aria-practices/issues/3257), which is planned for May 29.
     * NVDA results blocked by [app issue 1352](https://github.com/w3c/aria-at-app/issues/1352)
-    * Test plan will need to be revised after resolution of [APG issue 3257](https://github.com/w3c/aria-practices/issues/3257), which is planned for May 29.
 1. On hold: [Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641):
+    * JAWS report blocked: To optimize manual tester efficiency, waiting on July JAWS update to get new behaviors.
     * Completed revisions to assertions for activate link test.
-    * Re-run with JAWS after JAWS July update is released to capture accurate output.
 
 #### Coming next to draft review
 
-* May 16 target: [Accordion](https://www.w3.org/WAI/ARIA/apg/patterns/accordion/examples/accordion/)
-* May 26 target: [Date Picker Spin Button Example](https://www.w3.org/WAI/ARIA/apg/patterns/spinbutton/examples/datepicker-spinbuttons/)
+* June 6 target: 
+* Due to concerns with APG example, decided to delay [Date Picker Spin Button Example](https://www.w3.org/WAI/ARIA/apg/patterns/spinbutton/examples/datepicker-spinbuttons/).
 
 #### 15 plans in candidate review
 
