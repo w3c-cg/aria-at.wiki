@@ -25,7 +25,7 @@
 
 #### Coming next to draft review
 
-* June 6 target: 
+* June 10 target: [Example of Tabs with Automatic Activation](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/examples/tabs-automatic/)
 * Due to concerns with APG example, decided to delay [Date Picker Spin Button Example](https://www.w3.org/WAI/ARIA/apg/patterns/spinbutton/examples/datepicker-spinbuttons/).
 
 #### 15 plans in candidate review
@@ -48,17 +48,6 @@ Plan | Vispero | Apple
 [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)|In Review|Not started
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
 
-### App release 1.15.0
-
-* [Change log](https://github.com/w3c/aria-at-app/blob/development/CHANGELOG.md)
-* Highlights:
-    * Automated updating of reports for new screen reader releases
-    * Improvements to candidate review for screen reader developers
-
-### Issue 1298 - Inconsistent VO behavior
-
-[Issue #1298 - VoiceOver Bot / any browser - Expected button states are inconsistent in Disclosure Nav tests](https://github.com/w3c/aria-at-app/issues/1298)
-
 ### Re-run JAWS report for color viewer slider
 
 * Check-in on progress
@@ -68,13 +57,14 @@ Plan | Vispero | Apple
 
 ### Issue 1246 - Arrow keys in NVDA test plans
 
+* Blocking NVDA reporting for all radio plans
 * [Review/update NVDA browse mode arrow commands in all radio test plans · Issue #1246 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1246).
 * Check-in on re-running NVDA report for Radio Group Example Using aria-activedescendant
 
 ### Re-run of JAWS report for Radio Group Example Using Roving tabindex
 
 * Discovered that previously recorded failures are no longer reproduceable.
-* Assign testers
+* Check-in on progress
 
 ### Run of accordion test plan
 
