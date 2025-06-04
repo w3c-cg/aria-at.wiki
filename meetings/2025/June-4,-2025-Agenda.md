@@ -15,9 +15,9 @@
 #### 4 plans in draft review
 1. In progress: [Accordion Test Plan](https://aria-at.w3.org/data-management/accordion)
 1. On hold: [Rating Radio Group Example](https://www.w3.org/WAI/ARIA/apg/patterns/radio/examples/radio-rating/)
-    * NVDA reports blocked by potential test plan revisions of arrow key commands (issue 1246)
+    * NVDA reports blocked by potential need to revise arrow key commands in test plans ([issue 1246](https://github.com/w3c/aria-at/issues/1246))
 1. On hold: [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider):
-    * Needed test plan revisions blocked by [APG issue 3257](https://github.com/w3c/aria-practices/issues/3257), which is planned for May 29.
+    * Needed test plan revisions blocked by [APG issue 3257](https://github.com/w3c/aria-practices/issues/3257), which is planned for June 17.
     * NVDA results blocked by [app issue 1352](https://github.com/w3c/aria-at-app/issues/1352)
 1. On hold: [Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641):
     * JAWS report blocked: To optimize manual tester efficiency, waiting on July JAWS update to get new behaviors.
