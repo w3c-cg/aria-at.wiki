@@ -53,6 +53,11 @@ Plan | Vispero | Apple
 
 [Updating bot run AT/browser version info · Issue #1389 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1389#issuecomment-2881677859)
 
+### App issue 1352 check-in
+
+* Isabel and Matt tested in staging and provided feedback; none of it is blocking.
+* Plan for fixes and deployments.
+
 ### Re-run JAWS report for color viewer slider
 
 * Check-in on progress
