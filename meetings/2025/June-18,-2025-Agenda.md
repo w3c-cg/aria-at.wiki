@@ -10,8 +10,10 @@
 ### Current status
 
 * Goal for June 30, 2025: 23 total candidate and recommended plans
-* Current status: 15 candidate plans
+* Current status: 15 candidate plans with 4 in draft review
 * [Test plan update tracker in Google Sheets](https://docs.google.com/spreadsheets/d/14QIhQB9ufdUdZNhb3TNZzoZkGBq0oHawft-S5pm0ioY/edit?gid=0#gid=0)
+* Thank you for resolution of the 15 conflicts in JAWS report for Radio Group Example Using Roving tabindex!
+* We now have up-to-date and accurate data in the report for Vispero.
 
 #### 4 plans in draft review
 1. In progress: [Accordion Test Plan](https://aria-at.w3.org/data-management/accordion)
@@ -49,26 +51,26 @@ Plan | Vispero | Apple
 [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)|In Review|Not started
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
 
-### App issue 1352 check-in
+### App issue 1430 - Improvements to new experience for marking commands untestable
 
-* Isabel and Matt tested in staging and provided feedback; none of it is blocking.
-* Plan for fixes and deployments.
+* The ability to mark a command untestable is now available.
+* The Bocoup team is working on implementing the most important feedback received during testing of the new feature.
+* [Improvement to the “unexpected behaviors” to “negative side effects” feature · Issue #1430 · w3c/aria-at-app](https://github.com/w3c/aria-at-app/issues/1430)
 
 ### Re-run JAWS report for color viewer slider
 
 * Check-in on progress
-* [4 conflicts in JAWS results for Color Viewer Slider V24.12.04](https://aria-at.w3.org/test-queue/383/conflicts)
+* [2 (down from 4) remaining conflicts in JAWS results for Color Viewer Slider V24.12.04](https://aria-at.w3.org/test-queue/383/conflicts)
 * Related to min and max announcement.
 * Need to validate Hadi's results.
-
-### Re-run of JAWS report for Radio Group Example Using Roving tabindex
-
-* Plan resolution of [15 conflicting results](https://aria-at.w3.org/test-queue/398/conflicts)
 
 ### Run of accordion test plan
 
 * Check-in on progress
-* Assign testers
+
+### Conflicting results in Rating Radio Group
+
+[Conflicting NVDA results for  Rating Radio Group V25.04.22 | ARIA-AT](https://aria-at.w3.org/test-queue/393/conflicts)
 
 ## Meeting Resources
 
