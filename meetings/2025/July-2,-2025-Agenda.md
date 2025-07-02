@@ -3,16 +3,14 @@
 ### Review agenda and next meeting dates
 
 * Requests for changes to agenda?
-* No meeting Thursday June 26
-* Next CG meeting: TBD
+* Matt out July 10 and 16. 
+* Next CG meeting: Thursday July 24
 * Next AT Driver Subgroup meeting: Monday July 14
-
-Matt out July 10 and 16. It could be helpful to have check-in meetings for people running tests so we can complete testing for accordion and tabs.
 
 ### Current status
 
-* Goal for June 30, 2025: 23 total candidate and recommended plans
-* Current status: 15 candidate plans with 4 in draft review
+* Goal for June 30, 2025: 23 total candidate and recommended plans; Achieved 15 + 4 in draft review.
+* Discuss July focus on building shareable milestone.
 * [Test plan update tracker in Google Sheets](https://docs.google.com/spreadsheets/d/14QIhQB9ufdUdZNhb3TNZzoZkGBq0oHawft-S5pm0ioY/edit?gid=0#gid=0)
 
 #### 4 plans in draft review
@@ -50,19 +48,9 @@ Plan | Vispero | Apple
 [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)|In Review|Not started
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
 
-### Re-run JAWS report for color viewer slider
-
-* Check-in on progress
-* [2 (down from 4) remaining conflicts in JAWS results for Color Viewer Slider V24.12.04](https://aria-at.w3.org/test-queue/383/conflicts)
-* Related to min and max announcement.
-
 ### Run of accordion test plan
 
 * Check-in on progress
-
-### Conflicting results in Rating Radio Group
-
-[Conflicting NVDA results for  Rating Radio Group V25.04.22 | ARIA-AT](https://aria-at.w3.org/test-queue/393/conflicts)
 
 ### Piloting android test runner prototype
 
