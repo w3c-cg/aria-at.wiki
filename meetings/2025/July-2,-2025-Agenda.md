@@ -50,7 +50,8 @@ Plan | Vispero | Apple
 
 ### Run of accordion test plan
 
-* Check-in on progress
+* [Issue 1262: Feedback: "Operate a collapsed accordion header" (Accordion, Test 8, Command "'Space' (browse mode on)", V25.06.04)](https://github.com/w3c/aria-at/issues/1262)
+* [Issue 1261: Feedback: "Navigate backwards to an expanded accordion header" (Accordion, Test 2, Command "'Shift Tab' (focus mode on)", V25.06.04)](https://github.com/w3c/aria-at/issues/1261)
 
 ### Piloting android test runner prototype
 
