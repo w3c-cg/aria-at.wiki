@@ -1,16 +1,15 @@
-## Agenda for July 2, 2025 Community Group Meeting
+## Agenda for July 24, 2025 Community Group Meeting
 
 ### Review agenda and next meeting dates
 
 * Requests for changes to agenda?
-* Matt out July 10 and 16. 
-* Next CG meeting: Thursday July 24
-* Next AT Driver Subgroup meeting: Monday July 14
+* Next CG meeting: Wednesday July 30
+* Next AT Driver Subgroup meeting: Monday August 11
 
 ### Current status
 
-* Goal for June 30, 2025: 23 total candidate and recommended plans; Achieved 15 + 4 in draft review.
-* Discuss July focus on building shareable milestone.
+* 2025 year-end goal: TBD 
+* June 30, 2025 target: 23 total candidate and recommended plans; Achieved 15 + 4 in draft review.
 * [Test plan update tracker in Google Sheets](https://docs.google.com/spreadsheets/d/14QIhQB9ufdUdZNhb3TNZzoZkGBq0oHawft-S5pm0ioY/edit?gid=0#gid=0)
 
 #### 4 plans in draft review
@@ -56,18 +55,25 @@ Plan | Vispero | Apple
 
 ### Run of accordion test plan
 
-* Check-in on progress
+* JAWS conflict: Issue 1269: [Feedback: "Navigate backwards to an expanded accordion header" (Accordion, Test 2, Command "'Shift Tab' (PC cursor active)"](https://github.com/w3c/aria-at/issues/1269)
+* NVDA conflict: [Issue #1270: "Navigate backwards to an expanded accordion header" (Accordion, Test 2](https://github.com/w3c/aria-at/issues/1270)
+* NVDA conflict: Issue 1271: ["Request information about an expanded accordion header" (Accordion, Test 5](https://github.com/w3c/aria-at/issues/1271)
 
-### Conflicting results in Rating Radio Group
+### TPAC
 
-[Conflicting NVDA results for  Rating Radio Group V25.04.22 | ARIA-AT](https://aria-at.w3.org/test-queue/393/conflicts)
+* Registration open
+* Discuss planning
 
 ### Piloting android test runner prototype
 
 [Android Results Capture Prototype Workflow · w3c/aria-at-app Wiki](https://github.com/w3c/aria-at-app/wiki/Android-Results-Capture-Prototype-Workflow)
 
+### Automated report updates feature
+
+* Carmen walk us through issues requiring input
+
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2025/07/02-aria-at-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2025/07/24-aria-at-minutes.html)
 * [Calendar for ARIA-AT Community Group](https://www.w3.org/groups/cg/aria-at/calendar)
 * [[All Meetings|Meetings]]
