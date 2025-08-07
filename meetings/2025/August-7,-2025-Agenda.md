@@ -1,31 +1,31 @@
-## Agenda for July 30, 2025 Community Group Meeting
+## Agenda for Auguest 7, 2025 Community Group Meeting
 
 ### Review agenda and next meeting dates
 
 * Requests for changes to agenda?
-* Next CG meeting: Wednesday July 30
+* Next CG meeting: Wednesday August 13
 * Next AT Driver Subgroup meeting: Monday August 11
 
 ### Current status
 
 * 2025 year-end goal: TBD 
-* June 30, 2025 target: 23 total candidate and recommended plans; Achieved 15 + 4 in draft review.
 * [Test plan update tracker in Google Sheets](https://docs.google.com/spreadsheets/d/14QIhQB9ufdUdZNhb3TNZzoZkGBq0oHawft-S5pm0ioY/edit?gid=0#gid=0)
 
-#### 4 plans in draft review
+#### 5 plans in draft review
+
+1. In progress: [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)
 1. In progress: [Accordion Test Plan](https://aria-at.w3.org/data-management/accordion)
+1. In progress: [Tabs with Automatic Activation](https://aria-at.w3.org/data-management/tabs-automatic-activation)
 1. On hold: [Rating Radio Group Example](https://www.w3.org/WAI/ARIA/apg/patterns/radio/examples/radio-rating/)
     * NVDA reports blocked by potential need to revise arrow key commands in test plans ([issue 1246](https://github.com/w3c/aria-at/issues/1246))
-1. On hold: [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider):
-    * Test plan revisions needed to incorporate changes in the APG after resolution of [APG issue 3257](https://github.com/w3c/aria-practices/issues/3257), which is planned for June 17.
-    * NVDA results blocked by [app issue 1352](https://github.com/w3c/aria-at-app/issues/1352)
 1. On hold: [Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641):
     * JAWS report blocked: To optimize manual tester efficiency, waiting on July JAWS update to get new behaviors.
     * Completed revisions to assertions for activate link test.
 
 #### Coming next to draft review
 
-* June 20 target: [Example of Tabs with Automatic Activation](https://www.w3.org/WAI/ARIA/apg/patterns/tabs/examples/tabs-automatic/)
+1. [Disclosure of Answers to Frequently Asked Questions](https://aria-at.w3.org/data-management/disclosure-faq)
+1. [Tabs with Manual Activation](https://aria-at.w3.org/data-management/tabs-manual-activation)
 
 #### 15 plans in candidate review
 
@@ -47,20 +47,25 @@ Plan | Vispero | Apple
 [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)|In Review|Not started
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
 
-### Re-run JAWS report for color viewer slider
+### Running vertical temperature slider test plan
 
-* Check-in on progress
-* [2 (down from 4) remaining conflicts in JAWS results for Color Viewer Slider V24.12.04](https://aria-at.w3.org/test-queue/383/conflicts)
-* Related to min and max announcement.
+1. [Conflicting JAWS results](https://aria-at.w3.org/test-queue/434/conflicts#main)
+    * Isa and Joe recorded different output.
+    * Using different versions: Isa March release, Joe July release.
+1. [Conflicting NVDA results](https://aria-at.w3.org/test-queue/433/conflicts)
+    * Matching responses; Potential assertion verdict mistakes.
+    * Discuss using untestable for Test 2: Navigate backwards to a slider
+1. [Conflicting VO results](https://aria-at.w3.org/test-queue/432/conflicts)
+* Matching responses; Potential assertion verdict mistakes.
+* Discuss which side effect description to use in the final report.
 
-### Run of accordion test plan
+### Running accordion test plan
+
+* [Issue 1269: Conflicting JAWS results: "Navigate backwards to an expanded accordion header" (Accordion, Test 2, Command "'Shift Tab' (PC cursor active)"](https://github.com/w3c/aria-at/issues/1269#issue-3240186747)
+* Conflicting JAWS result in test 7: matching output, potential verdict error.
 
 * NVDA conflict: [Issue #1270: "Navigate backwards to an expanded accordion header" (Accordion, Test 2](https://github.com/w3c/aria-at/issues/1270)
 * NVDA conflict: Issue 1271: ["Request information about an expanded accordion header" (Accordion, Test 5](https://github.com/w3c/aria-at/issues/1271)
-
-### Conflicting results in Rating Radio Group
-
-[Conflicting NVDA results for  Rating Radio Group V25.04.22 | ARIA-AT](https://aria-at.w3.org/test-queue/393/conflicts)
 
 ### Piloting android test runner prototype
 
