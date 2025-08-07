@@ -63,9 +63,13 @@ Plan | Vispero | Apple
 
 * [Issue 1269: Conflicting JAWS results: "Navigate backwards to an expanded accordion header" (Accordion, Test 2, Command "'Shift Tab' (PC cursor active)"](https://github.com/w3c/aria-at/issues/1269#issue-3240186747)
 * Conflicting JAWS result in test 7: matching output, potential verdict error.
-
+* Conflicting VO results: Can be resolved withuse of the new untestable feature
 * NVDA conflict: [Issue #1270: "Navigate backwards to an expanded accordion header" (Accordion, Test 2](https://github.com/w3c/aria-at/issues/1270)
 * NVDA conflict: Issue 1271: ["Request information about an expanded accordion header" (Accordion, Test 5](https://github.com/w3c/aria-at/issues/1271)
+
+### Running tabs with automatic activation test plan
+
+[Issue 1273: Can't submit results for "Navigate forwards to a tab panel" (Tabs with Automatic Activation, Test 13](https://github.com/w3c/aria-at/issues/1273)
 
 ### Piloting android test runner prototype
 
@@ -73,6 +77,6 @@ Plan | Vispero | Apple
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2025/07/24-aria-at-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2025/08/07-aria-at-minutes.html)
 * [Calendar for ARIA-AT Community Group](https://www.w3.org/groups/cg/aria-at/calendar)
 * [[All Meetings|Meetings]]
