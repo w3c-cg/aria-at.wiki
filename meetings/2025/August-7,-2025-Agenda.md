@@ -69,7 +69,7 @@ Plan | Vispero | Apple
 
 ### Running tabs with automatic activation test plan
 
-[Issue 1273: Can't submit results for "Navigate forwards to a tab panel" (Tabs with Automatic Activation, Test 13](https://github.com/w3c/aria-at/issues/1273)
+[Issue 1273: Can't submit results for "Navigate forwards to a tab panel" (Tabs with Automatic Activation, Test 13)](https://github.com/w3c/aria-at/issues/1273)
 
 ### Piloting android test runner prototype
 
