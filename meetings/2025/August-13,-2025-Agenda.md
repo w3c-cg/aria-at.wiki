@@ -49,12 +49,14 @@ Plan | Vispero | Apple
 
 ### Running vertical temperature slider test plan
 
+Check in ... since last week:
+* NVDA conflicts resolved and report published!
+* We agreed Isabel will re-run with later JAWS version to see if that resolves JAWS conflicts.
+* App bug was preventing marking commands untestable for tests 8 and 9; is it resolved?
+
 1. [Conflicting JAWS results](https://aria-at.w3.org/test-queue/434/conflicts#main)
     * Isa and Joe recorded different output.
     * Using different versions: Isa March release, Joe July release.
-1. [Conflicting NVDA results](https://aria-at.w3.org/test-queue/433/conflicts)
-    * Matching responses; Potential assertion verdict mistakes.
-    * Discuss using untestable for Test 2: Navigate backwards to a slider
 1. [Conflicting VO results](https://aria-at.w3.org/test-queue/432/conflicts)
 * Matching responses; Potential assertion verdict mistakes.
 * Discuss which side effect description to use in the final report.
@@ -70,10 +72,6 @@ Plan | Vispero | Apple
 ### Running tabs with automatic activation test plan
 
 [Issue 1273: Can't submit results for "Navigate forwards to a tab panel" (Tabs with Automatic Activation, Test 13)](https://github.com/w3c/aria-at/issues/1273)
-
-### Piloting android test runner prototype
-
-[Android Results Capture Prototype Workflow · w3c/aria-at-app Wiki](https://github.com/w3c/aria-at-app/wiki/Android-Results-Capture-Prototype-Workflow)
 
 ## Meeting Resources
 
