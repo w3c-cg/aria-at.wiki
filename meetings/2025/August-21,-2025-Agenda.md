@@ -11,20 +11,26 @@
 * 2025 year-end goal: TBD 
 * [Test plan update tracker in Google Sheets](https://docs.google.com/spreadsheets/d/14QIhQB9ufdUdZNhb3TNZzoZkGBq0oHawft-S5pm0ioY/edit?gid=0#gid=0)
 
-#### 5 plans in draft review
+#### 7 plans in draft review
 
-1. In progress: [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)
-1. In progress: [Accordion Test Plan](https://aria-at.w3.org/data-management/accordion)
-1. In progress: [Tabs with Automatic Activation](https://aria-at.w3.org/data-management/tabs-automatic-activation)
-1. On hold: [Rating Radio Group Example](https://www.w3.org/WAI/ARIA/apg/patterns/radio/examples/radio-rating/)
-    * NVDA reports blocked by potential need to revise arrow key commands in test plans ([issue 1246](https://github.com/w3c/aria-at/issues/1246))
-1. On hold: [Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641):
+In progress:
+1. [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)
+1. [Accordion Test Plan](https://aria-at.w3.org/data-management/accordion)
+1. [Tabs with Automatic Activation](https://aria-at.w3.org/data-management/tabs-automatic-activation)
+1. [Switch](https://aria-at.w3.org/data-management/switch)
+1. [Disclosure of Answers to Frequently Asked Questions](https://aria-at.w3.org/data-management/disclosure-faq)
+
+On hold:
+1. [Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641):
     * JAWS report blocked: To optimize manual tester efficiency, waiting on July JAWS update to get new behaviors.
     * Completed revisions to assertions for activate link test.
+1. [Rating Radio Group Example](https://www.w3.org/WAI/ARIA/apg/patterns/radio/examples/radio-rating/)
+    * NVDA reports blocked by potential need to revise arrow key commands in test plans ([issue 1246](https://github.com/w3c/aria-at/issues/1246))
 
 #### Coming next to draft review
 
-1. [Disclosure of Answers to Frequently Asked Questions](https://aria-at.w3.org/data-management/disclosure-faq)
+1. [Switch Example Using HTML Button](https://www.w3.org/WAI/ARIA/apg/patterns/switch/examples/switch-button/)
+1. [Switch Example Using HTML Checkbox Input](https://www.w3.org/WAI/ARIA/apg/patterns/switch/examples/switch-checkbox/)
 1. [Tabs with Manual Activation](https://aria-at.w3.org/data-management/tabs-manual-activation)
 
 #### 15 plans in candidate review
@@ -51,12 +57,7 @@ Plan | Vispero | Apple
 
 Check in ... since last week:
 * NVDA conflicts resolved and report published!
-* We agreed Isabel will re-run with later JAWS version to see if that resolves JAWS conflicts.
-* App bug was preventing marking commands untestable for tests 8 and 9; is it resolved?
-
-1. [Conflicting JAWS results](https://aria-at.w3.org/test-queue/434/conflicts#main)
-    * Isa and Joe recorded different output.
-    * Using different versions: Isa March release, Joe July release.
+* JAWS conflicts resolved and report published!
 1. [Conflicting VO results](https://aria-at.w3.org/test-queue/432/conflicts)
 * Matching responses; Potential assertion verdict mistakes.
 * Discuss which side effect description to use in the final report.
@@ -75,6 +76,6 @@ Check in ... since last week:
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2025/08/13-aria-at-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2025/08/21-aria-at-minutes.html)
 * [Calendar for ARIA-AT Community Group](https://www.w3.org/groups/cg/aria-at/calendar)
 * [[All Meetings|Meetings]]
