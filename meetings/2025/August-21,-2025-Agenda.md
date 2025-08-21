@@ -58,21 +58,29 @@ Plan | Vispero | Apple
 Check in ... since last week:
 * NVDA conflicts resolved and report published!
 * JAWS conflicts resolved and report published!
-1. [Conflicting VO results](https://aria-at.w3.org/test-queue/432/conflicts)
-* Matching responses; Potential assertion verdict mistakes.
-* Discuss which side effect description to use in the final report.
+* [Conflicting VO results](https://aria-at.w3.org/test-queue/432/conflicts)
+    * Needed app fix to mark command untestable. Current status?
+    * Home is Untestable in Test 8: Decrement a slider to the minimum value
+    * End is untestable in test 9: Increment a slider to the maximum value
+    * Discuss which side effect description to use in the final report.
 
 ### Running accordion test plan
 
-* [Issue 1269: Conflicting JAWS results: "Navigate backwards to an expanded accordion header" (Accordion, Test 2, Command "'Shift Tab' (PC cursor active)"](https://github.com/w3c/aria-at/issues/1269#issue-3240186747)
-* Conflicting JAWS result in test 7: matching output, potential verdict error.
-* Conflicting VO results: Can be resolved withuse of the new untestable feature
-* NVDA conflict: [Issue #1270: "Navigate backwards to an expanded accordion header" (Accordion, Test 2](https://github.com/w3c/aria-at/issues/1270)
-* NVDA conflict: Issue 1271: ["Request information about an expanded accordion header" (Accordion, Test 5](https://github.com/w3c/aria-at/issues/1271)
+* JAWS and NVDA complete!
+* [42 Conflicting VoiceOver results in Accordion V25.07.14](https://aria-at.w3.org/test-queue/419/conflicts)
+    * Can be resolved withuse of the new untestable feature
+    * Check status
 
-### Running tabs with automatic activation test plan
+### Running Disclosure of Answers to Frequently Asked Questions test plan
 
-[Issue 1273: Can't submit results for "Navigate forwards to a tab panel" (Tabs with Automatic Activation, Test 13)](https://github.com/w3c/aria-at/issues/1273)
+* Assign more testers
+* [Issue 1282 : Feedback: "Navigate forwards to a collapsed disclosure button" (Disclosure of Answers to Frequently Asked Questions Example, Test 1, Command "'b' (virtual cursor active)", V25.08.13)](https://github.com/w3c/aria-at/issues/1282)
+
+### Running Switch test plan
+
+* Assign more testers
+* [Feedback: "Navigate forwards to a switch that is off" (Switch Example, Test 1, Command "'b' (virtual cursor active)", V25.08.19) · Issue #1287 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1287)
+* [Feedback: "Request information about a switch that is on" (Switch Example, Test 6, Command "'Insert Up Arrow' (focus mode on)", V25.08.19) · Issue #1286 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1286)
 
 ## Meeting Resources
 
