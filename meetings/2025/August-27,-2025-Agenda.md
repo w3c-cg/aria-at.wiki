@@ -13,10 +13,10 @@
 #### 7 plans in draft review
 
 In progress:
-1. [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)
 1. [Accordion Test Plan](https://aria-at.w3.org/data-management/accordion)
 1. [Tabs with Automatic Activation](https://aria-at.w3.org/data-management/tabs-automatic-activation)
 1. [Switch](https://aria-at.w3.org/data-management/switch)
+1. [Switch Example Using HTML Button](https://www.w3.org/WAI/ARIA/apg/patterns/switch/examples/switch-button/)
 1. [Disclosure of Answers to Frequently Asked Questions](https://aria-at.w3.org/data-management/disclosure-faq)
 
 On hold:
@@ -28,11 +28,12 @@ On hold:
 
 #### Coming next to draft review
 
-1. [Switch Example Using HTML Button](https://www.w3.org/WAI/ARIA/apg/patterns/switch/examples/switch-button/)
 1. [Switch Example Using HTML Checkbox Input](https://www.w3.org/WAI/ARIA/apg/patterns/switch/examples/switch-checkbox/)
 1. [Tabs with Manual Activation](https://aria-at.w3.org/data-management/tabs-manual-activation)
 
-#### 15 plans in candidate review
+#### 16 plans in candidate review
+
+**This week, Vertical Temperature Slider advanced to candidate review**
 
 Plan | Vispero | Apple
 --- | --- | ---
@@ -51,33 +52,25 @@ Plan | Vispero | Apple
 [Radio Group Example Using aria-activedescendant](https://aria-at.w3.org/data-management/radiogroup-aria-activedescendant)| Approved | Not started
 [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)|In Review|Not started
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
+[Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)|Not Started|Not Started
 
-### Running vertical temperature slider test plan
-
-Check in ... since last week:
-* NVDA conflicts resolved and report published!
-* JAWS conflicts resolved and report published!
-* [Conflicting VO results](https://aria-at.w3.org/test-queue/432/conflicts)
-    * Needed app fix to mark command untestable. Current status?
-    * Home is Untestable in Test 8: Decrement a slider to the minimum value
-    * End is untestable in test 9: Increment a slider to the maximum value
-    * Discuss which side effect description to use in the final report.
 
 ### Running accordion test plan
 
 * JAWS and NVDA complete!
-* [42 Conflicting VoiceOver results in Accordion V25.07.14](https://aria-at.w3.org/test-queue/419/conflicts)
-    * Can be resolved withuse of the new untestable feature
-    * Check status
+* [Down from 42 to 21 Conflicting VoiceOver results in Accordion V25.07.14](https://aria-at.w3.org/test-queue/419/conflicts)
+
+### Running test plan for Tabs with Automatic Activation
+
+* [Conflicting JAWS results for Tabs with Automatic Activation](https://aria-at.w3.org/test-queue/447/conflicts)
+* [Conflicting NVDA results for Tabs with Automatic Activation](https://aria-at.w3.org/test-queue/446/conflicts)
 
 ### Running Disclosure of Answers to Frequently Asked Questions test plan
 
-* Assign more testers
 * [Issue 1282 : Feedback: "Navigate forwards to a collapsed disclosure button" (Disclosure of Answers to Frequently Asked Questions Example, Test 1, Command "'b' (virtual cursor active)", V25.08.13)](https://github.com/w3c/aria-at/issues/1282)
 
 ### Running Switch test plan
 
-* Assign more testers
 * [Feedback: "Navigate forwards to a switch that is off" (Switch Example, Test 1, Command "'b' (virtual cursor active)", V25.08.19) · Issue #1287 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1287)
 * [Feedback: "Request information about a switch that is on" (Switch Example, Test 6, Command "'Insert Up Arrow' (focus mode on)", V25.08.19) · Issue #1286 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1286)
 
