@@ -53,6 +53,12 @@ Plan | Vispero | Apple
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
 [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)|Not Started|Not Started
 
+### What was solution to VO accordion conflics?
+
+* On Aug 27, we discussed VoiceOver behavior related to letter quick nav keys when navigating out of the name field in accordion.
+* For Dean, instead of performing quick nav, Safari was populating the name field when 'shift+b' was pressed.
+* For the record, how was the conflicting result resolved?
+
 ### Running Disclosure of Answers to Frequently Asked Questions test plan
 
 * JAWS and NVDA complete
