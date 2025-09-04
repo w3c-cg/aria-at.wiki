@@ -55,12 +55,13 @@ Plan | Vispero | Apple
 
 ### Running Disclosure of Answers to Frequently Asked Questions test plan
 
-* [Issue 1282 : Feedback: "Navigate forwards to a collapsed disclosure button" (Disclosure of Answers to Frequently Asked Questions Example, Test 1, Command "'b' (virtual cursor active)", V25.08.13)](https://github.com/w3c/aria-at/issues/1282)
+* JAWS and NVDA complete
+* VO in progress by Joe and Murray; no conflicting results
 
 ### Running Switch test plan
 
-* [Feedback: "Navigate forwards to a switch that is off" (Switch Example, Test 1, Command "'b' (virtual cursor active)", V25.08.19) · Issue #1287 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1287)
-* [Feedback: "Request information about a switch that is on" (Switch Example, Test 6, Command "'Insert Up Arrow' (focus mode on)", V25.08.19) · Issue #1286 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1286)
+* JAWS and NVDA complete
+* VO in progress by Joe and Elizabeth; no conflicting results.
 
 ### Running test plan for Tabs with Automatic Activation
 
