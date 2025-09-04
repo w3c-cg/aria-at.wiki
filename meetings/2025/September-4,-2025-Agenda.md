@@ -63,10 +63,17 @@ Plan | Vispero | Apple
 * JAWS and NVDA complete
 * VO in progress by Joe and Elizabeth; no conflicting results.
 
+### Running test plan for Switch Example Using HTML Button
+
+* JAWS: Joe assigned; bot results available for one more tester.
+* NVDA: Joe assigned; bot results available for one more tester.
+* VO: Joe and Dean assigned.
+
 ### Running test plan for Tabs with Automatic Activation
 
-* [Conflicting JAWS results for Tabs with Automatic Activation](https://aria-at.w3.org/test-queue/447/conflicts)
-* [Conflicting NVDA results for Tabs with Automatic Activation](https://aria-at.w3.org/test-queue/446/conflicts)
+* NVDA complete.
+* JAWS: in progress by Hadi and Lewis with [5 Conflicting JAWS results](https://aria-at.w3.org/test-queue/447/conflicts)
+* VO: In progress by Joe and Murray with [4 conflicting VO results](https://aria-at.w3.org/test-queue/445/conflicts)
 
 ## Meeting Resources
 
