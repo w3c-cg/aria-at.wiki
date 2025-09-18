@@ -30,7 +30,7 @@ On hold:
 
 1. [Switch Example Using HTML Checkbox Input](https://www.w3.org/WAI/ARIA/apg/patterns/switch/examples/switch-checkbox/)
 
-#### 17 plans in candidate review
+#### 18 plans in candidate review
 
 Plan | Vispero | Apple
 --- | --- | ---
