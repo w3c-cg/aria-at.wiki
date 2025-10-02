@@ -8,14 +8,16 @@
 
 ### Current status
 
+**Since last meeting, advanced two test plans to candidate!**
+1. [Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641)
+1. [Switch Example Using HTML Button](https://www.w3.org/WAI/ARIA/apg/patterns/switch/examples/switch-button/)
+
 * [Test plan update tracker in Google Sheets](https://docs.google.com/spreadsheets/d/14QIhQB9ufdUdZNhb3TNZzoZkGBq0oHawft-S5pm0ioY/edit?gid=0#gid=0)
 
-#### 6 plans in draft review
+#### 4 plans in draft review
 
 In progress:
-1. [Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641):
 1. [Switch](https://aria-at.w3.org/data-management/switch)
-1. [Switch Example Using HTML Button](https://www.w3.org/WAI/ARIA/apg/patterns/switch/examples/switch-button/)
 1. [Tabs with Automatic Activation](https://aria-at.w3.org/data-management/tabs-automatic-activation)
 1. [Tabs with Manual Activation](https://aria-at.w3.org/data-management/tabs-manual-activation)
 
@@ -27,7 +29,7 @@ On hold:
 
 1. [Switch Example Using HTML Checkbox Input](https://www.w3.org/WAI/ARIA/apg/patterns/switch/examples/switch-checkbox/)
 
-#### 18 plans in candidate review
+#### 19 plans in candidate review
 
 Plan | Vispero | Apple
 --- | --- | ---
@@ -48,36 +50,26 @@ Plan | Vispero | Apple
 [Radio Group Example Using aria-activedescendant](https://aria-at.w3.org/data-management/radiogroup-aria-activedescendant)| Approved | Not started
 [Radio Group Example Using Roving tabindex](https://aria-at.w3.org/data-management/radiogroup-roving-tabindex)|In Review|Not started
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
+[Switch Example Using HTML Button](https://www.w3.org/WAI/ARIA/apg/patterns/switch/examples/switch-button/)|Not Started|Not Started
 [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)|Not Started|Not Started
-
-### Running test plan for Disclosure Navigation Menu Example
-
-[Disclosure Navigation Menu Example V25.03.06](https://aria-at.w3.org/test-review/163641):
-* JAWS: Need 2 testers
-* NVDA and VO complete
 
 ### Running Switch test plan
 
 * JAWS and NVDA complete
 * VO complete by Joe; Work by Elizabeth in progress; no conflicting results.
-
-### Running test plan for Switch Example Using HTML Button
-
-* JAWS: Need one more tester; Joe's run complete.
-* NVDA: Run by Joe complete; run by Dean in progress; no conflicting results.
-* VO: Completed by Joe and Dean; report finalized.
+* Next step?
 
 ### Running test plan for Tabs with Automatic Activation
 
-* JAWS: Run by Lewis complete; Run by Hadi in progress; [5 Conflicting JAWS results](https://aria-at.w3.org/test-queue/447/conflicts)
-* NVDA complete.
-* VO: Can't finalize with status showing 99% complete; Run by Joe complete; Run by Murray complete; no conflicting results.
+* JAWS: Run by Lewis complete; Run by Hadi complete; [9 Conflicting JAWS results](https://aria-at.w3.org/test-queue/447/conflicts)
+* Waiting on Hadi to resolve conflicts by adding excess verbosity side effects as discussed on Sep 18.
+* NVDA and VoiceOver complete.
 
 ### Running test plan for Tabs with Manual Activation
 
-* JAWS: Run by Joe in progress; need one more tester.
-* NVDA: need 2 testers; 1 bot run complete.
-* VO: need 2 testers; one bot run complete.
+* JAWS: run by Isabel in progress; Run by Joe complete; no conflicting results.
+* NVDA: run by Joe in progress; need one more tester.
+* VO: Run by Joe complete; need 1 more tester.
 
 ### CSUN and TPAC planning
 
