@@ -100,5 +100,6 @@ Discussion of Presentation plans.
 
 ## Meeting Resources
 
+* [Minutes for this meeting](https://www.w3.org/2025/10/02-aria-at-minutes.html)
 * [Calendar for ARIA-AT Community Group](https://www.w3.org/groups/cg/aria-at/calendar)
 * [[All Meetings|Meetings]]
