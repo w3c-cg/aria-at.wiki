@@ -53,11 +53,25 @@ Plan | Vispero | Apple
 [Switch Example Using HTML Button](https://www.w3.org/WAI/ARIA/apg/patterns/switch/examples/switch-button/)|Not Started|Not Started
 [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)|Not Started|Not Started
 
+### App updates to make bot more available
+
+1. Any tester can start bot run as long as bot is available for that test plan run.
+2. When it is done, you can assign to yourself. Please do so to avoid blocking others from kicking off an equivalent run.
+3. BUT! You won't be able to assign to yourself if you are already assigned to another run of the same test plan with the same screen reader.
+
+Bots will now assign verdicts when possible.
+
 ### Running Switch test plan
 
 * JAWS and NVDA complete
 * VO complete by Joe; Work by Elizabeth in progress; no conflicting results.
 * Next step?
+
+### Issue 1298: Feedback on test of Switch using HTML button
+
+* [Issue 1298: Feedback: "Operate a switch that is off" (Switch Example Using HTML Button, Test 7, Command "'Enter'", V25.08.25)](https://github.com/w3c/aria-at/issues/1298)
+* We have confirmed no output and published report.
+* Can we close?
 
 ### Running test plan for Tabs with Automatic Activation
 
@@ -70,13 +84,21 @@ Plan | Vispero | Apple
 * JAWS: run by Isabel in progress; Run by Joe complete; no conflicting results.
 * NVDA: run by Joe in progress; need one more tester.
 * VO: Run by Joe complete; need 1 more tester.
+* [Issue 1300: Feedback: "Navigate backwards into a tab list to a tab that is not selected" (Tabs with Manual Activation, Test 2, Command "'Control Option Left Arrow then Control Option Left Arrow'", V25.08.31)](https://github.com/w3c/aria-at/issues/1300)
+
+### Updating reports to latest screen reader versions
+
+* Discuss current bot versions and updates
+* Discuss which to run first:
+    * JAWS Bot 2025.2508.120 (18 reports to update)
+    * NVDA Bot 2025.2 (18 reports to update)
+    * VoiceOver for macOS Bot 15.0 (7 reports to update)
 
 ### CSUN and TPAC planning
 
-Discussion of attendance and presentation plans.
+Discussion of Presentation plans.
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2025/10/02-aria-at-minutes.html)
 * [Calendar for ARIA-AT Community Group](https://www.w3.org/groups/cg/aria-at/calendar)
 * [[All Meetings|Meetings]]
