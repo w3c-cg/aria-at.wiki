@@ -68,7 +68,7 @@ Plan | Vispero | Apple
 * JAWS: run by Isabel in progress; Run by Joe complete; no conflicting results.
 * VO:
     * Run by Joe complete; Run by Dean in progress; no conflicting results.
-    * Needs test plan revision to resolve [Issue 1300: Feedback: "Navigate backwards into a tab list to a tab that is not selected" (Tabs with Manual Activation, Test 2, Command "'Control Option Left Arrow then Control Option Left Arrow'", V25.08.31)](https://github.com/w3c/aria-at/issues/1300)
+    * Test 2 unblocked with fix to [Issue 1300: Feedback: "Navigate backwards into a tab list to a tab that is not selected" (Tabs with Manual Activation, Test 2, Command "'Control Option Left Arrow then Control Option Left Arrow'", V25.08.31)](https://github.com/w3c/aria-at/issues/1300)
 
 ### Running tests for Switch Example Using HTML Checkbox Input
 
