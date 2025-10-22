@@ -77,8 +77,11 @@ Neet testers!
 ### Updating reports to latest screen reader versions
 
 * 5 VoiceOver automatic updates need manual review.
-* Action Menu Button Example Using aria-activedescendant: 58% complete by Elizabeth
-* [Issue 1312: Feedback: "Open a menu" (Action Menu Button Example Using aria-activedescendant, Test 4, V25.02.13)](https://github.com/w3c/aria-at/issues/1312)
+* Action Menu Button Example Using aria-activedescendant:
+    * Completed by  Elizabeth, thank you!
+    * Follow up: Bot ffeedback issue to be created to reference [Issue 1312: Feedback: "Open a menu" (Action Menu Button Example Using aria-activedescendant, Test 4, V25.02.13)](https://github.com/w3c/aria-at/issues/1312)
+    * Matt: Revise shift+j verdicts to be untestable
+    * Matt: finalize.
 
 ## Meeting Resources
 
