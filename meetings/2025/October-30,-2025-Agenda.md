@@ -61,24 +61,29 @@ Plan | Vispero | Apple
 
 ### Running test plan for Tabs with Manual Activation
 
-* JAWS: run by Isabel in progress; Run by Joe complete; no conflicting results.
-* VO:
-    * Run by Joe complete; Run by Dean in progress; no conflicting results.
-    * Test 2 unblocked with fix to [Issue 1300: Feedback: "Navigate backwards into a tab list to a tab that is not selected" (Tabs with Manual Activation, Test 2, Command "'Control Option Left Arrow then Control Option Left Arrow'", V25.08.31)](https://github.com/w3c/aria-at/issues/1300)
-* NVDA:
-    * run by Joe in progress; run by Dean complete.
-    * Need both Joe and Dean to discuss [5 conflicting NVDA results](https://aria-at.w3.org/test-queue/479/conflicts)
+* JAWS:
+    * runs by Isabel and Joe complete
+    * [1 conflicting JAWS result](https://aria-at.w3.org/test-queue/518/conflicts)
+* VO: * Run by Joe complete; Run by Dean in progress. No conflicting results.
+* NVDA: Report complete.
 
 ### Running tests for Switch Example Using HTML Checkbox Input
 
-Neet testers!
+* JAWS: Run by Joe complete; Run by Murray in progress.
+* NVDA: Run by Joe complete; Run by Dean in progress.
+* VoiceOver: Run by Joe complete; Run by Dean in progress.
+
+### Running plan for Checkbox Example (Two State)
+
+* JAWS: Run by Joe complete; need one more tester.
+* NVDA: Run by Joe complete; need one more tester.
+* VoiceOver: Run by Joe complete; need one more tester.
 
 ### Updating reports to latest screen reader versions
 
 * 5 VoiceOver automatic updates need manual review.
 * Action Menu Button Example Using aria-activedescendant:
     * Completed by  Elizabeth, thank you!
-    * Follow up: Bot ffeedback issue to be created to reference [Issue 1312: Feedback: "Open a menu" (Action Menu Button Example Using aria-activedescendant, Test 4, V25.02.13)](https://github.com/w3c/aria-at/issues/1312)
     * Matt: Revise shift+j verdicts to be untestable
     * Matt: finalize.
 
