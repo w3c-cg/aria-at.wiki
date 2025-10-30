@@ -67,6 +67,10 @@ Plan | Vispero | Apple
 * VO: * Run by Joe complete; Run by Dean in progress. No conflicting results.
 * NVDA: Report complete.
 
+### Feedback on plan for tabs with manual activation
+
+[Issue 1318: Feedback: "Navigate backwards into a tab list to a tab that is not selected" (Tabs with Manual Activation, Test 2, Command "'Up Arrow then Up Arrow then Up Arrow' (virtual cursor active)", V25.10.20)](https://github.com/w3c/aria-at/issues/1318)
+
 ### Running tests for Switch Example Using HTML Checkbox Input
 
 * JAWS: Run by Joe complete; Run by Murray in progress.
@@ -86,6 +90,10 @@ Plan | Vispero | Apple
     * Completed by  Elizabeth, thank you!
     * Matt: Revise shift+j verdicts to be untestable
     * Matt: finalize.
+
+### Request for change to alert test plan
+
+[VoiceOver for macOS Changes Requested: "Trigger an alert" (Alert Example, Test 1, V24.04.26) for Candidate Report · Issue #1316 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1316)
 
 ## Meeting Resources
 
