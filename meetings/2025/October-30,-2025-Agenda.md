@@ -53,6 +53,18 @@ Plan | Vispero | Apple
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
 [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)|Not Started|Not Started
 
+### App release 1.22
+
+* Test stats are now highlighted
+* New ARIA and HTML reports
+* Improved abilities to clean up test queue
+* [See all the details in aria-at-app/CHANGELOG.md at development · w3c/aria-at-app](https://github.com/w3c/aria-at-app/blob/development/CHANGELOG.md#1220-2025-10-30)
+
+### Issue 1590: Failure to detect conflicts after editing previously generated reports
+
+* [Issue 1590: Failure to detect conflicts after editing previously generated reports](https://github.com/w3c/aria-at-app/issues/1590)
+* When will it be OK to resolve the hidden conflicts?
+
 ### Running test plan for Tabs with Automatic Activation
 
 * JAWS: Run by Lewis complete; Run by Hadi complete; [9 Conflicting JAWS results](https://aria-at.w3.org/test-queue/447/conflicts)
