@@ -9,7 +9,12 @@
 ### Current status
 
 * [Test plan update tracker in Google Sheets](https://docs.google.com/spreadsheets/d/14QIhQB9ufdUdZNhb3TNZzoZkGBq0oHawft-S5pm0ioY/edit?gid=0#gid=0)
-* **3 Recommended Plans** (link 1, link2, and link3)
+
+#### Changes this week
+
+* **Up to 3 from 2 Recommended Plans** (link 1, link2, and link3)
+* Tabs with Manual activation advanced to candidate
+
 #### 4 plans in draft review
 
 In progress:
@@ -26,7 +31,7 @@ On hold:
 
 * [Quantity Spin Button Example | APG | WAI | W3C](https://www.w3.org/WAI/ARIA/apg/patterns/spinbutton/examples/quantity-spinbutton/)
 
-#### 19 plans in candidate review
+#### 18 plans in candidate review
 
 Plan | Vispero | Apple
 --- | --- | ---
