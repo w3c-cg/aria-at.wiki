@@ -52,6 +52,11 @@ Plan | Vispero | Apple
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
 [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)|Not Started|Not Started
 
+### 2026 meeting schedule and updates
+
+* Team changes
+* Meeting frequency
+
 ### Running test plan for Tabs with Automatic Activation
 
 * JAWS: Run by Lewis complete; Run by Hadi complete; [9 Conflicting JAWS results](https://aria-at.w3.org/test-queue/447/conflicts)
