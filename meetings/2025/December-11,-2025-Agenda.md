@@ -51,6 +51,10 @@ Plan | Vispero | Apple
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
 [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)|Not Started|Not Started
 
+### App release 1.26.0
+
+[Version 1.26.0 change log](https://github.com/w3c/aria-at-app/blob/development/CHANGELOG.md#1260-2025-12-11)
+
 ### Running tests for Switch Example Using HTML Checkbox Input
 
 * JAWS: Run by Joe complete; waiting on results from Murray.
