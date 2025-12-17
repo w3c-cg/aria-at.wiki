@@ -3,21 +3,26 @@
 ### Review agenda and next meeting dates
 
 * Requests for changes to agenda?
-* Next CG meetings: Wednesday Dec 17 and then Thursday January 8
+* Next CG meeting: Thursday January 8
 * Next AT Driver Subgroup meeting: TBD
 
 ### Current status
 
-* Ready to go to candidate: Checkbox Example (Two State) (candidate advancement blocked by app bug)
-* Still working on first drafts of spinner and grid plans
+* Advanced checkbox to candidate, but have a new version in draft
+* New quantity spin button ready to test
+* Still working on grid plan
 * [Test plan update tracker in Google Sheets](https://docs.google.com/spreadsheets/d/14QIhQB9ufdUdZNhb3TNZzoZkGBq0oHawft-S5pm0ioY/edit?gid=0#gid=0)
 
-#### 4 plans in draft review
+#### plans in draft review
 
 In progress:
+1. Checkbox
+1. Quantity spin button
 1. [Tabs with Automatic Activation](https://aria-at.w3.org/data-management/tabs-automatic-activation)
-1. [Switch Example Using HTML Checkbox Input](https://www.w3.org/WAI/ARIA/apg/patterns/switch/examples/switch-checkbox/)
 1. 14 Automated report updates
+
+Done:
+1. [Switch Example Using HTML Checkbox Input](https://www.w3.org/WAI/ARIA/apg/patterns/switch/examples/switch-checkbox/)
 
 On hold:
 1. [Rating Radio Group Example](https://www.w3.org/WAI/ARIA/apg/patterns/radio/examples/radio-rating/)
@@ -51,25 +56,19 @@ Plan | Vispero | Apple
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
 [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)|Not Started|Not Started
 
-### App release 1.26.0
+### Running quantity spin button plan
 
-[Version 1.26.0 change log](https://github.com/w3c/aria-at-app/blob/development/CHANGELOG.md#1260-2025-12-11)
+* Assign testers
 
-### Running tests for Switch Example Using HTML Checkbox Input
+### Checkbox test plan changes
 
-* JAWS: Run by Joe complete; waiting on results from Murray.
-* NVDA:
-    * Runs by Joe and Dean complete
-    * Conflict resolution: Have Joe change untestable asertions to failing
-* VoiceOver:
-    * Runs by Joe and Dean complete.
-    * No conflicts; it is a bug that app shows 4 conflicts in status.
+* Need to re-run tests 1 and 3
+* Do we need to add 'j and shift+j to tests 1 and 2?
 
-### Running test plan for Tabs with Automatic Activation
+### Grid plan arrow key questions
 
-* JAWS: Run by Lewis complete; Run by Hadi complete; [9 Conflicting JAWS results](https://aria-at.w3.org/test-queue/447/conflicts)
-* Waiting on Hadi to resolve conflicts by adding excess verbosity side effects as discussed on Sep 18.
-* NVDA and VoiceOver complete.
+Assertion priorities for reading with arrow keys.
+
 
 ### Auto-update report reviews
 
