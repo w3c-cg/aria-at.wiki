@@ -6,23 +6,22 @@
 * Next CG meeting: Thursday January 8
 * Next AT Driver Subgroup meeting: TBD
 
-### Current status
+### Current interop reporting status
 
-* Advanced checkbox to candidate, but have a new version in draft
-* New quantity spin button ready to test
-* Still working on grid plan
+Changes this week:
+* Completed two-state checkbox testing, but have a new version in draft
+* New quantity spin button test plan ready to run
+* Still working on refactor of grid test plan; ETA end of week
 * [Test plan update tracker in Google Sheets](https://docs.google.com/spreadsheets/d/14QIhQB9ufdUdZNhb3TNZzoZkGBq0oHawft-S5pm0ioY/edit?gid=0#gid=0)
 
 #### plans in draft review
 
 In progress:
-1. Checkbox
-1. Quantity spin button
+1. [Checkbox (Two State)](https://aria-at.w3.org/data-management/apg/checkbox)
+1. [Quantity Spin Button](https://aria-at.w3.org/data-management/apg/quantity-spin-button)
+1. [Switch Example Using HTML Checkbox Input](https://www.w3.org/WAI/ARIA/apg/patterns/switch/examples/switch-checkbox/)
 1. [Tabs with Automatic Activation](https://aria-at.w3.org/data-management/tabs-automatic-activation)
 1. 14 Automated report updates
-
-Done:
-1. [Switch Example Using HTML Checkbox Input](https://www.w3.org/WAI/ARIA/apg/patterns/switch/examples/switch-checkbox/)
 
 On hold:
 1. [Rating Radio Group Example](https://www.w3.org/WAI/ARIA/apg/patterns/radio/examples/radio-rating/)
@@ -30,7 +29,6 @@ On hold:
 
 #### Coming next to draft review
 
-* [Quantity Spin Button Example | APG | WAI | W3C](https://www.w3.org/WAI/ARIA/apg/patterns/spinbutton/examples/quantity-spinbutton/)
 * Simple data grid
 
 #### 18 plans in candidate review
@@ -58,24 +56,22 @@ Plan | Vispero | Apple
 
 ### Running quantity spin button plan
 
+* Current version: [Quantity Spin Button Example Test Plan V25.12.16](https://aria-at.w3.org/test-review/163676)
 * Assign testers
 
 ### Checkbox test plan changes
 
-* Need to re-run tests 1 and 3
-* Do we need to add 'j and shift+j to tests 1 and 2?
-
-### Grid plan arrow key questions
-
-Assertion priorities for reading with arrow keys.
-
+* Need to re-run tests 1 and 3 due to correction of VoiceOver vo-left/right commands.
+* Do we need a new plan version to add 'j and shift+j to tests 1 through 4?
 
 ### Auto-update report reviews
 
-* VoiceOver report for Accordion (V25.07.14 Candidate):
-    * 60% complete by Joe
-* JAWS report for Action Menu Button Example Using element.focus (V25.02.13 Candidate):
-    * Next up that is ready for reviewer
+* Joe has validated 10 of 13 JAWS runs
+* Discuss bot output consistency and next steps
+    
+### Grid plan arrow key questions
+
+Discuss assertion priorities for reading with arrow keys.
 
 ### Request for change to alert test plan
 
