@@ -19,6 +19,7 @@ AT Driver subgroup | Focused on development of a specification for an automation
 
 ## 2025 Meetings
 
+* [[December 17, 2025 Agenda]]
 * [[December 11, 2025 Agenda]]
 * [[December 3, 2025 Agenda]]
 * [[November 5, 2025 Agenda]]
