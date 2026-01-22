@@ -3,15 +3,20 @@
 ### Review agenda and next meeting dates
 
 * Requests for changes to agenda?
-* Next CG meeting: Thursday January 8
+* Next CG meeting: (tentative) Thursday February 5
 * Next AT Driver Subgroup meeting: TBD
 
-### Current interop reporting status
+### 2026 Meeting Schedule
 
-Changes this week:
-* Completed two-state checkbox testing, but have a new version in draft
-* New quantity spin button test plan ready to run
-* Still working on refactor of grid test plan; ETA end of week
+* Discuss options for meeting time.
+* Proposal: Bi-weekly, on weeks opposite APG TF (helps distribute Matt's workload)
+* Some members asked for earlier time because they are in European time zones.
+* Proposals:
+    * Option A: Use our former Wednesday 10:00 US Pacific time starting January 28
+    * Option B: Run a survey
+
+### Current interop reporting status
+* Still working on refactor of grid test plan; have some open questions later in agenda.
 * [Test plan update tracker in Google Sheets](https://docs.google.com/spreadsheets/d/14QIhQB9ufdUdZNhb3TNZzoZkGBq0oHawft-S5pm0ioY/edit?gid=0#gid=0)
 
 #### plans in draft review
@@ -54,28 +59,44 @@ Plan | Vispero | Apple
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
 [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)|Not Started|Not Started
 
+### Checkbox test plan changes
+
+* Need Dean and Joe to re-run VoiceOver tests 1 and 3 due to correction of VoiceOver vo-left/right commands.
+* In December, the 'j and shift+j commands were not getting rendered for tests 1 through 4. That was an app issue, not a test plan issue. It has been resolved.
+
 ### Running quantity spin button plan
 
 * Current version: [Quantity Spin Button Example Test Plan V25.12.16](https://aria-at.w3.org/test-review/163676)
-* Assign testers
+* VO results: Waiting on Dean and Murray.
+* JAWS and NVDA: Bot is failing; working on resolution path.
 
-### Checkbox test plan changes
+### Update on test plan for switch using checkbox
 
-* Need to re-run tests 1 and 3 due to correction of VoiceOver vo-left/right commands.
-* Do we need a new plan version to add 'j and shift+j to tests 1 through 4?
+* Was previously blocked by app issues related to resolution of conflicting results.
+* App Issues are now resolved.
+* All testing is complete.
+* Before advancing to candidate, need to resolve one issue
+* [Test Plan Feedback: Remove Enter from VO commands for "Operate a switch", tests 7 and 8 in "Switch Example Using HTML Checkbox Input V25.10.06" · Issue #1361 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1361)
 
 ### Auto-update report reviews
 
+* No action needed this week; Matt reviewing and finalizing reports.
 * Joe has validated 10 of 13 JAWS runs
-* Discuss bot output consistency and next steps
     
-### Grid plan arrow key questions
-
-Discuss assertion priorities for reading with arrow keys.
-
 ### Request for change to alert test plan
 
 [VoiceOver for macOS Changes Requested: "Trigger an alert" (Alert Example, Test 1, V24.04.26) for Candidate Report · Issue #1316 · w3c/aria-at](https://github.com/w3c/aria-at/issues/1316)
+
+### Grid plan assertion priority questions
+
+**Note:** May need to save for later (PR previews are not working)
+
+* [PR 1353: Refactor Test Plan for the Minimal Data Grid Example v2 by IsaDC](https://github.com/w3c/aria-at/pull/1353)
+* When arrowing backward into a grid, ...
+    * Should we assertname/role or just boundary?
+    * What would priority be?
+    * What about row and column number?
+
 
 ## Meeting Resources
 
