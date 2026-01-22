@@ -59,6 +59,11 @@ Plan | Vispero | Apple
 [Toggle Button](https://aria-at.w3.org/data-management/toggle-button)| approved | In review
 [Vertical Temperature Slider](https://aria-at.w3.org/data-management/vertical-temperature-slider)|Not Started|Not Started
 
+### Axe-con and CSUN
+
+* Presenting on ARIA-AT at Axe-con on Feb 25 (wildcard track keynote)
+* Presenting at CSUN
+
 ### Checkbox test plan changes
 
 * Need Dean and Joe to re-run VoiceOver tests 1 and 3 due to correction of VoiceOver vo-left/right commands.
