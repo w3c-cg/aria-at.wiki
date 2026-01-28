@@ -4,7 +4,7 @@ The community group has two meeting series.
 
 Meeting | Description | Time
 --- | --- | ---
-Primary community group meeting | Planning, testing, and any topics relevant to all CG members | Wednesdays at 9:00 AM US Pacific
+Primary community group meeting | Planning, testing, and any topics relevant to all CG members |Biweekly on Wednesdays at 9:00 AM US Pacific
 AT Driver subgroup | Focused on development of a specification for an automation driver | (Temporarily On Hold) Monthly on the 2nd Monday at noon US Pacific
 
 * Get current meeting details from the [W3C Calendar for the ARIA-AT Community Group](https://www.w3.org/groups/cg/aria-at/calendar).
