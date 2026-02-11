@@ -1,4 +1,4 @@
-## Agenda for January 22, 2026 Community Group Meeting
+## Agenda for January 28, 2026 Community Group Meeting
 
 ### Review agenda and next meeting dates
 
