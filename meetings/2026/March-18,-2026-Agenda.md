@@ -12,7 +12,7 @@ Pay close attention to the zoom connection information. It changed again for the
 
 ### Current interop reporting status
 * Change This week: Checkbox two-state advanced to candidate!
-Still working on refactor of grid test plan.
+* Still working on refactor of grid test plan.
 * [Test plan update tracker in Google Sheets](https://docs.google.com/spreadsheets/d/14QIhQB9ufdUdZNhb3TNZzoZkGBq0oHawft-S5pm0ioY/edit?gid=0#gid=0)
 
 #### plans in draft review
