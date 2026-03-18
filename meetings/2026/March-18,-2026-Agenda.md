@@ -11,13 +11,13 @@ Pay close attention to the zoom connection information. It changed again for the
 * Next AT Driver Subgroup meeting: TBD
 
 ### Current interop reporting status
-* Still working on refactor of grid test plan.
+* Change This week: Checkbox two-state advanced to candidate!
+Still working on refactor of grid test plan.
 * [Test plan update tracker in Google Sheets](https://docs.google.com/spreadsheets/d/14QIhQB9ufdUdZNhb3TNZzoZkGBq0oHawft-S5pm0ioY/edit?gid=0#gid=0)
 
 #### plans in draft review
 
 In progress:
-1. [Checkbox (Two State)](https://aria-at.w3.org/data-management/apg/checkbox)
 1. [Quantity Spin Button](https://aria-at.w3.org/data-management/apg/quantity-spin-button)
 1. [Switch Example Using HTML Checkbox Input](https://www.w3.org/WAI/ARIA/apg/patterns/switch/examples/switch-checkbox/)
 1. [Tabs with Automatic Activation](https://aria-at.w3.org/data-management/tabs-automatic-activation)
@@ -31,7 +31,7 @@ On hold:
 
 * Simple data grid
 
-#### 18 plans in candidate review
+#### 19 plans in candidate review
 
 Plan | Vispero | Apple
 --- | --- | ---
@@ -39,6 +39,7 @@ Plan | Vispero | Apple
 [Action Menu Button Example Using aria-activedescendant](https://aria-at.w3.org/data-management/menu-button-actions-active-descendant) | In Review | In Review
 [Action Menu Button Example Using element.focus](https://aria-at.w3.org/data-management/menu-button-actions) | Not Started | Not Started
 [Alert](https://aria-at.w3.org/data-management/alert)| Approved | In Review
+[Checkbox (Two State)](https://aria-at.w3.org/data-management/apg/checkbox) | Not started | Not started
 [Color Viewer Slider](https://aria-at.w3.org/data-management/horizontal-slider) | in review | Not started
 [Command Button](https://aria-at.w3.org/data-management/command-button)| Approved | In review
 [Disclosure Navigation Menu Example](https://aria-at.w3.org/data-management/disclosure-navigation) | In Review | Not Started
@@ -63,13 +64,6 @@ Plan | Vispero | Apple
 * Short term goals/priorities
 * Opportunities for increasing momentum
 
-### Checkbox test plan status
-
-* VO in progress, JAWS and NVDA complete.
-* VO runs by Dean and Joe complete.
-* [4 results conflicts in VoiceOver tests 1 and 3](https://aria-at.w3.org/test-queue/560/conflicts)
-* Question for Dean: Did you capture output after first press of ctrl+opt+rightArrow?
-
 ### Quantity spin button test plan status
 
 * Current version: [Quantity Spin Button Example Test Plan V25.12.16](https://aria-at.w3.org/test-review/163676)
@@ -77,17 +71,12 @@ Plan | Vispero | Apple
 * JAWS: Run by Joe complete; need one more tester.
 * NVDA: Run by Joe complete; need one more tester.
 * VO:
-    * Run by Murray complete.
-    * Run by Dean in progress.
-    * [1 conflict](https://aria-at.w3.org/test-queue/557/conflicts)
+    * Runs by Dean and Murray complete.
+    * [10 conflicts](https://aria-at.w3.org/test-queue/557/conflicts)
     * Discuss choice of negative side effect
-
-### App Issue 1661: Earcon support
-
-[Issue 1661: Missing support for nonverbal AT responses, such as earcons and haptics, impacts report accuracy](https://github.com/w3c/aria-at-app/issues/1661)
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2026/02/11-aria-at-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2026/03/18-aria-at-minutes.html)
 * [Calendar for ARIA-AT Community Group](https://www.w3.org/groups/cg/aria-at/calendar)
 * [[All Meetings|Meetings]]
