@@ -16,6 +16,7 @@
 ### Bot infra training Scheduled
 
 * Session 1: Scheduled for May 12 (Tuesday) at 8:00 Pacific
+* [Calendar entry - Intro to ARIA-AT Bot Infra Engineering](https://www.w3.org/events/meetings/bfc737f0-6dc1-4a96-8ac6-46515ff79595/)
 * [Issue 1364: Run basic training to support new bot team members](https://github.com/w3c/aria-at/issues/1364)
 
 ### Learning session: Completing auto-updated reports
