@@ -8,21 +8,29 @@
 
 ### Current interop reporting status
 
-* Thanks to Joe, Hadi, Dean, and Murray! * This week, quantity spin button advanced to candidate review!
+* Should be ready for draft review by meeting time: [Minimal Data Grid (PR 1353)](https://github.com/w3c/aria-at/pull/1353) 
 * [3 plans in draft review](https://aria-at.w3.org/data-management)
-* [Up to 21 from last week's 20 Plans in Candidate Review](https://docs.google.com/spreadsheets/d/1pvnIOTpbR5QtFIW7IvXTpIJsCEgeSmhbcefVbg00bpM/edit?usp=sharing)
-* Coming next to draft review: [Minimal Data Grid (PR 1353)](https://github.com/w3c/aria-at/pull/1353) (Work blocked by [Issue 1363: Netlify preview not working for pull requests](https://github.com/w3c/aria-at/issues/1363))
+* [21 Plans in Candidate Review](https://docs.google.com/spreadsheets/d/1pvnIOTpbR5QtFIW7IvXTpIJsCEgeSmhbcefVbg00bpM/edit?usp=sharing)
+* PR reviews blocked by [Issue 1363: Netlify preview not working for pull requests](https://github.com/w3c/aria-at/issues/1363))
 
-### Bot infra training Scheduled
+### Update on infra engineering training
 
-* Session 1: Scheduled for May 12 (Tuesday) at 8:00 Pacific
-* [Calendar entry - Intro to ARIA-AT Bot Infra Engineering](https://www.w3.org/events/meetings/bfc737f0-6dc1-4a96-8ac6-46515ff79595/)
-* [Issue 1364: Run basic training to support new bot team members](https://github.com/w3c/aria-at/issues/1364)
+* Session 1 completed May 12
+* Video available on request
+* Covered architecture. Next session focused on adding support for a new screen reader version.
+* [Next session: May 26 Intro to ARIA-AT Bot Infra Engineering](https://www.w3.org/events/meetings/bfc737f0-6dc1-4a96-8ac6-46515ff79595/20260526T080000/)
+* Recommend prepping by running bot locally; if possible, also run app locally.
+* [More info in Issue 1364: Run basic training to support new bot team members](https://github.com/w3c/aria-at/issues/1364)
 
-### Learning session: Completing auto-updated reports
+### Draft review of minimal data grid test plan
 
-* We have a backlog of reports that need to be updated to reflect the behavior of a newer screen reader version
-* We will walk through the process of how to complete and validate bot results
+* Test plan will be ready for tester assignments by meeting time.
+
+### Progress on proofing auto-updated reports
+
+* Check in on JAWS report updates
+* Plan to finalize
+* Plan for NVDA and VoiceOver updates
 
 ## Meeting Resources
 
