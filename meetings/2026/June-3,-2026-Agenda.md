@@ -16,12 +16,12 @@
 ### Update on infra engineering training
 
 * Discuss new plan
-* [See comment in issue 1364](https://github.com/w3c/aria-at/issues/1364#issuecomment-4607704338Update on newSession 1 completed May 12)
+* [See comment in issue 1364](https://github.com/w3c/aria-at/issues/1364#issuecomment-4607704338)
 * [Next session on  June 9](https://www.w3.org/events/meetings/f0e69611-2aef-4a62-9114-ffe08ef8849b/20260609T080000/)
 
 ### Draft review of minimal data grid test plan
 
-* Check in on testing status
+* Check in on [test queue](https://aria-at.w3.org/test-queue#main) progress for [Example 1 of Minimal Data Grid Test Plan](https://aria-at.w3.org/data-management/apg/minimal-data-grid)
 * Any open questions/feedback?
 
 ## Meeting Resources
