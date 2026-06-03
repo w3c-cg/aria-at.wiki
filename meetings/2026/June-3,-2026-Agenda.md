@@ -24,6 +24,15 @@
 * Check in on [test queue](https://aria-at.w3.org/test-queue#main) progress for [Example 1 of Minimal Data Grid Test Plan](https://aria-at.w3.org/data-management/apg/minimal-data-grid)
 * Any open questions/feedback?
 
+### Migrating resources Next Steps
+
+* Transition GitHub resources from Bocoup and PAC
+* Discuss option of new GitHub org
+
+### AT Driver Next Step
+
+How can CG members support AT Driver advancement?
+
 ## Meeting Resources
 
 * [Minutes for this meeting](https://www.w3.org/2026/06/03-aria-at-minutes.html)
