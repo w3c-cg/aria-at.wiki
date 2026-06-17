@@ -30,6 +30,9 @@
 * Check in on [test queue](https://aria-at.w3.org/test-queue#main)
 * [test plan for minimal data grid](https://aria-at.w3.org/test-review/163679)
 * 2 open issues; 1 closed issue.
+* JAWS: Complete results from Joe; pending results from Murray.
+* NVDA: Complete results from Joes; Pending results from Dean.
+* VoiceOver: Complete results from Elizabeth; Pending results from Dean due to unintentional data deletion by Matt.
 
 ### 5. Migrating resources Next Steps
 ------
