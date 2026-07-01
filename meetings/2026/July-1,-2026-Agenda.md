@@ -10,9 +10,10 @@
 ------
 
 
-* No change since June 3 meeting
+* Number of plans in each phase has not changed since the last meeting.
 * [3 plans in draft review](https://aria-at.w3.org/data-management)
 * [21 Plans in Candidate Review](https://docs.google.com/spreadsheets/d/1pvnIOTpbR5QtFIW7IvXTpIJsCEgeSmhbcefVbg00bpM/edit?usp=sharing)
+* Matt working on resolving issues to unblock completing review of rating radio group test plan
 * PR reviews blocked by [Issue 1363: Netlify preview not working for pull requests](https://github.com/w3c/aria-at/issues/1363))
 
 ### 3. Update on infra engineering training
@@ -20,7 +21,7 @@
 
 * Update on available, open issues
 * [See comment in issue 1364](https://github.com/w3c/aria-at/issues/1364#issuecomment-4607704338)
-* [Last scheduled session on  June 23](https://www.w3.org/events/meetings/9265786a-d63f-41f3-8d0e-597499a6795e/20260623T080000/)
+* No more sessions scheduled at this time.
 * we will schedule more based on availability of people who sign up to own engineering issues.
 
 ### 4. Draft review of minimal data grid test plan
