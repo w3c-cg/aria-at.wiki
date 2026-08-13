@@ -35,7 +35,7 @@ Or:
 
 When the command is a sequence, the response that needs to be recorded is all output for all keys in the sequence. For example, if the first press of "Down Arrow" yielded output of "List of 5 items" and the second press of "Down Arrow" yielded "Apples", then the output text box should include:
 
->List of 5 items
+>List of 5 items\
 >Apples
 
 ### The "No output" Checkbox
