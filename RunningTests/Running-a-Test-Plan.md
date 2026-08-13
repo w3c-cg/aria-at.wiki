@@ -54,7 +54,7 @@ For example, imagine that:
 3. There is an assertion that states "Role button is conveyed". The assertion is true but not valid because it is unknown what role would have been conveyed if focus moved to the "Print" button.
 4. There is an assertion that the name "Print" is conveyed. The assertion is false but not valid because it is unknown what name would have been conveyed if focus moved to the "Print" button.
 
-When a command is untestable, it is required to record a negative side effect with a "Severe" impact. Negative side effects are covered in the next section.
+When a command is untestable, a negative side effect with a "Severe" impact must be recorded. Negative side effects are covered in the next section.
 
 ### Negative Side Effects
 
@@ -85,7 +85,7 @@ The following sections provide information about capturing speech history into t
 You can use the Speech History function built into JAWS during a test:
 1. Start by clearing the speech history with the command sequence Insert+Space followed by Shift+H.
 1. execute the command or command sequence specified by the test.
-1. * Capture output on the clipboard with the command sequence Insert+Space followed by Control+H.
+1. Capture output on the clipboard with the command sequence Insert+Space followed by Control+H.
 
 ### Capturing NVDA Speech History
 
