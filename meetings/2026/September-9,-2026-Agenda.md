@@ -20,6 +20,7 @@
 * [Test queue](https://aria-at.w3.org/test-queue#main)
 * Need another JAWS tester.
 * Check in on status of current runs.
+* [Issue 1411: "Request information about a mixed checkbox that is partially checked" (Checkbox (Mixed-State), Test 3, Command "'Control Option F4'", V26.08.26)](https://github.com/w3c-cg/aria-at/issues/1411)
 
 ### 4. HTML Button test plan
 ------
@@ -27,12 +28,17 @@
 * [Test queue](https://aria-at.w3.org/test-queue#main)
 * Need testers to run the plan.
 
-### 5. Issue 1402: TPAC Breakout
+### 5. Issue 1671: VoiceOver Bot is not running
+------
+
+[Issue 1671: VoiceOver Bot is not running](https://github.com/w3c/aria-at-app/issues/1671)
+
+### 6. Issue 1402: TPAC Breakout
 ------
 
 [Issue 1402: TPAC Breakout: ARIA-AT Test Writing Workshop](https://github.com/w3c-cg/aria-at/issues/1402)
 
-### 6. Issue 1401: AI in ARIA-AT
+### 7. Issue 1401: AI in ARIA-AT
 -----
 
 [Issue 1401: AI in ARIA-AT](https://github.com/w3c-cg/aria-at/issues/1401)
