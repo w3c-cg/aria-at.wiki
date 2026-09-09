@@ -9,7 +9,7 @@
 ### 2. Current interop reporting status
 ------
 
-* No changes in overall test plan status since last meeting.
+* Advanced new HTML Button Element plan to draft review (thanks to Lola!)
 * [23 Plans in Candidate Review](https://docs.google.com/spreadsheets/d/1pvnIOTpbR5QtFIW7IvXTpIJsCEgeSmhbcefVbg00bpM/edit?usp=sharing)
 * [2 plans in draft review](https://aria-at.w3.org/data-management)
 * PR previews blocked by [Issue 1363: Netlify preview not working for pull requests](https://github.com/w3c/aria-at/issues/1363))
@@ -17,31 +17,26 @@
 ### 3. Tri-State Checkbox Test Plan
 ------
 
-* Reminder: Keep watching  for editorial issues in addition to test plan bugs and omissions.
-* Resolved good catch by Joe, [issue 1403](https://github.com/w3c-cg/aria-at/issues/1403), with [PR 1404](https://github.com/w3c-cg/aria-at/pull/1404).
-* The fix reset two verdicts in both the JAWS and NVDA runs.
-* VO bot is still stuck., opened [app issue 1671](https://github.com/w3c/aria-at-app/issues/1671)
+* [Test queue](https://aria-at.w3.org/test-queue#main)
+* Need another JAWS tester.
+* Check in on status of current runs.
 
-### 4. App issue 1666: Can't advance tabs test plan
+### 4. HTML Button test plan
 ------
 
-* Elizabeth is working on this.
-* Quick check-in to see if any support is needed
-* [App issue 1666: Can't advance tabs test plan to candidate due to unexpected conflicts error](https://github.com/w3c/aria-at-app/issues/1666)
+* [Test queue](https://aria-at.w3.org/test-queue#main)
+* Need testers to run the plan.
 
+### 5. Issue 1402: TPAC Breakout
+------
 
-### 5. PR 1400: Add HTML Button Test Plan
+[Issue 1402: TPAC Breakout: ARIA-AT Test Writing Workshop](https://github.com/w3c-cg/aria-at/issues/1402)
+
+### 6. Issue 1401: AI in ARIA-AT
 -----
 
-* [PR 1400: HTML-AAM/Button by lolaodelola](https://github.com/w3c-cg/aria-at/pull/1400)
-* Discuss review comments and next steps
+[Issue 1401: AI in ARIA-AT](https://github.com/w3c-cg/aria-at/issues/1401)
 
-### 6. Revised how to test wiki page
-------
-
-
-* I rewrote [Running a Test Plan · w3c-cg/aria-at Wiki](https://github.com/w3c-cg/aria-at/wiki/Running-a-Test-Plan)
-* discuss and Collect feedback.
 
 ## Meeting Resources
 
