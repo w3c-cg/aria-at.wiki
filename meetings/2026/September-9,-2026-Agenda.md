@@ -20,6 +20,7 @@
 * [Test queue](https://aria-at.w3.org/test-queue#main)
 * Need another JAWS tester.
 * Check in on status of current runs.
+* [Issue #1410 "Navigate forwards to a mixed checkbox that is partially checked" (Checkbox (Mixed-State), Test 1, Command "'Control Option Right Arrow then Control Option Right Arrow'", V26.08.26)](https://github.com/w3c-cg/aria-at/issues/1410)
 * [Issue 1411: "Request information about a mixed checkbox that is partially checked" (Checkbox (Mixed-State), Test 3, Command "'Control Option F4'", V26.08.26)](https://github.com/w3c-cg/aria-at/issues/1411)
 
 ### 4. HTML Button test plan
