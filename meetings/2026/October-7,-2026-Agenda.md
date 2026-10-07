@@ -4,26 +4,28 @@
 ------
 
 * Requests for changes to agenda?
-* Next CG meeting: Wednesday October 7
+* Next CG meeting: Wednesday October 21
 
 ### 2. Current interop reporting status
 ------
 
+* Since last meeting: advanced disabled HTML button element plan to draft review
+* [3 plans in draft review](https://aria-at.w3.org/data-management)
 * [23 Plans in Candidate Review](https://docs.google.com/spreadsheets/d/1pvnIOTpbR5QtFIW7IvXTpIJsCEgeSmhbcefVbg00bpM/edit?usp=sharing)
-* [2 plans in draft review](https://aria-at.w3.org/data-management)
-* Next up: Disabled HTML button test plan
+* 3 Recommended plans
+* Next up: TBD
 * PR previews blocked by [Issue 1363: Netlify preview not working for pull requests](https://github.com/w3c/aria-at/issues/1363))
 
 ### 3. Issue 1402: TPAC Breakout
 ------
 
-[Issue 1402: TPAC Breakout: ARIA-AT Test Writing Workshop](https://github.com/w3c-cg/aria-at/issues/1402)
+* [Issue 1402: TPAC Breakout: ARIA-AT Test Writing Workshop](https://github.com/w3c-cg/aria-at/issues/1402)
+* Check in on status of preparations
 
 ### 4. Tri-State Checkbox Test Plan
 ------
 
 * [Test queue](https://aria-at.w3.org/test-queue#main)
-* Closed [VO issue 1410](https://github.com/w3c-cg/aria-at/issues/1410) and [VO issue 1411](https://github.com/w3c-cg/aria-at/issues/1411) with [PR 1412](https://github.com/w3c-cg/aria-at/pull/1412).
 * Check in on status of remaining runs.
 * To complete JAWS, plan to unblock Amruth's access.
 
@@ -34,12 +36,20 @@
 * [Test queue](https://aria-at.w3.org/test-queue#main)
 * Check in on run status.
 
-### 6. Issue 1671: VoiceOver Bot is not running
+### 6. Disabled HTML button test plan
+------
+
+* [Test queue](https://aria-at.w3.org/test-queue#main)
+* Assign testers
+* Discuss important new considerations for draft review:
+    * Because the disabled button is focusable, it is wrapped in a focusable span so setup will move reading cursor to it. This can effect commands like ctrl-opt-f4
+    * quick nav keys in some screen reader will not move focus; made all assertions optional. Discuss impact on conditions of using the "untestable" checkbox.
+
+### 7. Issue 1671: VoiceOver Bot is not running
 ------
 
 * [Issue 1671: VoiceOver Bot is not running](https://github.com/w3c/aria-at-app/issues/1671)
 * Update on status.
-* Continue discussion of options for running locally.
 
 
 ## Meeting Resources
