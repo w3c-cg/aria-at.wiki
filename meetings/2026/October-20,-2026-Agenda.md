@@ -52,6 +52,11 @@
 * [Issue 1671: VoiceOver Bot is not running](https://github.com/w3c/aria-at-app/issues/1671)
 * Update on status.
 
+### 8. Issue 1421 : Design a way to test when automated setup is not possible
+------
+
+
+[Issue 1421 : Design a way to test when automated setup is not possible](https://github.com/w3c-cg/aria-at/issues/1421)
 
 ## Meeting Resources
 
