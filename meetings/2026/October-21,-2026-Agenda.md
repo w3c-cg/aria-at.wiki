@@ -1,4 +1,4 @@
-## Agenda for October 20, 2026 Community Group Meeting
+## Agenda for October 21, 2026 Community Group Meeting
 
 ### 1. Review agenda and next meeting dates
 ------
@@ -57,7 +57,7 @@
 
 ## Meeting Resources
 
-* [Minutes for this meeting](https://www.w3.org/2026/10/20-aria-at-minutes.html)
+* [Minutes for this meeting](https://www.w3.org/2026/10/21-aria-at-minutes.html)
 * [Calendar for ARIA-AT Community Group](https://www.w3.org/groups/cg/aria-at/calendar)
 * [[Meeting History|Meetings]]
 * [Test Plan Development Tracker in Google Sheets](https://docs.google.com/spreadsheets/d/14QIhQB9ufdUdZNhb3TNZzoZkGBq0oHawft-S5pm0ioY/edit?gid=0#gid=0)
