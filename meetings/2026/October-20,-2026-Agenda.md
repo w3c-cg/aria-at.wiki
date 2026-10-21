@@ -10,11 +10,11 @@
 ### 2. Current interop reporting status
 ------
 
-* Since last meeting: advanced disabled HTML button element plan to draft review
+* Since last meeting: No test plan phase changes
 * [3 plans in draft review](https://aria-at.w3.org/data-management)
 * [23 Plans in Candidate Review](https://docs.google.com/spreadsheets/d/1pvnIOTpbR5QtFIW7IvXTpIJsCEgeSmhbcefVbg00bpM/edit?usp=sharing)
 * 3 Recommended plans
-* Next up: TBD
+* Next up: HTML link
 * PR previews blocked by [Issue 1363: Netlify preview not working for pull requests](https://github.com/w3c/aria-at/issues/1363))
 
 ### 3. Issue 1402: TPAC Breakout
@@ -27,24 +27,21 @@
 ------
 
 * [Test queue](https://aria-at.w3.org/test-queue#main)
-* Check in on status of remaining runs.
-* To complete JAWS, plan to unblock Amruth's access.
+* [Conflicting VoiceOver results  for Checkbox (Mixed-State) V26.09.23 | ARIA-AT](https://aria-at.w3.org/test-queue/588/conflicts)
 
 
 ### 5. HTML Button test plan
 ------
 
 * [Test queue](https://aria-at.w3.org/test-queue#main)
-* Check in on run status.
+* [Conflicting VoiceOver  results for HTML Button Element V26.09.02 | ARIA-AT](https://aria-at.w3.org/test-queue/587/conflicts)
+* JAWS and NVDA: Pending results from Amruth
 
 ### 6. Disabled HTML button test plan
 ------
 
 * [Test queue](https://aria-at.w3.org/test-queue#main)
-* Assign testers
-* Discuss important new considerations for draft review:
-    * Because the disabled button is focusable, it is wrapped in a focusable span so setup will move reading cursor to it. This can effect commands like ctrl-opt-f4
-    * quick nav keys in some screen reader will not move focus; made all assertions optional. Discuss impact on conditions of using the "untestable" checkbox.
+* [Issue 1415: NVDA doesn't announce the correct role and state of a disabled button on using INSERT + TAB in browse mode on](https://github.com/w3c-cg/aria-at/issues/1415)
 
 ### 7. Issue 1671: VoiceOver Bot is not running
 ------
