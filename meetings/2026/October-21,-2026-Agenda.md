@@ -14,7 +14,7 @@
 * [3 plans in draft review](https://aria-at.w3.org/data-management)
 * [23 Plans in Candidate Review](https://docs.google.com/spreadsheets/d/1pvnIOTpbR5QtFIW7IvXTpIJsCEgeSmhbcefVbg00bpM/edit?usp=sharing)
 * 3 Recommended plans
-* Next up: HTML link
+* Next up: [PR 1419: HTML Anchor Element with href Test Plan by mehm8128](https://github.com/w3c-cg/aria-at/pull/1419)
 * PR previews blocked by [Issue 1363: Netlify preview not working for pull requests](https://github.com/w3c/aria-at/issues/1363))
 
 ### 3. Issue 1402: TPAC Breakout
