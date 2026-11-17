@@ -36,6 +36,7 @@
 
 * [Test queue](https://aria-at.w3.org/test-queue#main)
 * JAWS and NVDA complete.
+* [Issue 1422: Resolving conflicting VoiceOver results: "Request information about a disabled button" (Disabled HTML Button Element, Test 3, V26.10.07)](https://github.com/w3c-cg/aria-at/issues/1422)
 
 ### 6. Issue 1671: VoiceOver Bot is not running
 ------
