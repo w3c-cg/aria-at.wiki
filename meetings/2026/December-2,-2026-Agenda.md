@@ -4,42 +4,59 @@
 ------
 
 * Requests for changes to agenda?
+* Next AT Driver subgroup meeting: Wednesday December 2
 * Next CG meeting: Wednesday December 16
 * No meeting Wednesday December 30
-* Next AT Driver subgroup meeting: Wednesday December 2
 
 ### 2. Current interop reporting status
 ------
 
-* Since last meeting: Advanced HTML button test plan to Candidate review!
-* [3 plans in draft review](https://aria-at.w3.org/data-management)
-* [24 Plans in Candidate Review](https://docs.google.com/spreadsheets/d/1pvnIOTpbR5QtFIW7IvXTpIJsCEgeSmhbcefVbg00bpM/edit?usp=sharing)
+Since last meeting:
+* Advanced two more plans to candidate review!
+    * Checkbox Example (Mixed-State)
+    * Disabled HTML Button Element
+* Advanced HTML anchor with href to draft review.    
+* Progress is being made unblocking PR previews in [Issue 1363: Netlify preview not working for pull requests](https://github.com/w3c/aria-at/issues/1363))
+
+Overall status:
+* [2 plans in draft review](https://aria-at.w3.org/data-management)
+* [26 Plans in Candidate Review](https://docs.google.com/spreadsheets/d/1pvnIOTpbR5QtFIW7IvXTpIJsCEgeSmhbcefVbg00bpM/edit?usp=sharing)
 * 3 Recommended plans
-* Next up: [PR 1419: HTML Anchor Element with href Test Plan by mehm8128](https://github.com/w3c-cg/aria-at/pull/1419)
-* PR previews still blocked by [Issue 1363: Netlify preview not working for pull requests](https://github.com/w3c/aria-at/issues/1363))
 
-### 4. Tri-State Checkbox Test Plan
+### 3. Testing HTML anchor with href
 ------
 
 * [Test queue](https://aria-at.w3.org/test-queue#main)
-* JAWS and NVDA Complete
-* VoiceOver 70% complete.
-* [Conflicting VoiceOver results  for Checkbox (Mixed-State) V26.09.23 | ARIA-AT](https://aria-at.w3.org/test-queue/588/conflicts)
+* Assign testers
 
-### 5. Disabled HTML button test plan
+### 4. Disabled button conflict resolution
+
+* Matt revised Joe's results to remove negative side effect in test 3.
+* This resolved conflict with Amruth's results.
+* [Raised issue 1426: Incomplete test setup generates invalid NVDA results: "Request information about a disabled button"](https://github.com/w3c-cg/aria-at/issues/1426)
+
+### 5. Issue 1425: Document directory naming conventions for HTML and ARIA test plans
 ------
 
-* [Test queue](https://aria-at.w3.org/test-queue#main)
-* JAWS and NVDA complete.
-* [Issue 1422: Resolving conflicting VoiceOver results: "Request information about a disabled button" (Disabled HTML Button Element, Test 3, V26.10.07)](https://github.com/w3c-cg/aria-at/issues/1422)
+[Issue 1425: Document directory naming conventions for HTML and ARIA test plans](https://github.com/w3c-cg/aria-at/issues/1425)
 
-### 6. Issue 1671: VoiceOver Bot is not running
+### 6. Issue 1423: The relative visual weights of percentage pills are misleading
+------
+
+[Issue 1423: The relative visual weights of percentage pills are misleading](https://github.com/w3c-cg/aria-at/issues/1423)
+
+### 7. Issue 1414: Adopt Web-Features Catalogue
+------
+
+[Issue 1414: Adopt Web-Features Catalogue](https://github.com/w3c-cg/aria-at/issues/1414)
+
+### 8. Issue 1671: VoiceOver Bot is not running
 ------
 
 * [Issue 1671: VoiceOver Bot is not running](https://github.com/w3c/aria-at-app/issues/1671)
 * Update on status.
 
-### 7. Issue 1421 : Design a way to test when automated setup is not possible
+### 9. Issue 1421 : Design a way to test when automated setup is not possible
 ------
 
 
